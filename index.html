@@ -23,18 +23,27 @@
   <section class="kpis" id="kpis"></section>
 
   <section class="card">
+    <h2>Lobbies</h2>
+    <p class="sub">Click a lobby to see its available and unavailable staff and the reasons.</p>
+    <div class="tiles" id="tiles"></div>
+  </section>
+
+  <section class="card detail">
+    <h2 id="detailTitle"></h2>
+    <div class="dstats" id="detailStats"></div>
+    <h3>Top reasons for unavailability</h3>
+    <p class="sub">Count of staff, with the share of all unavailable staff in this lobby.</p>
+    <div id="reasons"></div>
+  </section>
+
+  <section class="card">
     <h2>Lobby-wise: where the crew on roll is going</h2>
     <p class="sub">Each bar is the lobby's on-roll strength (OR). Sorted by availability, worst first.</p>
     <div class="legend" id="legend"></div>
     <div id="lobbyBars"></div>
   </section>
 
-  <div class="grid2">
-    <section class="card">
-      <h2>Top reasons for non-availability</h2>
-      <p class="sub">Division total, by detailed reason.</p>
-      <div id="reasons"></div>
-    </section>
+  <div>
     <section class="card">
       <h2>Availability trend</h2>
       <p class="sub">Availability % by day. Pick a lobby to compare it with the division.</p>
