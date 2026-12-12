@@ -22,6 +22,8 @@ const LABELS = {
   misc_coaching_spl: "Coaching / SPL trains", misc_le_ecr: "LE / ECR", misc_ba_positive: "BA +ve",
   ol_subtotal: "Working other lobby",
 };
+// Display names for lobby codes that aren't obvious.
+const LOBBY_NAMES = { JHI: "JHI (Jind)" };
 const SUBTOTALS = { cas_subtotal: "cas_", trg_subtotal: "trg_", nd_total: "nd_", misc_subtotal: "misc_", ol_subtotal: "ol_" };
 
 const state = { dates: [], data: {}, date: null, crew: "LPG", incOL: true, trendLobby: "Division" };
@@ -38,6 +40,7 @@ function parseCSV(text) {
       o[h] = ["date", "crew_type", "lobby"].includes(h) ? s.toUpperCase() : (s === "" ? 0 : Number(s));
     });
     o.date = (v[head.indexOf("date")] || "").trim();
+    if (LOBBY_NAMES[o.lobby]) o.lobby = LOBBY_NAMES[o.lobby];
     return o;
   });
 }
@@ -163,7 +166,7 @@ function renderMatrix(rows, tot) {
 }
 
 const OL_NAMES = { ol_dli_ndls: "DLI/NDLS", ol_ghh: "GHH", ol_dee: "DEE", ol_gzb: "GZB", ol_anvt: "ANVT", ol_rok: "ROK",
-  ol_tkd: "TKD", ol_ssb: "SSB", ol_mtc_lko: "MTC/LKO", ol_krjn: "KRJN", ol_jind: "JIND", ol_pnp: "PNP", ol_nzm: "NZM", ol_others: "Others" };
+  ol_tkd: "TKD", ol_ssb: "SSB", ol_mtc_lko: "MTC/LKO", ol_krjn: "KRJN", ol_jind: "JHI (Jind)", ol_pnp: "PNP", ol_nzm: "NZM", ol_others: "Others" };
 function renderOtherLobby(rows, tot) {
   const cols = Object.keys(OL_NAMES).filter((c) => (tot[c] || 0) > 0);
   const from = rows.filter((r) => (r.ol_subtotal || 0) > 0);

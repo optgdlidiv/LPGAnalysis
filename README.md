@@ -39,6 +39,6 @@ To view it on your own computer, run `python -m http.server` in this folder and 
 ## Notes on the 12 Dec 2026 data
 
 This data was transcribed from photos. Every lobby's figures match the sheet's own subtotals. Points still to confirm with the issuing department:
-- The lobby code between SSB and JHL is faint. It is entered as `JHI`.
+- The lobby code between SSB and JHL is `JHI`, which is Jind (confirmed). The "working other lobby" column `JIND` is the same lobby.
 - The LPG TOTAL row shows 319 unavailable and 826 available, which add to 1,145 against an OR of 1,143.
 - The LPG GZB row leaves out its 2 crew "working other lobby", while the other LPG rows count them.
