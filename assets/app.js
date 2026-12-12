@@ -1,0 +1,222 @@
+// LPG / ALP lobby availability dashboard. Reads data/index.json and data/daily/<date>.csv.
+const GROUPS = [
+  { key: "cas", label: "Casualty (leave/sick/absent)", color: "var(--cas)", cols: ["cas_leave", "cas_sick", "cas_absent"] },
+  { key: "trg", label: "Training", color: "var(--trg)", prefix: "trg_" },
+  { key: "nd", label: "Non-drafted (TLC/CC/misc)", color: "var(--nd)", prefix: "nd_" },
+  { key: "coach", label: "Coaching / SPL trains", color: "var(--coach)", cols: ["misc_coaching_spl"] },
+  { key: "le", label: "LE / ECR", color: "var(--le)", cols: ["misc_le_ecr"] },
+  { key: "misc", label: "Other misc (officiating, tower wagon, etc.)", color: "var(--misc)",
+    cols: ["misc_tower_wagon", "misc_et_duty", "misc_u_suspension", "misc_boff_enquiry", "misc_u_dpo", "misc_officiating", "misc_ba_positive"] },
+  { key: "ol", label: "Working other lobby", color: "var(--ol)", prefix: "ol_", optional: true },
+];
+const LABELS = {
+  cas_leave: "Leave", cas_sick: "Sick", cas_absent: "Absent",
+  trg_traffic_ch: "Trg: Traffic CH", trg_safety_camp: "Trg: Safety camp", trg_dmu_emu_ref: "Trg: DMU/EMU ref",
+  trg_ac_refe: "Trg: AC refresher", trg_nvt_pme: "Trg: NVT/PME", trg_ucli_btc_acc_comp: "Trg: U/CLI/BTC/ACC/comp",
+  trg_lhandling_other: "Trg: L/handling/other", trg_lr: "Trg: LR", trg_etc_gzb: "Trg: ETC/GZB",
+  trg_dtc_tkd: "Trg: DTC/TKD", trg_pre_coaching: "Trg: Pre coaching",
+  nd_tlc_prc_spm: "ND: TLC/PRC SPM", nd_ndbh_tlc_prc: "ND: NDBH TLC PRC", nd_cc_ga_lobby: "ND: CC GA lobby",
+  nd_etc_cyz: "ND: ETC CYZ", nd_rly_bd_other: "ND: Rly BD/other",
+  misc_tower_wagon: "Tower wagon", misc_et_duty: "ET duty", misc_u_suspension: "Under suspension",
+  misc_boff_enquiry: "B/off enquiry", misc_u_dpo: "U/DPO", misc_officiating: "Officiating",
+  misc_coaching_spl: "Coaching / SPL trains", misc_le_ecr: "LE / ECR", misc_ba_positive: "BA +ve",
+  ol_subtotal: "Working other lobby",
+};
+const SUBTOTALS = { cas_subtotal: "cas_", trg_subtotal: "trg_", nd_total: "nd_", misc_subtotal: "misc_", ol_subtotal: "ol_" };
+
+const state = { dates: [], data: {}, date: null, crew: "LPG", incOL: true, trendLobby: "Division" };
+const $ = (id) => document.getElementById(id);
+const fmtPct = (x) => (isFinite(x) ? x.toFixed(1) + "%" : "–");
+
+function parseCSV(text) {
+  const lines = text.trim().split(/\r?\n/);
+  const head = lines[0].split(",").map((h) => h.trim());
+  return lines.slice(1).filter(Boolean).map((l) => {
+    const v = l.split(","), o = {};
+    head.forEach((h, i) => {
+      const s = (v[i] ?? "").trim();
+      o[h] = ["date", "crew_type", "lobby"].includes(h) ? s.toUpperCase() : (s === "" ? 0 : Number(s));
+    });
+    o.date = (v[head.indexOf("date")] || "").trim();
+    return o;
+  });
+}
+
+function colsOf(g, row) {
+  if (g.cols) return g.cols;
+  return Object.keys(row).filter((k) => k.startsWith(g.prefix) && !(k in SUBTOTALS));
+}
+function groupVal(g, row) { return colsOf(g, row).reduce((s, c) => s + (row[c] || 0), 0); }
+function activeGroups() { return GROUPS.filter((g) => !g.optional || state.incOL); }
+function unavail(row) { return activeGroups().reduce((s, g) => s + groupVal(g, row), 0); }
+function avail(row) { return row.or - unavail(row); }
+function availPct(row) { return row.or > 0 ? (100 * avail(row)) / row.or : NaN; }
+
+function rowsFor(date, crew) {
+  return (state.data[date] || []).filter((r) => r.crew_type === crew && r.lobby !== "TOTAL");
+}
+function totalOf(rows) {
+  const t = { lobby: "Division", or: 0 };
+  rows.forEach((r) => Object.keys(r).forEach((k) => { if (typeof r[k] === "number") t[k] = (t[k] || 0) + r[k]; }));
+  return t;
+}
+
+async function load() {
+  const idx = await (await fetch("data/index.json", { cache: "no-store" })).json();
+  state.dates = idx.dates.slice().sort();
+  await Promise.all(state.dates.map(async (d) => {
+    const res = await fetch(`data/daily/${d}.csv`, { cache: "no-store" });
+    state.data[d] = res.ok ? parseCSV(await res.text()) : [];
+  }));
+  state.date = state.dates[state.dates.length - 1];
+  $("date").innerHTML = state.dates.slice().reverse().map((d) => `<option>${d}</option>`).join("");
+  $("date").onchange = (e) => { state.date = e.target.value; render(); };
+  document.querySelectorAll("#crew button").forEach((b) => b.onclick = () => {
+    state.crew = b.dataset.v;
+    document.querySelectorAll("#crew button").forEach((x) => x.classList.toggle("on", x === b));
+    render();
+  });
+  $("incOL").onchange = (e) => { state.incOL = e.target.checked; render(); };
+  $("trendLobby").onchange = (e) => { state.trendLobby = e.target.value; renderTrend(); };
+  render();
+}
+
+function render() {
+  const rows = rowsFor(state.date, state.crew);
+  const tot = totalOf(rows);
+  renderKPIs(rows, tot);
+  renderLegend();
+  renderLobbyBars(rows);
+  renderReasons(tot);
+  renderMatrix(rows, tot);
+  renderChecks();
+  const lobbies = ["Division", ...rows.map((r) => r.lobby)];
+  if (!lobbies.includes(state.trendLobby)) state.trendLobby = "Division";
+  $("trendLobby").innerHTML = lobbies.map((l) => `<option ${l === state.trendLobby ? "selected" : ""}>${l}</option>`).join("");
+  renderTrend();
+}
+
+function renderKPIs(rows, tot) {
+  const i = state.dates.indexOf(state.date);
+  const prev = i > 0 ? totalOf(rowsFor(state.dates[i - 1], state.crew)) : null;
+  const delta = (cur, p, pct) => {
+    if (p == null) return `<div class="d">no earlier day yet</div>`;
+    const d = cur - p, cls = d >= 0 ? "up" : "down";
+    return `<div class="d"><span class="${cls}">${d >= 0 ? "+" : ""}${pct ? d.toFixed(1) + " pts" : d}</span> vs ${state.dates[i - 1]}</div>`;
+  };
+  const worst = rows.filter((r) => r.or > 0).sort((a, b) => availPct(a) - availPct(b))[0];
+  const top = activeGroups().map((g) => [g, groupVal(g, tot)]).sort((a, b) => b[1] - a[1])[0];
+  const U = unavail(tot);
+  $("kpis").innerHTML = [
+    ["On roll (OR)", tot.or, `<div class="d">Sanctioned ${tot.ss}</div>`],
+    ["Available for goods", avail(tot), delta(avail(tot), prev && avail(prev))],
+    ["Availability", fmtPct(availPct(tot)), delta(availPct(tot), prev && availPct(prev), true)],
+    ["Not available", U, `<div class="d">${fmtPct((100 * U) / tot.or)} of OR</div>`],
+    ["Biggest reason", top[1], `<div class="d">${top[0].label} (${fmtPct((100 * top[1]) / U)})</div>`],
+    ["Weakest lobby", worst ? worst.lobby : "–", worst ? `<div class="d">${fmtPct(availPct(worst))} available (${avail(worst)} of ${worst.or})</div>` : ""],
+  ].map(([l, v, d]) => `<div class="kpi"><div class="l">${l}</div><div class="v">${v}</div>${d}</div>`).join("");
+}
+
+function renderLegend() {
+  $("legend").innerHTML = [{ label: "Available", color: "var(--avail)" }, ...activeGroups()]
+    .map((g) => `<span><i style="background:${g.color}"></i>${g.label}</span>`).join("");
+}
+
+function renderLobbyBars(rows) {
+  const sorted = rows.filter((r) => r.or > 0).sort((a, b) => availPct(a) - availPct(b));
+  const maxOR = Math.max(...sorted.map((r) => r.or));
+  $("lobbyBars").innerHTML = sorted.map((r) => {
+    const segs = [{ label: "Available", color: "var(--avail)", v: Math.max(avail(r), 0) },
+      ...activeGroups().map((g) => ({ label: g.label, color: g.color, v: groupVal(g, r) }))];
+    const inner = segs.filter((s) => s.v > 0).map((s) =>
+      `<span style="width:${(100 * s.v) / r.or}%;background:${s.color}" data-tip="${r.lobby}: ${s.label} ${s.v} (${fmtPct((100 * s.v) / r.or)})"></span>`).join("");
+    return `<div class="row"><div class="n">${r.lobby}</div>
+      <div><div class="bar" style="width:${Math.max(8, (100 * r.or) / maxOR)}%">${inner}</div></div>
+      <div class="p" title="${avail(r)} of ${r.or} available">${fmtPct(availPct(r))}</div></div>`;
+  }).join("") + (rows.some((r) => r.or === 0) ? `<p class="sub">Lobbies with no crew on roll are hidden: ${rows.filter((r) => r.or === 0).map((r) => r.lobby).join(", ")}.</p>` : "");
+}
+
+function renderReasons(tot) {
+  const items = [];
+  activeGroups().forEach((g) => {
+    if (g.key === "ol") items.push([LABELS.ol_subtotal, groupVal(g, tot), g.color]);
+    else colsOf(g, tot).forEach((c) => items.push([LABELS[c] || c, tot[c] || 0, g.color]));
+  });
+  const top = items.filter((x) => x[1] > 0).sort((a, b) => b[1] - a[1]).slice(0, 12);
+  const max = top.length ? top[0][1] : 1;
+  $("reasons").innerHTML = top.map(([l, v, c]) =>
+    `<div class="rrow"><div>${l}</div><div><div class="b" style="width:${(100 * v) / max}%;background:${c}"></div></div><div class="c">${v}</div></div>`).join("");
+}
+
+function renderMatrix(rows, tot) {
+  const gs = activeGroups();
+  const cell = (v, or) => {
+    const a = or > 0 ? Math.min(v / or, 0.6) / 0.6 : 0;
+    return `<td style="background:rgba(209,73,91,${(a * 0.55).toFixed(2)})">${v || ""}</td>`;
+  };
+  const line = (r, cls = "") => `<tr class="${cls}"><td>${r.lobby}</td><td>${r.ss}</td><td>${r.or}</td>
+    ${gs.map((g) => cell(groupVal(g, r), r.or)).join("")}<td>${unavail(r)}</td><td>${avail(r)}</td><td>${fmtPct(availPct(r))}</td></tr>`;
+  $("matrix").innerHTML = `<thead><tr><th>Lobby</th><th>SS</th><th>OR</th>${gs.map((g) => `<th title="${g.label}">${g.label.split(" (")[0]}</th>`).join("")}
+    <th>Not avail.</th><th>Avail.</th><th>Avail. %</th></tr></thead>
+    <tbody>${rows.map((r) => line(r)).join("")}${line(tot, "tot")}</tbody>`;
+}
+
+function renderChecks() {
+  const all = (state.data[state.date] || []).filter((r) => r.crew_type === state.crew);
+  const out = [];
+  all.forEach((r) => {
+    Object.entries(SUBTOTALS).forEach(([st, p]) => {
+      if (!(st in r)) return;
+      const s = Object.keys(r).filter((k) => k.startsWith(p) && !(k in SUBTOTALS)).reduce((a, k) => a + r[k], 0);
+      if (s !== r[st]) out.push(`${r.lobby}: ${st} printed ${r[st]}, items add to ${s}`);
+    });
+    if (r.lobby === "TOTAL") return;
+    const ex = groupVal(GROUPS[0], r) + groupVal(GROUPS[1], r) + groupVal(GROUPS[2], r) + r.misc_subtotal;
+    const inc = ex + r.ol_subtotal;
+    if (r.rep_total_unavailable != null && r.rep_total_unavailable !== ex && r.rep_total_unavailable !== inc)
+      out.push(`${r.lobby}: sheet's total unavailable ${r.rep_total_unavailable} matches neither ${ex} (without other lobby) nor ${inc} (with it)`);
+    else if (r.ol_subtotal > 0)
+      out.push(`${r.lobby}: sheet's total ${r.rep_total_unavailable} ${r.rep_total_unavailable === inc ? "includes" : "leaves out"} ${r.ol_subtotal} working other lobby`);
+  });
+  const T = all.find((r) => r.lobby === "TOTAL");
+  if (T && T.rep_total_unavailable + T.rep_available !== T.or)
+    out.push(`TOTAL row: unavailable ${T.rep_total_unavailable} + available ${T.rep_available} = ${T.rep_total_unavailable + T.rep_available}, but OR is ${T.or}`);
+  $("checks").innerHTML = out.length ? out.map((x) => `<li>${x}</li>`).join("") : `<li class="ok">All subtotals on the sheet add up.</li>`;
+}
+
+function renderTrend() {
+  const series = (lobby) => state.dates.map((d) => {
+    const rows = rowsFor(d, state.crew);
+    const r = lobby === "Division" ? totalOf(rows) : rows.find((x) => x.lobby === lobby);
+    return r && r.or > 0 ? { d, v: availPct(r) } : null;
+  }).filter(Boolean);
+  const lines = [{ name: "Division", color: "var(--ink)", pts: series("Division") }];
+  if (state.trendLobby !== "Division") lines.push({ name: state.trendLobby, color: "var(--coach)", pts: series(state.trendLobby) });
+  const W = 520, H = 220, L = 38, R = 10, T = 10, B = 28, n = state.dates.length;
+  const x = (i) => (n === 1 ? (L + W - R) / 2 : L + (i * (W - L - R)) / (n - 1));
+  const y = (v) => T + ((100 - v) * (H - T - B)) / 100;
+  let s = `<svg viewBox="0 0 ${W} ${H}" width="100%">`;
+  [0, 25, 50, 75, 100].forEach((g) => s += `<line x1="${L}" x2="${W - R}" y1="${y(g)}" y2="${y(g)}" stroke="#e3e6eb"/><text x="${L - 6}" y="${y(g) + 4}" text-anchor="end">${g}%</text>`);
+  const step = Math.ceil(n / 8);
+  state.dates.forEach((d, i) => { if (i % step === 0 || i === n - 1) s += `<text x="${x(i)}" y="${H - 8}" text-anchor="middle">${d.slice(5)}</text>`; });
+  lines.forEach((ln) => {
+    const p = ln.pts.map((q) => [x(state.dates.indexOf(q.d)), y(q.v), q]);
+    if (p.length > 1) s += `<polyline fill="none" stroke="${ln.color}" stroke-width="2" points="${p.map((a) => a[0] + "," + a[1]).join(" ")}"/>`;
+    p.forEach(([cx, cy, q]) => s += `<circle cx="${cx}" cy="${cy}" r="3.5" fill="${ln.color}" data-tip="${ln.name} ${q.d}: ${fmtPct(q.v)}"/>`);
+  });
+  s += `</svg><div class="legend">${lines.map((l) => `<span><i style="background:${l.color}"></i>${l.name}</span>`).join("")}</div>`;
+  if (n === 1) s += `<p class="sub">Only one day of data so far. The line builds as daily sheets are added.</p>`;
+  $("trend").innerHTML = s;
+}
+
+// tooltip
+const tip = Object.assign(document.createElement("div"), { className: "tip" });
+document.body.appendChild(tip);
+document.addEventListener("mousemove", (e) => {
+  const t = e.target.closest("[data-tip]");
+  if (!t) return (tip.style.display = "none");
+  tip.textContent = t.dataset.tip; tip.style.display = "block";
+  tip.style.left = e.clientX + 12 + "px"; tip.style.top = e.clientY + 12 + "px";
+});
+
+load().catch((e) => { document.querySelector("main").innerHTML = `<section class="card">Could not load data: ${e.message}. Open this page through a web server (for example GitHub Pages), not as a local file.</section>`; });

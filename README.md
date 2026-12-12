@@ -1,3 +1,44 @@
-# LPGAnalysis
+# LPG / ALP lobby availability dashboard
 
-LPG / ALP lobby availability analysis.
+A web page that shows how many loco pilots (LPG) and assistant loco pilots (ALP) each lobby can actually put on goods trains, and why the rest are unavailable. It is built from the daily lobby-wise crew position sheet.
+
+It shows:
+- the division's on-roll strength, available crew, availability % and change from the day before
+- each lobby's on-roll strength, split into available and each reason for non-availability, worst lobby first
+- the top detailed reasons (leave, absent, coaching/SPL, LE/ECR, officiating, training types and so on)
+- an availability trend by day, for the division and any one lobby
+- a lobby × reason table
+- data checks that flag where the sheet's printed totals do not match its own figures
+
+Availability is calculated as OR minus casualty, training, non-drafted and miscellaneous. A tick box chooses whether crew "working other lobby" also count as unavailable. It is on by default. The two sheets don't agree on this: the LPG sheet counts them and the ALP sheet doesn't.
+
+## Viewing it
+
+Turn on GitHub Pages for this repository (Settings → Pages → Deploy from branch → `main`, folder `/`). The page will then be at `https://optgdlidiv.github.io/LPGAnalysis/`.
+
+To view it on your own computer, run `python -m http.server` in this folder and open http://localhost:8000. Opening `index.html` directly from disk won't load the data.
+
+## Adding a day's sheet
+
+1. Make `data/daily/YYYY-MM-DD.csv` with the same columns as `data/template.csv`. Put one row per crew type (LPG, ALP) per lobby, plus a `TOTAL` row for each crew type. Copy the most recent file and overwrite its numbers. The easiest source is the department's own Excel file. Photos can be transcribed if the Excel file isn't available.
+2. Run `python tools/add_day.py data/daily/YYYY-MM-DD.csv`. It checks that every subtotal adds up and adds the date to `data/index.json`.
+3. Commit and push. The page picks up the new day.
+
+## Column key
+
+| Prefix | Sheet section |
+|---|---|
+| `ss`, `or`, `vac` | Sanctioned strength, on roll, vacancy |
+| `cas_` | Casualty: leave, sick, absent, subtotal |
+| `trg_` | Training: traffic CH, safety camp, DMU/EMU ref, AC refresher (CYZ/T-18/PCDM/P3 P4), NVT/PME, U/CLI/BTC/ACC/comp, L/handling/other, LR, ETC/GZB, DTC/TKD, pre coaching, subtotal |
+| `nd_` | Non-drafted TLC/CC/misc: TLC/PRC SPM division, NDBH TLC PRC, CC GA lobby, ETC CYZ, Rly BD/other, total |
+| `misc_` | Miscellaneous: tower wagon, ET duty, U/suspension, B/off enquiry, U/DPO, officiating, working in coaching + SPL trains, LE/ECR, BA +ve, subtotal |
+| `ol_` | Working other lobby: DLI/NDLS, GHH, DEE, GZB, ANVT, ROK, TKD, SSB, MTC/LKO, KRJN, JIND, PNP, NZM, others, subtotal |
+| `rep_` | Figures as printed on the sheet: total unavailable, % unavailable, available, availability %, % casualties |
+
+## Notes on the 12 Dec 2026 data
+
+This data was transcribed from photos. Every lobby's figures match the sheet's own subtotals. Points still to confirm with the issuing department:
+- The lobby code between SSB and JHL is faint. It is entered as `JHI`.
+- The LPG TOTAL row shows 319 unavailable and 826 available, which add to 1,145 against an OR of 1,143.
+- The LPG GZB row leaves out its 2 crew "working other lobby", while the other LPG rows count them.
