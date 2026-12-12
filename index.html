@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>LPG / ALP lobby availability</title>
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<header>
+  <h1>LPG / ALP availability for goods train working</h1>
+  <div class="controls">
+    <label>Date <select id="date"></select></label>
+    <div class="seg" id="crew">
+      <button data-v="LPG" class="on">LPG</button>
+      <button data-v="ALP">ALP</button>
+    </div>
+    <label class="chk"><input type="checkbox" id="incOL" checked> Count "working other lobby" as unavailable</label>
+  </div>
+</header>
+
+<main>
+  <section class="kpis" id="kpis"></section>
+
+  <section class="card">
+    <h2>Lobby-wise: where the crew on roll is going</h2>
+    <p class="sub">Each bar is the lobby's on-roll strength (OR). Sorted by availability, worst first.</p>
+    <div class="legend" id="legend"></div>
+    <div id="lobbyBars"></div>
+  </section>
+
+  <div class="grid2">
+    <section class="card">
+      <h2>Top reasons for non-availability</h2>
+      <p class="sub">Division total, by detailed reason.</p>
+      <div id="reasons"></div>
+    </section>
+    <section class="card">
+      <h2>Availability trend</h2>
+      <p class="sub">Availability % by day. Pick a lobby to compare it with the division.</p>
+      <label>Lobby <select id="trendLobby"></select></label>
+      <div id="trend"></div>
+    </section>
+  </div>
+
+  <section class="card">
+    <h2>Lobby × reason table</h2>
+    <p class="sub">Counts of crew not available, by reason group. Shading is relative to the lobby's OR.</p>
+    <div class="tablewrap"><table id="matrix"></table></div>
+  </section>
+
+  <section class="card">
+    <h2>Crew working at other lobbies</h2>
+    <p class="sub">As reported on the sheet: home lobby on the left, the lobby where they are working across the top.</p>
+    <div class="tablewrap"><table id="otherLobby"></table></div>
+  </section>
+
+  <section class="card">
+    <h2>Data checks</h2>
+    <p class="sub">Where the totals printed on the sheet differ from what its own components add up to.</p>
+    <ul id="checks"></ul>
+  </section>
+</main>
+<footer>Source: daily lobby-wise crew position sheet. Percentages are on OR (on roll). Data files are in <code>data/daily/</code>.</footer>
+<script src="assets/app.js"></script>
+</body>
+</html>
