@@ -15,7 +15,6 @@
       <button data-v="LPG" class="on">LPG</button>
       <button data-v="ALP">ALP</button>
     </div>
-    <label class="chk"><input type="checkbox" id="incOL" checked> Count "working other lobby" as unavailable</label>
   </div>
 </header>
 
@@ -31,8 +30,14 @@
   <section class="card detail">
     <h2 id="detailTitle"></h2>
     <div class="dstats" id="detailStats"></div>
+    <h3>Trend of top contributors</h3>
+    <p class="sub">The five biggest reasons on the selected day, tracked day by day. Labels give the count and its share of the lobby's unavailable staff. Click a reason to see it in detail.</p>
+    <div id="topTrend"></div>
+
+    <div id="reasonDetail"></div>
+
     <h3>All reasons for unavailability</h3>
-    <p class="sub">Every reason on the sheet, in the sheet's order. Each label gives the count and its share of all unavailable staff in this lobby.
+    <p class="sub">Every reason on the sheet, in the sheet's order. Each label gives the count and its share of all unavailable staff in this lobby. Click any reason to see it in detail.
       <label class="chk"><input type="checkbox" id="hideZero"> Hide reasons with 0</label></p>
     <div id="reasons"></div>
   </section>

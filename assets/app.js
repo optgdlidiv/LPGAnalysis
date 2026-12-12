@@ -26,7 +26,7 @@ const LABELS = {
 const LOBBY_NAMES = { JHI: "JHI (Jind)" };
 const SUBTOTALS = { cas_subtotal: "cas_", trg_subtotal: "trg_", nd_total: "nd_", misc_subtotal: "misc_", ol_subtotal: "ol_" };
 
-const state = { dates: [], data: {}, date: null, crew: "LPG", incOL: true, trendLobby: "Division", sel: "Division", hideZero: false };
+const state = { dates: [], data: {}, date: null, crew: "LPG", incOL: true, trendLobby: "Division", sel: "Division", hideZero: false, reason: null };
 const $ = (id) => document.getElementById(id);
 const fmtPct = (x) => (isFinite(x) ? x.toFixed(1) + "%" : "–");
 
@@ -77,6 +77,7 @@ async function load() {
   if (q.get("crew")) state.crew = q.get("crew").toUpperCase();
   const ql = (q.get("lobby") || "").toUpperCase();
   if (ql) state.sel = state.trendLobby = ql === "DIVISION" ? "Division" : (LOBBY_NAMES[ql] || ql);
+  if (q.get("reason")) state.reason = q.get("reason");
   if (q.get("date") && state.dates.includes(q.get("date"))) state.date = q.get("date");
   document.querySelectorAll("#crew button").forEach((x) => x.classList.toggle("on", x.dataset.v === state.crew));
   $("date").innerHTML = state.dates.slice().reverse().map((d) => `<option ${d === state.date ? "selected" : ""}>${d}</option>`).join("");
@@ -86,9 +87,15 @@ async function load() {
     document.querySelectorAll("#crew button").forEach((x) => x.classList.toggle("on", x === b));
     render();
   });
-  $("incOL").onchange = (e) => { state.incOL = e.target.checked; render(); };
   $("trendLobby").onchange = (e) => { state.trendLobby = e.target.value; renderTrend(); };
   $("hideZero").onchange = (e) => { state.hideZero = e.target.checked; render(); };
+  document.querySelector(".detail").addEventListener("click", (e) => {
+    if (e.target.closest(".close")) { state.reason = null; render(); return; }
+    const t = e.target.closest("[data-reason]"); if (!t) return;
+    state.reason = state.reason === t.dataset.reason ? null : t.dataset.reason;
+    render();
+    if (state.reason) $("reasonDetail").scrollIntoView({ behavior: "smooth", block: "nearest" });
+  });
   $("tiles").onclick = (e) => {
     const t = e.target.closest(".tile"); if (!t) return;
     state.sel = t.dataset.lobby; state.trendLobby = state.sel; render();
@@ -175,6 +182,107 @@ function renderDetail(r) {
     <div class="dstat un"><div class="l">Not available</div><div class="v">${U}</div><div class="p">${fmtPct((100 * U) / r.or)} of OR</div></div>
     <div class="dstat av"><div class="l">Available for goods</div><div class="v">${A}</div><div class="p">${fmtPct((100 * A) / r.or)} of OR</div></div>`;
   renderReasons(r, U);
+  renderTopTrend(r);
+  renderReasonDetail(r);
+}
+
+// --- reason helpers ---
+const REASON_NAME = {};
+const REASON_COLOR = {};
+function initReasonNames() {
+  SECTIONS.forEach((sec) => sec.items.forEach(([c, n, col]) => {
+    REASON_NAME[c] = sec.ol ? `Working at ${n}` : (sec.title === "Training" ? `Training: ${n}` : n);
+    REASON_COLOR[c] = col || sec.color;
+  }));
+}
+let TOP_COLORS = {};
+const PALETTE = ["#d1495b", "#00798c", "#edae49", "#30638e", "#8d6cab", "#2e9e6b"];
+
+// Row for a lobby (or Division) on a given date and the current crew type.
+function rowAt(date, lobby) {
+  const rows = rowsFor(date, state.crew);
+  return lobby === "Division" ? totalOf(rows) : rows.find((x) => x.lobby === lobby);
+}
+
+// Generic line chart. series: [{name, key, color, pts:[{d, v, label}]}]
+function lineChart(series, opts = {}) {
+  const W = opts.w || 760, H = opts.h || 240, L = 40, R = opts.w ? 110 : 150, T = 12, B = 34, n = state.dates.length;
+  const raw = Math.max(1, ...series.flatMap((s) => s.pts.map((p) => p.v)));
+  const stepY = [1, 2, 5, 10, 20, 25, 50, 100, 200, 250, 500].find((k) => k * 4 >= raw) || Math.ceil(raw / 4);
+  const ymax = stepY * 4;
+  const x = (i) => (n === 1 ? (L + W - R) / 2 : L + (i * (W - L - R)) / (n - 1));
+  const y = (v) => T + ((ymax - v) * (H - T - B)) / ymax;
+  let s = `<svg viewBox="0 0 ${W} ${H}" width="100%">`;
+  for (let k = 0; k <= 4; k++) {
+    const g = (ymax * k) / 4;
+    s += `<line x1="${L}" x2="${W - R}" y1="${y(g)}" y2="${y(g)}" stroke="#e3e6eb"/><text x="${L - 6}" y="${y(g) + 4}" text-anchor="end">${opts.pct ? Math.round(g) + "%" : Math.round(g)}</text>`;
+  }
+  const step = Math.ceil(n / 8);
+  state.dates.forEach((d, i) => { if (i % step === 0 || i === n - 1) s += `<text x="${x(i)}" y="${H - 8}" text-anchor="middle">${d.slice(5)}</text>`; });
+  // end labels, nudged apart so they don't overlap
+  const ends = [];
+  series.forEach((ln) => {
+    const p = ln.pts.map((q) => [x(state.dates.indexOf(q.d)), y(q.v), q]);
+    if (p.length > 1) s += `<polyline fill="none" stroke="${ln.color}" stroke-width="2.5" points="${p.map((a) => a[0] + "," + a[1]).join(" ")}"/>`;
+    p.forEach(([cx, cy, q]) => s += `<circle class="pt" ${ln.key ? `data-reason="${ln.key}"` : ""} cx="${cx}" cy="${cy}" r="4.5" fill="${ln.color}" data-tip="${ln.name}, ${q.d}: ${q.label}"/>`);
+    if (p.length) { const last = p[p.length - 1]; ends.push({ x: last[0], y: last[1], text: last[2].label, color: ln.color, key: ln.key }); }
+  });
+  ends.sort((a, b) => a.y - b.y);
+  for (let i = 1; i < ends.length; i++) if (ends[i].y - ends[i - 1].y < 14) ends[i].y = ends[i - 1].y + 14;
+  ends.forEach((e) => s += `<text class="vl" style="fill:${e.color}" ${e.key ? `data-reason="${e.key}" cursor="pointer"` : ""} x="${e.x + 9}" y="${e.y + 4}">${e.text}</text>`);
+  s += `</svg>`;
+  return s;
+}
+
+function reasonItems(r) {
+  return SECTIONS.flatMap((sec) => sec.items.map(([c]) => [c, r[c] || 0]));
+}
+
+function renderTopTrend(r) {
+  const U = unavail(r);
+  const top = reasonItems(r).filter((x) => x[1] > 0).sort((a, b) => b[1] - a[1]).slice(0, 5).map((x) => x[0]);
+  if (!top.length) { $("topTrend").innerHTML = `<p class="sub">No staff unavailable.</p>`; return; }
+  TOP_COLORS = Object.fromEntries(top.map((c, i) => [c, PALETTE[i]]));
+  const series = top.map((c, i) => ({
+    name: REASON_NAME[c], key: c, color: PALETTE[i],
+    pts: state.dates.map((d) => {
+      const row = rowAt(d, state.sel); if (!row) return null;
+      const u = unavail(row), v = row[c] || 0;
+      return { d, v, label: `${v} (${u ? fmtPct((100 * v) / u) : "–"})` };
+    }).filter(Boolean),
+  }));
+  $("topTrend").innerHTML = lineChart(series) +
+    `<div class="lgd">${series.map((s) => `<button data-reason="${s.key}" class="${s.key === state.reason ? "on" : ""}"><i style="background:${s.color}"></i>${s.name}</button>`).join("")}</div>` +
+    (state.dates.length === 1 ? `<p class="sub">Only one day of data so far, so each reason is a single point. Lines appear as daily sheets are added.</p>` : "");
+}
+
+function renderReasonDetail(r) {
+  const c = state.reason;
+  if (!c) { $("reasonDetail").innerHTML = ""; return; }
+  const name = REASON_NAME[c], color = TOP_COLORS[c] || REASON_COLOR[c];
+  // Across lobbies, selected day
+  const rows = rowsFor(state.date, state.crew).filter((x) => x.or > 0);
+  const tot = totalOf(rowsFor(state.date, state.crew));
+  const list = [...rows, tot].map((x) => ({ lobby: x.lobby, v: x[c] || 0, or: x.or, u: unavail(x) }));
+  const lob = list.filter((x) => x.lobby !== "Division").sort((a, b) => b.v - a.v);
+  const max = Math.max(1, ...lob.map((x) => x.v));
+  const bars = lob.map((x) => `<div class="lrow ${x.lobby === state.sel ? "me" : ""}"><div>${x.lobby}</div><div class="bw" style="display:flex;align-items:center;gap:8px">
+      <div class="b" style="height:12px;border-radius:3px;width:${(70 * x.v) / max}%;background:${color};min-width:${x.v ? 2 : 0}px"></div>
+      <span class="lab" style="font-size:12px;${x.v ? "" : "color:#a4abb6"}">${x.v} (${x.or ? fmtPct((100 * x.v) / x.or) : "–"} of OR)</span></div></div>`).join("");
+  // Trend for the selected lobby: count, with % of unavailable
+  const pts = state.dates.map((d) => {
+    const row = rowAt(d, state.sel); if (!row) return null;
+    const u = unavail(row), v = row[c] || 0;
+    return { d, v, label: `${v} (${u ? fmtPct((100 * v) / u) : "–"})` };
+  }).filter(Boolean);
+  const cur = r[c] || 0, U = unavail(r);
+  $("reasonDetail").innerHTML = `<div class="rdet"><button class="close">Close</button>
+    <h3>${name}</h3>
+    <p class="sub">${state.sel === "Division" ? "Whole division" : state.sel}: <b>${cur}</b> staff, ${U ? fmtPct((100 * cur) / U) : "–"} of unavailable staff and ${fmtPct((100 * cur) / r.or)} of OR. Division total: ${tot[c] || 0}.</p>
+    <div class="cols">
+      <div><b>Day-wise trend, ${state.sel === "Division" ? "whole division" : state.sel}</b>${lineChart([{ name, color, pts }], { w: 440, h: 220 })}</div>
+      <div><b>By lobby, ${state.date}</b><div style="margin-top:6px">${bars}</div></div>
+    </div></div>`;
 }
 
 // Every reason column on the sheet, in the sheet's order and with the sheet's names.
@@ -207,12 +315,11 @@ function renderReasons(r, U) {
     html += `<div class="rsec"><div><i style="background:${sec.color}"></i>${sec.title}</div><div class="lab">${tot} (${pct(tot)})</div></div>`;
     html += rows.map(([c, name, col]) => {
       const v = r[c] || 0;
-      return `<div class="rrow ${v ? "" : "zero"}"><div>${name}</div><div class="bw">
+      return `<div class="rrow click ${v ? "" : "zero"} ${c === state.reason ? "on" : ""}" data-reason="${c}"><div>${name}</div><div class="bw">
         <div class="b" style="width:${(78 * v) / max}%;background:${col || sec.color}"></div>
         <span class="lab">${v} <small>(${pct(v)})</small></span></div></div>`;
     }).join("");
   });
-  if (!state.incOL) html += `<p class="sub">Working other lobby is not counted, so it is not listed. Tick the box at the top to include it.</p>`;
   $("reasons").innerHTML = html;
 }
 
@@ -298,4 +405,5 @@ document.addEventListener("mousemove", (e) => {
   tip.style.left = e.clientX + 12 + "px"; tip.style.top = e.clientY + 12 + "px";
 });
 
+initReasonNames();
 load().catch((e) => { document.querySelector("main").innerHTML = `<section class="card">Could not load data: ${e.message}. Open this page through a web server (for example GitHub Pages), not as a local file.</section>`; });

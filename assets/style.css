@@ -78,3 +78,21 @@ svg text{font:11px system-ui,sans-serif;fill:var(--muted)}
 .rrow .b{min-width:0}
 .rrow.zero .lab small{color:#a4abb6;font-weight:500}
 .rrow,.rsec{grid-template-columns:230px 1fr}
+
+.rrow.click{cursor:pointer;border-radius:4px}
+.rrow.click:hover{background:#f0f3f7}
+.rrow.on{background:#e6edf5;outline:1px solid var(--ink)}
+.rdet{border:1px solid var(--ink);border-radius:10px;padding:12px 14px;margin:16px 0;background:#fafbfc}
+.rdet h3{margin-top:0}
+.rdet .close{float:right;font:inherit;border:1px solid var(--line);background:#fff;border-radius:6px;padding:2px 10px;cursor:pointer}
+.rdet .cols{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+@media (max-width:860px){.rdet .cols{grid-template-columns:1fr}}
+.rdet .lrow{display:grid;grid-template-columns:90px 1fr;gap:8px;align-items:center;margin:3px 0;font-size:13px}
+.rdet .lrow.me{font-weight:700}
+.lgd{display:flex;flex-wrap:wrap;gap:8px 14px;margin-top:6px;font-size:13px}
+.lgd button{font:inherit;border:1px solid var(--line);background:#fff;border-radius:14px;padding:3px 10px;cursor:pointer}
+.lgd button:hover{border-color:var(--ink)}
+.lgd button.on{background:var(--ink);color:#fff}
+.lgd i{display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:6px}
+svg .pt{cursor:pointer}
+svg text.vl{fill:var(--ink);font-weight:600}

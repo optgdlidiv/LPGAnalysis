@@ -4,6 +4,8 @@ A web page that shows how many loco pilots (LPG) and assistant loco pilots (ALP)
 
 Click a lobby tile to see its on-roll, unavailable and available staff and every reason on the sheet, grouped by section, each with its share shown. A link such as `?crew=ALP&lobby=DLI` opens that view directly.
 
+In the lobby panel, a trend chart follows the top five reasons day by day, and clicking any reason (in that chart or in the full list) opens its day-wise trend and a lobby-by-lobby comparison.
+
 It shows:
 - the division's on-roll strength, available crew, availability % and change from the day before
 - each lobby's on-roll strength, split into available and each reason for non-availability, worst lobby first
@@ -12,7 +14,7 @@ It shows:
 - a lobby × reason table
 - data checks that flag where the sheet's printed totals do not match its own figures
 
-Availability is calculated as OR minus casualty, training, non-drafted and miscellaneous. Crew "working other lobby" are shown as their own reason and counted as unavailable by default (a tick box turns this off). A separate table shows where they are working. The two sheets don't agree on this: the LPG sheet counts them and the ALP sheet doesn't.
+Availability is OR minus casualty, training, non-drafted, miscellaneous and crew working at other lobbies. Crew working at other lobbies are always counted as unavailable and are also listed in their own table. (The ALP sheet itself leaves them out of its total, so its printed availability is higher.)
 
 ## Viewing it
 
