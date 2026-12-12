@@ -204,34 +204,36 @@ function rowAt(date, lobby) {
   return lobby === "Division" ? totalOf(rows) : rows.find((x) => x.lobby === lobby);
 }
 
-// Generic line chart. series: [{name, key, color, pts:[{d, v, label}]}]
-function lineChart(series, opts = {}) {
-  const W = opts.w || 760, H = opts.h || 240, L = 40, R = opts.w ? 110 : 150, T = 12, B = 34, n = state.dates.length;
-  const raw = Math.max(1, ...series.flatMap((s) => s.pts.map((p) => p.v)));
+// Clustered bar chart: one cluster per day (last 7 days), one bar per series, value label on each bar.
+// series: [{name, key, color, pts:[{d, v, label}]}]
+function barChart(series, opts = {}) {
+  const dates = state.dates.slice(-7);
+  const W = opts.w || 760, H = opts.h || 260, L = 36, R = 10, T = 36, B = 30;
+  const raw = Math.max(1, ...series.flatMap((s) => s.pts.filter((p) => dates.includes(p.d)).map((p) => p.v)));
   const stepY = [1, 2, 5, 10, 20, 25, 50, 100, 200, 250, 500].find((k) => k * 4 >= raw) || Math.ceil(raw / 4);
   const ymax = stepY * 4;
-  const x = (i) => (n === 1 ? (L + W - R) / 2 : L + (i * (W - L - R)) / (n - 1));
   const y = (v) => T + ((ymax - v) * (H - T - B)) / ymax;
+  const cw = (W - L - R) / dates.length, gap = Math.min(28, cw * 0.18);
+  const bw = Math.min(opts.maxBar || 90, (cw - gap) / series.length);
+  const fs = bw < 40 ? 10 : 12;
   let s = `<svg viewBox="0 0 ${W} ${H}" width="100%">`;
-  for (let k = 0; k <= 4; k++) {
-    const g = (ymax * k) / 4;
-    s += `<line x1="${L}" x2="${W - R}" y1="${y(g)}" y2="${y(g)}" stroke="#e3e6eb"/><text x="${L - 6}" y="${y(g) + 4}" text-anchor="end">${opts.pct ? Math.round(g) + "%" : Math.round(g)}</text>`;
-  }
-  const step = Math.ceil(n / 8);
-  state.dates.forEach((d, i) => { if (i % step === 0 || i === n - 1) s += `<text x="${x(i)}" y="${H - 8}" text-anchor="middle">${d.slice(5)}</text>`; });
-  // end labels, nudged apart so they don't overlap
-  const ends = [];
-  series.forEach((ln) => {
-    const p = ln.pts.map((q) => [x(state.dates.indexOf(q.d)), y(q.v), q]);
-    if (p.length > 1) s += `<polyline fill="none" stroke="${ln.color}" stroke-width="2.5" points="${p.map((a) => a[0] + "," + a[1]).join(" ")}"/>`;
-    p.forEach(([cx, cy, q]) => s += `<circle class="pt" ${ln.key ? `data-reason="${ln.key}"` : ""} cx="${cx}" cy="${cy}" r="4.5" fill="${ln.color}" data-tip="${ln.name}, ${q.d}: ${q.label}"/>`);
-    if (p.length) { const last = p[p.length - 1]; ends.push({ x: last[0], y: last[1], text: last[2].label, color: ln.color, key: ln.key }); }
+  for (let k = 0; k <= 4; k++) s += `<line x1="${L}" x2="${W - R}" y1="${y(stepY * k)}" y2="${y(stepY * k)}" stroke="#e3e6eb"/><text x="${L - 6}" y="${y(stepY * k) + 4}" text-anchor="end">${stepY * k}</text>`;
+  dates.forEach((d, i) => {
+    const cx = L + i * cw + cw / 2, x0 = cx - (bw * series.length) / 2;
+    if (dates.length > 1 || opts.showDate) s += `<text x="${cx}" y="${H - 8}" text-anchor="middle">${d.slice(5)}</text>`;
+    series.forEach((ln, j) => {
+      const q = ln.pts.find((p) => p.d === d); if (!q) return;
+      const x = x0 + j * bw + 2, w = bw - 4, top = y(q.v);
+      s += `<rect class="pt" ${ln.key ? `data-reason="${ln.key}"` : ""} x="${x}" y="${top}" width="${w}" height="${Math.max(0, y(0) - top)}" rx="3" fill="${ln.color}" data-tip="${ln.name}, ${q.d}: ${q.label}"/>`;
+      const attrs = `class="vl" ${ln.key ? `data-reason="${ln.key}" cursor="pointer"` : ""} text-anchor="middle" style="font-size:${fs}px"`;
+      if (bw >= 80) s += `<text ${attrs} x="${x + w / 2}" y="${top - 5}">${q.label}</text>`;
+      else {
+        const [n, pc] = q.label.split(" ");
+        s += `<text ${attrs} x="${x + w / 2}" y="${top - 18}"><tspan x="${x + w / 2}">${n}</tspan><tspan x="${x + w / 2}" dy="13" style="font-weight:500">${pc || ""}</tspan></text>`;
+      }
+    });
   });
-  ends.sort((a, b) => a.y - b.y);
-  for (let i = 1; i < ends.length; i++) if (ends[i].y - ends[i - 1].y < 14) ends[i].y = ends[i - 1].y + 14;
-  ends.forEach((e) => s += `<text class="vl" style="fill:${e.color}" ${e.key ? `data-reason="${e.key}" cursor="pointer"` : ""} x="${e.x + 9}" y="${e.y + 4}">${e.text}</text>`);
-  s += `</svg>`;
-  return s;
+  return s + `</svg>`;
 }
 
 function reasonItems(r) {
@@ -251,9 +253,9 @@ function renderTopTrend(r) {
       return { d, v, label: `${v} (${u ? fmtPct((100 * v) / u) : "–"})` };
     }).filter(Boolean),
   }));
-  $("topTrend").innerHTML = lineChart(series) +
-    `<div class="lgd">${series.map((s) => `<button data-reason="${s.key}" class="${s.key === state.reason ? "on" : ""}"><i style="background:${s.color}"></i>${s.name}</button>`).join("")}</div>` +
-    (state.dates.length === 1 ? `<p class="sub">Only one day of data so far, so each reason is a single point. Lines appear as daily sheets are added.</p>` : "");
+  $("topTrend").innerHTML = barChart(series, { showDate: true }) +
+    `<div class="lgd">${series.map((s) => `<button data-reason="${s.key}" class="${s.key === state.reason ? "on" : ""}"><i style="background:${s.color}"></i>${s.name}: ${(s.pts.find((p) => p.d === state.date) || {}).label || 0}</button>`).join("")}</div>` +
+    (state.dates.length === 1 ? `<p class="sub">Bars for each new day appear alongside as daily sheets are added (last 7 days shown).</p>` : "");
 }
 
 function renderReasonDetail(r) {
@@ -280,7 +282,7 @@ function renderReasonDetail(r) {
     <h3>${name}</h3>
     <p class="sub">${state.sel === "Division" ? "Whole division" : state.sel}: <b>${cur}</b> staff, ${U ? fmtPct((100 * cur) / U) : "–"} of unavailable staff and ${fmtPct((100 * cur) / r.or)} of OR. Division total: ${tot[c] || 0}.</p>
     <div class="cols">
-      <div><b>Day-wise trend, ${state.sel === "Division" ? "whole division" : state.sel}</b>${lineChart([{ name, color, pts }], { w: 440, h: 220 })}</div>
+      <div><b>Day-wise trend, ${state.sel === "Division" ? "whole division" : state.sel}</b>${barChart([{ name, color, pts }], { w: 440, h: 220, maxBar: 60, showDate: true })}</div>
       <div><b>By lobby, ${state.date}</b><div style="margin-top:6px">${bars}</div></div>
     </div></div>`;
 }
