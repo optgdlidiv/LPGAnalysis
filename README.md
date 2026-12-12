@@ -2,7 +2,7 @@
 
 A web page that shows how many loco pilots (LPG) and assistant loco pilots (ALP) each lobby can actually put on goods trains, and why the rest are unavailable. It is built from the daily lobby-wise crew position sheet.
 
-Click a lobby tile to see its on-roll, unavailable and available staff and its top reasons, each with its share shown. A link such as `?crew=ALP&lobby=DLI` opens that view directly.
+Click a lobby tile to see its on-roll, unavailable and available staff and every reason on the sheet, grouped by section, each with its share shown. A link such as `?crew=ALP&lobby=DLI` opens that view directly.
 
 It shows:
 - the division's on-roll strength, available crew, availability % and change from the day before

@@ -69,3 +69,12 @@ svg text{font:11px system-ui,sans-serif;fill:var(--muted)}
 .rrow .bw{display:flex;align-items:center;gap:8px}
 .rrow .lab{white-space:nowrap;font-variant-numeric:tabular-nums;font-weight:600}
 .rrow .lab small{font-size:13px;color:var(--ink);font-weight:600}
+
+.rsec{display:grid;grid-template-columns:190px 1fr;gap:8px;margin:14px 0 4px;padding-bottom:3px;border-bottom:1px solid var(--line);font-weight:700}
+.rsec .lab{font-variant-numeric:tabular-nums}
+.rsec i{display:inline-block;width:10px;height:10px;border-radius:2px;margin-right:6px}
+.rrow.zero{color:#a4abb6}
+.rrow.zero .lab{color:#a4abb6;font-weight:500}
+.rrow .b{min-width:0}
+.rrow.zero .lab small{color:#a4abb6;font-weight:500}
+.rrow,.rsec{grid-template-columns:230px 1fr}
