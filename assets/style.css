@@ -46,3 +46,26 @@ tr.tot td{font-weight:700;border-top:2px solid var(--ink)}
 .tip{position:fixed;pointer-events:none;background:var(--ink);color:#fff;padding:5px 8px;border-radius:5px;font-size:12px;display:none;z-index:9}
 footer{color:var(--muted);font-size:12px;text-align:center;padding:10px 0 24px}
 svg text{font:11px system-ui,sans-serif;fill:var(--muted)}
+
+.tiles{display:grid;grid-template-columns:repeat(auto-fill,minmax(130px,1fr));gap:10px}
+.tile{font:inherit;text-align:left;background:#fff;border:1px solid var(--line);border-left:5px solid var(--avail);border-radius:8px;padding:10px 12px;cursor:pointer}
+.tile:hover{border-color:var(--ink)}
+.tile.sel{outline:2px solid var(--ink);outline-offset:1px;background:#f0f3f7}
+.tile .t{font-weight:700;font-size:15px}
+.tile .a{font-size:22px;font-weight:650;margin:2px 0}
+.tile .s{font-size:12px;color:var(--muted)}
+.tile.warn{border-left-color:var(--trg)}
+.tile.bad{border-left-color:var(--cas)}
+.detail h2{font-size:18px}
+.detail h3{font-size:15px;margin:18px 0 2px}
+.dstats{display:grid;grid-template-columns:repeat(3,minmax(140px,1fr));gap:12px;margin-top:10px}
+.dstat{border-radius:8px;padding:12px 14px;border:1px solid var(--line)}
+.dstat .l{font-size:12px;color:var(--muted)}
+.dstat .v{font-size:30px;font-weight:700}
+.dstat .p{font-size:13px;font-weight:600}
+.dstat.un .v,.dstat.un .p{color:var(--cas)}
+.dstat.av .v,.dstat.av .p{color:var(--avail)}
+.rrow{grid-template-columns:190px 1fr}
+.rrow .bw{display:flex;align-items:center;gap:8px}
+.rrow .lab{white-space:nowrap;font-variant-numeric:tabular-nums;font-weight:600}
+.rrow .lab small{font-size:13px;color:var(--ink);font-weight:600}

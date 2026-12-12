@@ -26,7 +26,7 @@ const LABELS = {
 const LOBBY_NAMES = { JHI: "JHI (Jind)" };
 const SUBTOTALS = { cas_subtotal: "cas_", trg_subtotal: "trg_", nd_total: "nd_", misc_subtotal: "misc_", ol_subtotal: "ol_" };
 
-const state = { dates: [], data: {}, date: null, crew: "LPG", incOL: true, trendLobby: "Division" };
+const state = { dates: [], data: {}, date: null, crew: "LPG", incOL: true, trendLobby: "Division", sel: "Division" };
 const $ = (id) => document.getElementById(id);
 const fmtPct = (x) => (isFinite(x) ? x.toFixed(1) + "%" : "–");
 
@@ -72,7 +72,14 @@ async function load() {
     state.data[d] = res.ok ? parseCSV(await res.text()) : [];
   }));
   state.date = state.dates[state.dates.length - 1];
-  $("date").innerHTML = state.dates.slice().reverse().map((d) => `<option>${d}</option>`).join("");
+  // Links can open a given view, e.g. ?crew=ALP&lobby=DLI
+  const q = new URLSearchParams(location.search);
+  if (q.get("crew")) state.crew = q.get("crew").toUpperCase();
+  const ql = (q.get("lobby") || "").toUpperCase();
+  if (ql) state.sel = state.trendLobby = ql === "DIVISION" ? "Division" : (LOBBY_NAMES[ql] || ql);
+  if (q.get("date") && state.dates.includes(q.get("date"))) state.date = q.get("date");
+  document.querySelectorAll("#crew button").forEach((x) => x.classList.toggle("on", x.dataset.v === state.crew));
+  $("date").innerHTML = state.dates.slice().reverse().map((d) => `<option ${d === state.date ? "selected" : ""}>${d}</option>`).join("");
   $("date").onchange = (e) => { state.date = e.target.value; render(); };
   document.querySelectorAll("#crew button").forEach((b) => b.onclick = () => {
     state.crew = b.dataset.v;
@@ -81,6 +88,12 @@ async function load() {
   });
   $("incOL").onchange = (e) => { state.incOL = e.target.checked; render(); };
   $("trendLobby").onchange = (e) => { state.trendLobby = e.target.value; renderTrend(); };
+  $("tiles").onclick = (e) => {
+    const t = e.target.closest(".tile"); if (!t) return;
+    state.sel = t.dataset.lobby; state.trendLobby = state.sel; render();
+    history.replaceState(null, "", `?crew=${state.crew}&lobby=${encodeURIComponent(state.sel.split(" ")[0])}`);
+    if (window.innerWidth < 860) document.querySelector(".detail").scrollIntoView({ behavior: "smooth" });
+  };
   render();
 }
 
@@ -90,7 +103,10 @@ function render() {
   renderKPIs(rows, tot);
   renderLegend();
   renderLobbyBars(rows);
-  renderReasons(tot);
+  const selRow = state.sel === "Division" ? tot : rows.find((r) => r.lobby === state.sel);
+  if (!selRow) state.sel = "Division";
+  renderTiles(rows, tot);
+  renderDetail(selRow || tot);
   renderMatrix(rows, tot);
   renderOtherLobby(rows, tot);
   renderChecks();
@@ -140,16 +156,38 @@ function renderLobbyBars(rows) {
   }).join("") + (rows.some((r) => r.or === 0) ? `<p class="sub">Lobbies with no crew on roll are hidden: ${rows.filter((r) => r.or === 0).map((r) => r.lobby).join(", ")}.</p>` : "");
 }
 
-function renderReasons(tot) {
+function renderTiles(rows, tot) {
+  const tile = (r) => {
+    const p = availPct(r), cls = p < 50 ? "bad" : p < 70 ? "warn" : "";
+    return `<button class="tile ${cls} ${r.lobby === state.sel ? "sel" : ""}" data-lobby="${r.lobby}">
+      <div class="t">${r.lobby}</div><div class="a">${fmtPct(p)}</div>
+      <div class="s">${avail(r)} available of ${r.or}<br>${unavail(r)} not available</div></button>`;
+  };
+  $("tiles").innerHTML = tile(tot) + rows.filter((r) => r.or > 0).map(tile).join("");
+}
+
+function renderDetail(r) {
+  const U = unavail(r), A = avail(r);
+  $("detailTitle").textContent = `${r.lobby === "Division" ? "Whole division" : r.lobby} · ${state.crew} · ${state.date}`;
+  $("detailStats").innerHTML = `
+    <div class="dstat"><div class="l">On roll (OR)</div><div class="v">${r.or}</div><div class="p">Sanctioned ${r.ss}</div></div>
+    <div class="dstat un"><div class="l">Not available</div><div class="v">${U}</div><div class="p">${fmtPct((100 * U) / r.or)} of OR</div></div>
+    <div class="dstat av"><div class="l">Available for goods</div><div class="v">${A}</div><div class="p">${fmtPct((100 * A) / r.or)} of OR</div></div>`;
+  renderReasons(r, U);
+}
+
+function renderReasons(r, U) {
   const items = [];
   activeGroups().forEach((g) => {
-    if (g.key === "ol") items.push([LABELS.ol_subtotal, groupVal(g, tot), g.color]);
-    else colsOf(g, tot).forEach((c) => items.push([LABELS[c] || c, tot[c] || 0, g.color]));
+    if (g.key === "ol") items.push([LABELS.ol_subtotal, groupVal(g, r), g.color]);
+    else colsOf(g, r).forEach((c) => items.push([LABELS[c] || c, r[c] || 0, g.color]));
   });
-  const top = items.filter((x) => x[1] > 0).sort((a, b) => b[1] - a[1]).slice(0, 12);
-  const max = top.length ? top[0][1] : 1;
+  const top = items.filter((x) => x[1] > 0).sort((a, b) => b[1] - a[1]).slice(0, 10);
+  if (!top.length) { $("reasons").innerHTML = `<p class="sub">No staff unavailable.</p>`; return; }
+  const max = top[0][1];
   $("reasons").innerHTML = top.map(([l, v, c]) =>
-    `<div class="rrow"><div>${l}</div><div><div class="b" style="width:${(100 * v) / max}%;background:${c}"></div></div><div class="c">${v}</div></div>`).join("");
+    `<div class="rrow"><div>${l}</div><div class="bw"><div class="b" style="width:${(78 * v) / max}%;background:${c}"></div>
+      <span class="lab">${v} <small>(${fmtPct((100 * v) / U)})</small></span></div></div>`).join("");
 }
 
 function renderMatrix(rows, tot) {
