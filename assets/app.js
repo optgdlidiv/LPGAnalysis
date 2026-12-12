@@ -26,7 +26,7 @@ const LABELS = {
 const LOBBY_NAMES = { JHI: "JHI (Jind)" };
 const SUBTOTALS = { cas_subtotal: "cas_", trg_subtotal: "trg_", nd_total: "nd_", misc_subtotal: "misc_", ol_subtotal: "ol_" };
 
-const state = { dates: [], data: {}, date: null, crew: "LPG", incOL: true, trendLobby: "Division", sel: "Division" };
+const state = { dates: [], data: {}, date: null, crew: "LPG", incOL: true, trendLobby: "Division", sel: "Division", hideZero: false };
 const $ = (id) => document.getElementById(id);
 const fmtPct = (x) => (isFinite(x) ? x.toFixed(1) + "%" : "–");
 
@@ -88,6 +88,7 @@ async function load() {
   });
   $("incOL").onchange = (e) => { state.incOL = e.target.checked; render(); };
   $("trendLobby").onchange = (e) => { state.trendLobby = e.target.value; renderTrend(); };
+  $("hideZero").onchange = (e) => { state.hideZero = e.target.checked; render(); };
   $("tiles").onclick = (e) => {
     const t = e.target.closest(".tile"); if (!t) return;
     state.sel = t.dataset.lobby; state.trendLobby = state.sel; render();
@@ -176,18 +177,43 @@ function renderDetail(r) {
   renderReasons(r, U);
 }
 
+// Every reason column on the sheet, in the sheet's order and with the sheet's names.
+const SECTIONS = [
+  { title: "Casualty", color: "var(--cas)", items: [["cas_leave", "Leave"], ["cas_sick", "Sick"], ["cas_absent", "Absent"]] },
+  { title: "Training", color: "var(--trg)", items: [["trg_traffic_ch", "Traffic CH"], ["trg_safety_camp", "Safety camp"],
+    ["trg_dmu_emu_ref", "DMU/EMU ref"], ["trg_ac_refe", "AC refe CYZ/T-18/PCDM/P3 P4"], ["trg_nvt_pme", "NVT/PME"],
+    ["trg_ucli_btc_acc_comp", "U/CLI/BTC/ACC/others/comp"], ["trg_lhandling_other", "L/handling/other"], ["trg_lr", "LR"],
+    ["trg_etc_gzb", "ETC/GZB/TRG"], ["trg_dtc_tkd", "DTC/TKD/TRG"], ["trg_pre_coaching", "Pre coaching"]] },
+  { title: "Non-drafted TLC/CC/misc", color: "var(--nd)", items: [["nd_tlc_prc_spm", "TLC/PRC SPM division"],
+    ["nd_ndbh_tlc_prc", "NDBH TLC PRC"], ["nd_cc_ga_lobby", "CC GA lobby"], ["nd_etc_cyz", "ETC CYZ"], ["nd_rly_bd_other", "Rly BD/other"]] },
+  { title: "Miscellaneous", color: "var(--misc)", items: [["misc_tower_wagon", "Tower wagon"], ["misc_et_duty", "ET duty"],
+    ["misc_u_suspension", "U/suspension"], ["misc_boff_enquiry", "B/off enquiry"], ["misc_u_dpo", "U/DPO"],
+    ["misc_officiating", "Officiating"], ["misc_coaching_spl", "Working in coaching + SPL trains", "var(--coach)"],
+    ["misc_le_ecr", "LE/ECR", "var(--le)"], ["misc_ba_positive", "BA +ve"]] },
+  { title: "Working other lobby", color: "var(--ol)", ol: true, items: [["ol_dli_ndls", "DLI/NDLS"], ["ol_ghh", "GHH"], ["ol_dee", "DEE"],
+    ["ol_gzb", "GZB"], ["ol_anvt", "ANVT"], ["ol_rok", "ROK"], ["ol_tkd", "TKD"], ["ol_ssb", "SSB"], ["ol_mtc_lko", "MTC/LKO"],
+    ["ol_krjn", "KRJN"], ["ol_jind", "JHI (Jind)"], ["ol_pnp", "PNP"], ["ol_nzm", "NZM"], ["ol_others", "Others"]] },
+];
+
 function renderReasons(r, U) {
-  const items = [];
-  activeGroups().forEach((g) => {
-    if (g.key === "ol") items.push([LABELS.ol_subtotal, groupVal(g, r), g.color]);
-    else colsOf(g, r).forEach((c) => items.push([LABELS[c] || c, r[c] || 0, g.color]));
+  const secs = SECTIONS.filter((sec) => !sec.ol || state.incOL);
+  const max = Math.max(1, ...secs.flatMap((sec) => sec.items.map(([c]) => r[c] || 0)));
+  const pct = (v) => (U > 0 ? fmtPct((100 * v) / U) : "–");
+  let html = "";
+  secs.forEach((sec) => {
+    const tot = sec.items.reduce((a, [c]) => a + (r[c] || 0), 0);
+    const rows = sec.items.filter(([c]) => !state.hideZero || (r[c] || 0) > 0);
+    if (state.hideZero && tot === 0) return;
+    html += `<div class="rsec"><div><i style="background:${sec.color}"></i>${sec.title}</div><div class="lab">${tot} (${pct(tot)})</div></div>`;
+    html += rows.map(([c, name, col]) => {
+      const v = r[c] || 0;
+      return `<div class="rrow ${v ? "" : "zero"}"><div>${name}</div><div class="bw">
+        <div class="b" style="width:${(78 * v) / max}%;background:${col || sec.color}"></div>
+        <span class="lab">${v} <small>(${pct(v)})</small></span></div></div>`;
+    }).join("");
   });
-  const top = items.filter((x) => x[1] > 0).sort((a, b) => b[1] - a[1]).slice(0, 10);
-  if (!top.length) { $("reasons").innerHTML = `<p class="sub">No staff unavailable.</p>`; return; }
-  const max = top[0][1];
-  $("reasons").innerHTML = top.map(([l, v, c]) =>
-    `<div class="rrow"><div>${l}</div><div class="bw"><div class="b" style="width:${(78 * v) / max}%;background:${c}"></div>
-      <span class="lab">${v} <small>(${fmtPct((100 * v) / U)})</small></span></div></div>`).join("");
+  if (!state.incOL) html += `<p class="sub">Working other lobby is not counted, so it is not listed. Tick the box at the top to include it.</p>`;
+  $("reasons").innerHTML = html;
 }
 
 function renderMatrix(rows, tot) {
