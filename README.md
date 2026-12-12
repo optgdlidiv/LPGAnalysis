@@ -10,7 +10,7 @@ It shows:
 - a lobby × reason table
 - data checks that flag where the sheet's printed totals do not match its own figures
 
-Availability is calculated as OR minus casualty, training, non-drafted and miscellaneous. A tick box chooses whether crew "working other lobby" also count as unavailable. It is on by default. The two sheets don't agree on this: the LPG sheet counts them and the ALP sheet doesn't.
+Availability is calculated as OR minus casualty, training, non-drafted and miscellaneous. Crew "working other lobby" are shown as their own reason and counted as unavailable by default (a tick box turns this off). A separate table shows where they are working. The two sheets don't agree on this: the LPG sheet counts them and the ALP sheet doesn't.
 
 ## Viewing it
 

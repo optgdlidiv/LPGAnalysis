@@ -89,6 +89,7 @@ function render() {
   renderLobbyBars(rows);
   renderReasons(tot);
   renderMatrix(rows, tot);
+  renderOtherLobby(rows, tot);
   renderChecks();
   const lobbies = ["Division", ...rows.map((r) => r.lobby)];
   if (!lobbies.includes(state.trendLobby)) state.trendLobby = "Division";
@@ -159,6 +160,17 @@ function renderMatrix(rows, tot) {
   $("matrix").innerHTML = `<thead><tr><th>Lobby</th><th>SS</th><th>OR</th>${gs.map((g) => `<th title="${g.label}">${g.label.split(" (")[0]}</th>`).join("")}
     <th>Not avail.</th><th>Avail.</th><th>Avail. %</th></tr></thead>
     <tbody>${rows.map((r) => line(r)).join("")}${line(tot, "tot")}</tbody>`;
+}
+
+const OL_NAMES = { ol_dli_ndls: "DLI/NDLS", ol_ghh: "GHH", ol_dee: "DEE", ol_gzb: "GZB", ol_anvt: "ANVT", ol_rok: "ROK",
+  ol_tkd: "TKD", ol_ssb: "SSB", ol_mtc_lko: "MTC/LKO", ol_krjn: "KRJN", ol_jind: "JIND", ol_pnp: "PNP", ol_nzm: "NZM", ol_others: "Others" };
+function renderOtherLobby(rows, tot) {
+  const cols = Object.keys(OL_NAMES).filter((c) => (tot[c] || 0) > 0);
+  const from = rows.filter((r) => (r.ol_subtotal || 0) > 0);
+  if (!from.length) { $("otherLobby").innerHTML = `<tbody><tr><td>No crew working at other lobbies on this day.</td></tr></tbody>`; return; }
+  const line = (r, cls = "") => `<tr class="${cls}"><td>${r.lobby}</td>${cols.map((c) => `<td>${r[c] || ""}</td>`).join("")}<td>${r.ol_subtotal}</td><td>${fmtPct((100 * r.ol_subtotal) / r.or)}</td></tr>`;
+  $("otherLobby").innerHTML = `<thead><tr><th>Home lobby</th>${cols.map((c) => `<th>${OL_NAMES[c]}</th>`).join("")}<th>Total</th><th>% of OR</th></tr></thead>
+    <tbody>${from.map((r) => line(r)).join("")}${line(tot, "tot")}</tbody>`;
 }
 
 function renderChecks() {
