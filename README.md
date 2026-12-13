@@ -4,7 +4,7 @@ A web page that shows how many loco pilots (LPG) and assistant loco pilots (ALP)
 
 Click a lobby tile to see its on-roll, unavailable and available staff and every reason on the sheet, grouped by section, each with its share shown. A link such as `?crew=ALP&lobby=DLI` opens that view directly.
 
-In the lobby panel, a labelled bar chart shows the top five reasons, with one group of bars per day (last 7 days), and clicking any reason (in that chart or in the full list) opens its day-wise trend and a lobby-by-lobby comparison.
+In the lobby panel, a labelled bar chart shows the top five reasons on the selected date, and clicking any reason (in that chart or in the full list) opens its day-wise trend and a lobby-by-lobby comparison.
 
 It shows:
 - the division's on-roll strength, available crew, availability % and change from the day before

@@ -207,7 +207,7 @@ function rowAt(date, lobby) {
 // Clustered bar chart: one cluster per day (last 7 days), one bar per series, value label on each bar.
 // series: [{name, key, color, pts:[{d, v, label}]}]
 function barChart(series, opts = {}) {
-  const dates = state.dates.slice(-7);
+  const dates = opts.dates || state.dates.slice(-7);
   const W = opts.w || 760, H = opts.h || 260, L = 36, R = 10, T = 36, B = 30;
   const raw = Math.max(1, ...series.flatMap((s) => s.pts.filter((p) => dates.includes(p.d)).map((p) => p.v)));
   const stepY = [1, 2, 5, 10, 20, 25, 50, 100, 200, 250, 500].find((k) => k * 4 >= raw) || Math.ceil(raw / 4);
@@ -253,9 +253,9 @@ function renderTopTrend(r) {
       return { d, v, label: `${v} (${u ? fmtPct((100 * v) / u) : "–"})` };
     }).filter(Boolean),
   }));
-  $("topTrend").innerHTML = barChart(series, { showDate: true }) +
+  $("topTrend").innerHTML = barChart(series, { showDate: true, dates: [state.date] }) +
     `<div class="lgd">${series.map((s) => `<button data-reason="${s.key}" class="${s.key === state.reason ? "on" : ""}"><i style="background:${s.color}"></i>${s.name}: ${(s.pts.find((p) => p.d === state.date) || {}).label || 0}</button>`).join("")}</div>` +
-    (state.dates.length === 1 ? `<p class="sub">Bars for each new day appear alongside as daily sheets are added (last 7 days shown).</p>` : "");
+    "";
 }
 
 function renderReasonDetail(r) {
