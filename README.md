@@ -24,7 +24,7 @@ To view it on your own computer, run `python -m http.server` in this folder and 
 
 ## Adding a day's sheet
 
-1. Make `data/daily/YYYY-MM-DD.csv` with the same columns as `data/template.csv`. Put one row per crew type (LPG, ALP) per lobby, plus a `TOTAL` row for each crew type. Copy the most recent file and overwrite its numbers. The easiest source is the department's own Excel file. Photos can be transcribed if the Excel file isn't available.
+1. Date each file by the **position date**: the sheet that arrives each morning shows the previous day, so a sheet received on 13 Dec is `2026-12-12.csv`. Make `data/daily/YYYY-MM-DD.csv` with the same columns as `data/template.csv`. Put one row per crew type (LPG, ALP) per lobby, plus a `TOTAL` row for each crew type. Copy the most recent file and overwrite its numbers. The easiest source is the department's own Excel file. Photos can be transcribed if the Excel file isn't available.
 2. Run `python tools/add_day.py data/daily/YYYY-MM-DD.csv`. It checks that every subtotal adds up and adds the date to `data/index.json`.
 3. Commit and push. The page picks up the new day.
 
@@ -40,7 +40,7 @@ To view it on your own computer, run `python -m http.server` in this folder and 
 | `ol_` | Working other lobby: DLI/NDLS, GHH, DEE, GZB, ANVT, ROK, TKD, SSB, MTC/LKO, KRJN, JIND, PNP, NZM, others, subtotal |
 | `rep_` | Figures as printed on the sheet: total unavailable, % unavailable, available, availability %, % casualties |
 
-## Notes on the 12 Dec 2026 data
+## Notes on the 11 Dec 2026 data (first sheet)
 
 This data was transcribed from photos. Every lobby's figures match the sheet's own subtotals. Points still to confirm with the issuing department:
 - The lobby code between SSB and JHL is `JHI`, which is Jind (confirmed). The "working other lobby" column `JIND` is the same lobby.
