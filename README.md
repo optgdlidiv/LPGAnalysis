@@ -25,6 +25,7 @@ To view it on your own computer, run `python -m http.server` in this folder and 
 ## Adding a day's sheet
 
 1. Date each file by the **position date**: the sheet that arrives each morning shows the previous day, so a sheet received on 13 Dec is `2026-12-12.csv`. Make `data/daily/YYYY-MM-DD.csv` with the same columns as `data/template.csv`. Put one row per crew type (LPG, ALP) per lobby, plus a `TOTAL` row for each crew type. Copy the most recent file and overwrite its numbers. The easiest source is the department's own Excel file. Photos can be transcribed if the Excel file isn't available.
+   If the department sends the PDF, `python tools/pdf_to_csv.py SHEET.pdf YYYY-MM-DD` writes this file for you.
 2. Run `python tools/add_day.py data/daily/YYYY-MM-DD.csv`. It checks that every subtotal adds up and adds the date to `data/index.json`.
 3. Commit and push. The page picks up the new day.
 
