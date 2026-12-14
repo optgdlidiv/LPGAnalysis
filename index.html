@@ -42,10 +42,10 @@
     <div id="reasons"></div>
   </section>
 
-  <section class="card" id="lrCard">
-    <h2>Route knowledge (LR) by section · LPG</h2>
+  <section class="card" id="lrCard" style="display:none">
+    <h2>Route learning (LR) by section · LPG</h2>
     <p class="sub"><span id="lrInfo"></span><br>Each bar is all LPGs of the lobby, coloured by their LR status for that section. "Can work" = not due + due within 15 days. One LPG is counted in every section he holds LR for, so the sections do not add up to the lobby total. Click a section for the split by crew status.</p>
-    <label>Lobby / day <select id="lrPick"></select></label>
+    <label>Day <select id="lrPick"></select></label>
     <div class="legend" id="lrLegend" style="margin-top:10px"></div>
     <div id="lrBars"></div>
     <div id="lrDetail"></div>
@@ -85,7 +85,7 @@
     <ul id="checks"></ul>
   </section>
 </main>
-<footer>Source: daily lobby-wise crew position sheet. Percentages are on OR (on roll). Data files are in <code>data/daily/</code>. LR counts come from the CMS LR report (<code>data/lr/</code>, counts only).</footer>
+<footer>Source: daily lobby-wise crew position sheet. Percentages are on OR (on roll). Data files are in <code>data/daily/</code>. Route learning (LR) counts come from the CMS LR report (<code>data/lr/</code>, counts only).</footer>
 <script src="assets/app.js"></script>
 <script src="assets/lr.js"></script>
 </body>
