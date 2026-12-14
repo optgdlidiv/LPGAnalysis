@@ -96,3 +96,12 @@ svg text{font:11px system-ui,sans-serif;fill:var(--muted)}
 .lgd i{display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:6px}
 svg .pt{cursor:pointer}
 svg text.vl{fill:var(--ink);font-weight:600}
+
+/* LR by section */
+.lrrow{display:grid;grid-template-columns:110px 1fr 120px;gap:10px;align-items:center;margin:5px 0;padding:2px 4px;border-radius:4px;cursor:pointer}
+.lrrow:hover{background:#f0f3f7}
+.lrrow.on{background:#e6edf5;outline:1px solid var(--ink)}
+.lrrow .n{font-weight:600}
+.lrrow .p{font-variant-numeric:tabular-nums}
+.lrrow .p small{color:var(--muted)}
+.lrbar span{border-right:1px solid #fff}
