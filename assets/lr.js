@@ -41,7 +41,11 @@
     const secs = Object.entries(d.sections).sort((a, b) => can(b[1]) - can(a[1]));
     $("lrBars").innerHTML = secs.map(([s, c]) => {
       const segs = CODES.filter((x) => c[x.k]).map((x) =>
-        `<span style="width:${(100 * c[x.k]) / n}%;background:${x.color}" data-tip="${s}: ${x.label} ${c[x.k]} of ${n}"></span>`).join("");
+        {
+        const w = (100 * c[x.k]) / n;
+        const txt = w >= 9 ? `${x.k} ${c[x.k]}` : w >= 2.5 ? `${c[x.k]}` : "";
+        return `<span style="width:${w}%;background:${x.color}" data-tip="${s}: ${x.label} (${x.k}) ${c[x.k]} of ${n}">${txt}</span>`;
+      }).join("");
       return `<div class="lrrow ${st.sec === s ? "on" : ""}" data-sec="${s}"><div class="n">${s}</div>
         <div class="bar lrbar">${segs}</div>
         <div class="p"><b>${can(c)}</b> <small>can work</small></div></div>`;
@@ -65,7 +69,7 @@
       </div>
       <h3>By crew status at print time</h3>
       <p class="sub">Status as shown on the LR report. Who is actually available will come from the availability report later.</p>
-      <div class="tablewrap"><table><thead><tr><th>Crew status</th><th>Can work</th>${CODES.map((x) => `<th>${x.k}</th>`).join("")}<th>Total</th></tr></thead><tbody>
+      <div class="tablewrap"><table><thead><tr><th>Crew status</th><th>Can work</th>${CODES.map((x) => `<th><i class="sw" style="background:${x.color}"></i>${x.k}<br><small>${x.label}</small></th>`).join("")}<th>Total</th></tr></thead><tbody>
       ${rows.map(([k, x]) => `<tr><td>${STATUS[k] || k}</td><td><b>${can(x)}</b></td>${CODES.map((y) => cell(x[y.k])).join("")}<td>${tot(x)}</td></tr>`).join("")}
       <tr class="tot"><td>Total</td><td>${can(c)}</td>${CODES.map((y) => `<td>${sum(y.k) || ""}</td>`).join("")}<td>${tot(c)}</td></tr>
       </tbody></table></div></div>`;

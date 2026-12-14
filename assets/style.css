@@ -105,3 +105,7 @@ svg text.vl{fill:var(--ink);font-weight:600}
 .lrrow .p{font-variant-numeric:tabular-nums}
 .lrrow .p small{color:var(--muted)}
 .lrbar span{border-right:1px solid #fff}
+.lrbar{height:24px}
+.lrbar span{display:flex;align-items:center;justify-content:center;font-size:12px;font-weight:600;color:#1d2330;white-space:nowrap;overflow:hidden}
+#lrDetail th small{font-weight:500}
+#lrDetail th .sw{display:inline-block;width:10px;height:10px;border-radius:2px;margin-right:4px;border:1px solid #c9ced6}
