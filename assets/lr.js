@@ -12,21 +12,37 @@
   const can = (c) => (c.Y || 0) + (c["Y#"] || 0);
   const tot = (c) => Object.values(c).reduce((s, v) => s + v, 0);
   const $ = (id) => document.getElementById(id);
-  const st = { files: [], cur: null, data: null, sec: null };
+  const st = { files: [], cur: null, data: null, sec: null, lobby: null };
+  // Sheet lobby code (dashboard tiles) -> CMS lobby code
+  const SHEET_TO_CMS = { JHI: "JIND" };
+  let ready = false, pending = null;
 
   async function init() {
     try {
       st.files = (await (await fetch("data/lr/index.json", { cache: "no-store" })).json()).files || [];
     } catch { st.files = []; }
-    if (!st.files.length) { $("lrCard").style.display = "none"; return; }
     st.files.sort((a, b) => (a.date < b.date ? 1 : -1));
-    $("lrPick").innerHTML = st.files.map((f, i) => `<option value="${i}">${f.lobby} · ${f.date}</option>`).join("");
     $("lrPick").onchange = (e) => load(+e.target.value);
     $("lrLegend").innerHTML = CODES.map((c) => `<span><i style="background:${c.color};border:1px solid #c9ced6"></i>${c.label} (${c.k})</span>`).join("");
     $("lrBars").onclick = (e) => { const r = e.target.closest("[data-sec]"); if (!r) return; st.sec = st.sec === r.dataset.sec ? null : r.dataset.sec; render(); };
     $("lrDetail").onclick = (e) => { if (e.target.closest(".close")) { st.sec = null; render(); } };
-    load(0);
+    ready = true;
+    if (pending) window.lrSync(pending);
   }
+
+  // Called by app.js on every render: show LR only for the selected lobby tile (LPG only).
+  window.lrSync = (appState) => {
+    if (!ready) { pending = appState; return; }
+    const code = String(appState.sel || "").split(" ")[0].toUpperCase();
+    const cms = SHEET_TO_CMS[code] || code;
+    const idx = st.files.map((f, i) => [f, i]).filter(([f]) => f.lobby === cms);
+    const show = appState.crew === "LPG" && appState.sel !== "Division" && idx.length > 0;
+    $("lrCard").style.display = show ? "" : "none";
+    if (!show || st.lobby === cms) return;
+    st.lobby = cms;
+    $("lrPick").innerHTML = idx.map(([f, i]) => `<option value="${i}">${f.date}</option>`).join("");
+    load(idx[0][1]);
+  };
 
   async function load(i) {
     st.cur = st.files[i];

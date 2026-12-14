@@ -122,6 +122,7 @@ function render() {
   if (!lobbies.includes(state.trendLobby)) state.trendLobby = "Division";
   $("trendLobby").innerHTML = lobbies.map((l) => `<option ${l === state.trendLobby ? "selected" : ""}>${l}</option>`).join("");
   renderTrend();
+  if (window.lrSync) window.lrSync(state);
 }
 
 function renderKPIs(rows, tot) {
