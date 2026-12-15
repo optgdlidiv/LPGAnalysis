@@ -1,8 +1,8 @@
 {
  "report": "LR",
  "lobby": "NZM",
- "printed": "15-12-2026 11:47",
- "fetched": "15-12-2026 11:48",
+ "printed": "15-12-2026 11:57",
+ "fetched": "15-12-2026 11:57",
  "crew_total": 8,
  "desig": {
   "LPG": 8
@@ -57,5 +57,6 @@
    }
   }
  },
+ "split_by_train": [],
  "problems": {}
 }

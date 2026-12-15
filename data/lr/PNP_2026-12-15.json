@@ -1,8 +1,8 @@
 {
  "report": "LR",
  "lobby": "PNP",
- "printed": "15-12-2026 11:48",
- "fetched": "15-12-2026 11:49",
+ "printed": "15-12-2026 11:58",
+ "fetched": "15-12-2026 11:59",
  "crew_total": 71,
  "desig": {
   "LPG": 71
@@ -401,5 +401,11 @@
    }
   }
  },
- "problems": {}
+ "split_by_train": [],
+ "problems": {
+  "code Y# vs date (0 d) in JIND-PNP 15171": 1,
+  "code Y# vs date (0 d) in JIND-ROK 15171": 1,
+  "code Y# vs date (0 d) in ROK-PNP 22504": 1,
+  "code Y# vs date (0 d) in ROK-PNP 24618": 1
+ }
 }

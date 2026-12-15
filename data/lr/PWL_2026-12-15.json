@@ -1,8 +1,8 @@
 {
  "report": "LR",
  "lobby": "PWL",
- "printed": "15-12-2026 11:48",
- "fetched": "15-12-2026 11:48",
+ "printed": "15-12-2026 11:58",
+ "fetched": "15-12-2026 11:58",
  "crew_total": 22,
  "desig": {
   "LPG": 22
@@ -335,5 +335,6 @@
    }
   }
  },
+ "split_by_train": [],
  "problems": {}
 }

@@ -1,8 +1,8 @@
 {
  "report": "LR",
  "lobby": "KRJN",
- "printed": "15-12-2026 11:50",
- "fetched": "15-12-2026 11:51",
+ "printed": "15-12-2026 12:01",
+ "fetched": "15-12-2026 12:01",
  "crew_total": 53,
  "desig": {
   "LPG": 53
@@ -343,5 +343,6 @@
    }
   }
  },
+ "split_by_train": [],
  "problems": {}
 }

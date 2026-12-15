@@ -1,8 +1,8 @@
 {
  "report": "LR",
  "lobby": "MTC",
- "printed": "15-12-2026 11:49",
- "fetched": "15-12-2026 11:49",
+ "printed": "15-12-2026 11:59",
+ "fetched": "15-12-2026 11:59",
  "crew_total": 41,
  "desig": {
   "LPG": 41
@@ -10,8 +10,7 @@
  "status": {
   "REST": 31,
   "LEAVE": 3,
-  "SIGNON": 6,
-  "BOOKED": 1
+  "SIGNON": 7
  },
  "sections": {
   "SRE-PKYN": {
@@ -92,11 +91,8 @@
     "N": 3
    },
    "SIGNON": {
-    "N": 5,
+    "N": 6,
     "Y*": 1
-   },
-   "BOOKED": {
-    "N": 1
    }
   },
   "PKYN-KRJN": {
@@ -109,10 +105,7 @@
     "Y": 3
    },
    "SIGNON": {
-    "Y": 6
-   },
-   "BOOKED": {
-    "Y": 1
+    "Y": 7
    }
   },
   "KRJN-PKYN": {
@@ -125,10 +118,7 @@
     "Y": 3
    },
    "SIGNON": {
-    "Y": 6
-   },
-   "BOOKED": {
-    "Y": 1
+    "Y": 7
    }
   },
   "PKYN-SRE": {
@@ -140,10 +130,7 @@
     "Y*": 3
    },
    "SIGNON": {
-    "Y*": 6
-   },
-   "BOOKED": {
-    "Y*": 1
+    "Y*": 7
    }
   },
   "KRJ-KRJN": {
@@ -155,10 +142,7 @@
     "N": 3
    },
    "SIGNON": {
-    "N": 6
-   },
-   "BOOKED": {
-    "N": 1
+    "N": 7
    }
   },
   "MTC-KRJ": {
@@ -171,9 +155,7 @@
     "Y": 3
    },
    "SIGNON": {
-    "Y": 6
-   },
-   "BOOKED": {
+    "Y": 6,
     "Y*": 1
    }
   },
@@ -187,11 +169,8 @@
     "Y": 1
    },
    "SIGNON": {
-    "Y": 4,
+    "Y": 5,
     "Y*": 2
-   },
-   "BOOKED": {
-    "Y": 1
    }
   },
   "MTC-SRE": {
@@ -205,11 +184,8 @@
     "Y": 2
    },
    "SIGNON": {
-    "Y": 4,
+    "Y": 5,
     "Y*": 2
-   },
-   "BOOKED": {
-    "Y": 1
    }
   },
   "KRJN-KRJ": {
@@ -223,10 +199,7 @@
    },
    "SIGNON": {
     "Y*": 4,
-    "N": 2
-   },
-   "BOOKED": {
-    "N": 1
+    "N": 3
    }
   },
   "KRJ-MTC": {
@@ -240,11 +213,8 @@
    },
    "SIGNON": {
     "Y*": 1,
-    "Y": 4,
+    "Y": 5,
     "Y#": 1
-   },
-   "BOOKED": {
-    "Y": 1
    }
   },
   "KRJN-MTC": {
@@ -258,10 +228,7 @@
    },
    "SIGNON": {
     "Y*": 4,
-    "Y$": 2
-   },
-   "BOOKED": {
-    "Y$": 1
+    "Y$": 3
    }
   },
   "KRJ-GZB": {
@@ -274,10 +241,7 @@
     "N": 2
    },
    "SIGNON": {
-    "N": 6
-   },
-   "BOOKED": {
-    "N": 1
+    "N": 7
    }
   },
   "SRE-MTC": {
@@ -291,10 +255,7 @@
    },
    "SIGNON": {
     "Y": 5,
-    "Y*": 1
-   },
-   "BOOKED": {
-    "Y*": 1
+    "Y*": 2
    }
   },
   "MTC-GZB": {
@@ -309,12 +270,9 @@
     "Y*": 1
    },
    "SIGNON": {
-    "Y": 4,
+    "Y": 5,
     "Y*": 1,
     "Y#": 1
-   },
-   "BOOKED": {
-    "Y": 1
    }
   },
   "MTC-KRJN": {
@@ -326,14 +284,13 @@
     "Y$": 3
    },
    "SIGNON": {
-    "Y$": 6
-   },
-   "BOOKED": {
+    "Y$": 6,
     "Y*": 1
    }
   }
  },
+ "split_by_train": [],
  "problems": {
-  "code Y* vs date (0 d) in KRJN-MTC 29516": 1
+  "code Y# vs date (0 d) in KRJ-MTC 29516": 1
  }
 }

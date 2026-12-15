@@ -1,8 +1,8 @@
 {
  "report": "LR",
  "lobby": "ROK",
- "printed": "15-12-2026 11:49",
- "fetched": "15-12-2026 11:49",
+ "printed": "15-12-2026 11:59",
+ "fetched": "15-12-2026 11:59",
  "crew_total": 39,
  "desig": {
   "LPG": 39
@@ -468,5 +468,6 @@
    }
   }
  },
+ "split_by_train": [],
  "problems": {}
 }
