@@ -18,7 +18,7 @@
   // Private name list: the VIEWER Apps Script web app (cms-automation/apps_script/viewer.gs), "Only myself" access,
   // so names open only after Google sign-in with the owner's account. Nothing with names is stored in this repo.
   // Paste its /exec URL here; leave "" to hide the name links.
-  const VIEWER_URL = "";
+  const VIEWER_URL = "https://script.google.com/macros/s/AKfycbwHobMZdoHxgdhuHLIWW6RWcUg34qoClTKvAsGl4W10KVoEqm2gKCFxESVvnY-Q96bO/exec";
   const vlink = (q) => VIEWER_URL + (Object.values(q).some(Boolean) ? "?" : "") + Object.entries(q).filter(([, v]) => v).map(([k, v]) => `${k}=${encodeURIComponent(v)}`).join("&");
   const ext = (href, text, cls = "") => `<a class="${cls}" href="${href}" target="_blank" rel="noopener">${text}</a>`;
   let ready = false, pending = null;
