@@ -1,0 +1,339 @@
+{
+ "report": "LR",
+ "lobby": "MTC",
+ "printed": "15-12-2026 11:49",
+ "fetched": "15-12-2026 11:49",
+ "crew_total": 41,
+ "desig": {
+  "LPG": 41
+ },
+ "status": {
+  "REST": 31,
+  "LEAVE": 3,
+  "SIGNON": 6,
+  "BOOKED": 1
+ },
+ "sections": {
+  "SRE-PKYN": {
+   "N": 33,
+   "Y*": 8
+  },
+  "PKYN-KRJN": {
+   "Y*": 2,
+   "Y": 38,
+   "Y#": 1
+  },
+  "KRJN-PKYN": {
+   "Y*": 3,
+   "Y": 37,
+   "Y#": 1
+  },
+  "PKYN-SRE": {
+   "N": 2,
+   "Y*": 39
+  },
+  "KRJ-KRJN": {
+   "N": 38,
+   "Y*": 3
+  },
+  "MTC-KRJ": {
+   "Y*": 4,
+   "Y": 36,
+   "Y#": 1
+  },
+  "GZB-MTC": {
+   "Y": 25,
+   "Y*": 16
+  },
+  "MTC-SRE": {
+   "Y": 32,
+   "Y*": 8,
+   "Y#": 1
+  },
+  "KRJN-KRJ": {
+   "N": 20,
+   "Y*": 21
+  },
+  "KRJ-MTC": {
+   "Y*": 11,
+   "Y": 26,
+   "Y#": 4
+  },
+  "KRJN-MTC": {
+   "Y*": 26,
+   "Y$": 15
+  },
+  "KRJ-GZB": {
+   "N": 39,
+   "Y*": 2
+  },
+  "SRE-MTC": {
+   "Y": 25,
+   "Y*": 14,
+   "Y#": 2
+  },
+  "MTC-GZB": {
+   "Y": 29,
+   "Y#": 3,
+   "Y*": 9
+  },
+  "MTC-KRJN": {
+   "Y*": 7,
+   "Y$": 34
+  }
+ },
+ "sections_by_status": {
+  "SRE-PKYN": {
+   "REST": {
+    "N": 24,
+    "Y*": 7
+   },
+   "LEAVE": {
+    "N": 3
+   },
+   "SIGNON": {
+    "N": 5,
+    "Y*": 1
+   },
+   "BOOKED": {
+    "N": 1
+   }
+  },
+  "PKYN-KRJN": {
+   "REST": {
+    "Y*": 2,
+    "Y": 28,
+    "Y#": 1
+   },
+   "LEAVE": {
+    "Y": 3
+   },
+   "SIGNON": {
+    "Y": 6
+   },
+   "BOOKED": {
+    "Y": 1
+   }
+  },
+  "KRJN-PKYN": {
+   "REST": {
+    "Y*": 3,
+    "Y": 27,
+    "Y#": 1
+   },
+   "LEAVE": {
+    "Y": 3
+   },
+   "SIGNON": {
+    "Y": 6
+   },
+   "BOOKED": {
+    "Y": 1
+   }
+  },
+  "PKYN-SRE": {
+   "REST": {
+    "N": 2,
+    "Y*": 29
+   },
+   "LEAVE": {
+    "Y*": 3
+   },
+   "SIGNON": {
+    "Y*": 6
+   },
+   "BOOKED": {
+    "Y*": 1
+   }
+  },
+  "KRJ-KRJN": {
+   "REST": {
+    "N": 28,
+    "Y*": 3
+   },
+   "LEAVE": {
+    "N": 3
+   },
+   "SIGNON": {
+    "N": 6
+   },
+   "BOOKED": {
+    "N": 1
+   }
+  },
+  "MTC-KRJ": {
+   "REST": {
+    "Y*": 3,
+    "Y": 27,
+    "Y#": 1
+   },
+   "LEAVE": {
+    "Y": 3
+   },
+   "SIGNON": {
+    "Y": 6
+   },
+   "BOOKED": {
+    "Y*": 1
+   }
+  },
+  "GZB-MTC": {
+   "REST": {
+    "Y": 19,
+    "Y*": 12
+   },
+   "LEAVE": {
+    "Y*": 2,
+    "Y": 1
+   },
+   "SIGNON": {
+    "Y": 4,
+    "Y*": 2
+   },
+   "BOOKED": {
+    "Y": 1
+   }
+  },
+  "MTC-SRE": {
+   "REST": {
+    "Y": 25,
+    "Y*": 5,
+    "Y#": 1
+   },
+   "LEAVE": {
+    "Y*": 1,
+    "Y": 2
+   },
+   "SIGNON": {
+    "Y": 4,
+    "Y*": 2
+   },
+   "BOOKED": {
+    "Y": 1
+   }
+  },
+  "KRJN-KRJ": {
+   "REST": {
+    "N": 16,
+    "Y*": 15
+   },
+   "LEAVE": {
+    "N": 1,
+    "Y*": 2
+   },
+   "SIGNON": {
+    "Y*": 4,
+    "N": 2
+   },
+   "BOOKED": {
+    "N": 1
+   }
+  },
+  "KRJ-MTC": {
+   "REST": {
+    "Y*": 10,
+    "Y": 18,
+    "Y#": 3
+   },
+   "LEAVE": {
+    "Y": 3
+   },
+   "SIGNON": {
+    "Y*": 1,
+    "Y": 4,
+    "Y#": 1
+   },
+   "BOOKED": {
+    "Y": 1
+   }
+  },
+  "KRJN-MTC": {
+   "REST": {
+    "Y*": 20,
+    "Y$": 11
+   },
+   "LEAVE": {
+    "Y$": 1,
+    "Y*": 2
+   },
+   "SIGNON": {
+    "Y*": 4,
+    "Y$": 2
+   },
+   "BOOKED": {
+    "Y$": 1
+   }
+  },
+  "KRJ-GZB": {
+   "REST": {
+    "N": 30,
+    "Y*": 1
+   },
+   "LEAVE": {
+    "Y*": 1,
+    "N": 2
+   },
+   "SIGNON": {
+    "N": 6
+   },
+   "BOOKED": {
+    "N": 1
+   }
+  },
+  "SRE-MTC": {
+   "REST": {
+    "Y": 20,
+    "Y*": 9,
+    "Y#": 2
+   },
+   "LEAVE": {
+    "Y*": 3
+   },
+   "SIGNON": {
+    "Y": 5,
+    "Y*": 1
+   },
+   "BOOKED": {
+    "Y*": 1
+   }
+  },
+  "MTC-GZB": {
+   "REST": {
+    "Y": 23,
+    "Y*": 7,
+    "Y#": 1
+   },
+   "LEAVE": {
+    "Y#": 1,
+    "Y": 1,
+    "Y*": 1
+   },
+   "SIGNON": {
+    "Y": 4,
+    "Y*": 1,
+    "Y#": 1
+   },
+   "BOOKED": {
+    "Y": 1
+   }
+  },
+  "MTC-KRJN": {
+   "REST": {
+    "Y*": 6,
+    "Y$": 25
+   },
+   "LEAVE": {
+    "Y$": 3
+   },
+   "SIGNON": {
+    "Y$": 6
+   },
+   "BOOKED": {
+    "Y*": 1
+   }
+  }
+ },
+ "problems": {
+  "code Y* vs date (0 d) in KRJN-MTC 29516": 1
+ }
+}

@@ -1,0 +1,223 @@
+{
+ "report": "LR",
+ "lobby": "JHL",
+ "printed": "15-12-2026 11:50",
+ "fetched": "15-12-2026 11:50",
+ "crew_total": 9,
+ "desig": {
+  "LPG": 9
+ },
+ "status": {
+  "SIGNON": 5,
+  "NONRUN": 1,
+  "REST": 3
+ },
+ "sections": {
+  "JHL-HMH": {
+   "Y": 9
+  },
+  "HMH-SOG": {
+   "Y": 5,
+   "Y#": 4
+  },
+  "SOG-HMH": {
+   "Y": 9
+  },
+  "JHL-JIND": {
+   "Y": 9
+  },
+  "HMH-JIND": {
+   "Y": 9
+  },
+  "DUI-JHL": {
+   "Y*": 4,
+   "N": 4,
+   "Y": 1
+  },
+  "SSB-JIND": {
+   "Y": 9
+  },
+  "JIND-JHL": {
+   "Y": 9
+  },
+  "HSR-JHL": {
+   "Y": 2,
+   "Y*": 2,
+   "N": 5
+  },
+  "HMH-BTI": {
+   "Y": 9
+  },
+  "JHL-DUI": {
+   "Y*": 5,
+   "N": 3,
+   "Y": 1
+  },
+  "JIND-SSB": {
+   "Y": 9
+  },
+  "JHL-HSR": {
+   "Y": 2,
+   "Y*": 2,
+   "N": 5
+  }
+ },
+ "sections_by_status": {
+  "JHL-HMH": {
+   "SIGNON": {
+    "Y": 5
+   },
+   "NONRUN": {
+    "Y": 1
+   },
+   "REST": {
+    "Y": 3
+   }
+  },
+  "HMH-SOG": {
+   "SIGNON": {
+    "Y": 3,
+    "Y#": 2
+   },
+   "NONRUN": {
+    "Y": 1
+   },
+   "REST": {
+    "Y#": 2,
+    "Y": 1
+   }
+  },
+  "SOG-HMH": {
+   "SIGNON": {
+    "Y": 5
+   },
+   "NONRUN": {
+    "Y": 1
+   },
+   "REST": {
+    "Y": 3
+   }
+  },
+  "JHL-JIND": {
+   "SIGNON": {
+    "Y": 5
+   },
+   "NONRUN": {
+    "Y": 1
+   },
+   "REST": {
+    "Y": 3
+   }
+  },
+  "HMH-JIND": {
+   "SIGNON": {
+    "Y": 5
+   },
+   "NONRUN": {
+    "Y": 1
+   },
+   "REST": {
+    "Y": 3
+   }
+  },
+  "DUI-JHL": {
+   "SIGNON": {
+    "Y*": 2,
+    "N": 2,
+    "Y": 1
+   },
+   "NONRUN": {
+    "Y*": 1
+   },
+   "REST": {
+    "Y*": 1,
+    "N": 2
+   }
+  },
+  "SSB-JIND": {
+   "SIGNON": {
+    "Y": 5
+   },
+   "NONRUN": {
+    "Y": 1
+   },
+   "REST": {
+    "Y": 3
+   }
+  },
+  "JIND-JHL": {
+   "SIGNON": {
+    "Y": 5
+   },
+   "NONRUN": {
+    "Y": 1
+   },
+   "REST": {
+    "Y": 3
+   }
+  },
+  "HSR-JHL": {
+   "SIGNON": {
+    "Y": 2,
+    "Y*": 2,
+    "N": 1
+   },
+   "NONRUN": {
+    "N": 1
+   },
+   "REST": {
+    "N": 3
+   }
+  },
+  "HMH-BTI": {
+   "SIGNON": {
+    "Y": 5
+   },
+   "NONRUN": {
+    "Y": 1
+   },
+   "REST": {
+    "Y": 3
+   }
+  },
+  "JHL-DUI": {
+   "SIGNON": {
+    "Y*": 2,
+    "N": 2,
+    "Y": 1
+   },
+   "NONRUN": {
+    "Y*": 1
+   },
+   "REST": {
+    "Y*": 2,
+    "N": 1
+   }
+  },
+  "JIND-SSB": {
+   "SIGNON": {
+    "Y": 5
+   },
+   "NONRUN": {
+    "Y": 1
+   },
+   "REST": {
+    "Y": 3
+   }
+  },
+  "JHL-HSR": {
+   "SIGNON": {
+    "Y": 2,
+    "Y*": 2,
+    "N": 1
+   },
+   "NONRUN": {
+    "N": 1
+   },
+   "REST": {
+    "N": 3
+   }
+  }
+ },
+ "problems": {}
+}
