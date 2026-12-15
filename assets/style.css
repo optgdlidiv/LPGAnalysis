@@ -98,7 +98,7 @@ svg .pt{cursor:pointer}
 svg text.vl{fill:var(--ink);font-weight:600}
 
 /* LR by section */
-.lrrow{display:grid;grid-template-columns:110px 1fr 120px;gap:10px;align-items:center;margin:5px 0;padding:2px 4px;border-radius:4px;cursor:pointer}
+.lrrow{display:grid;grid-template-columns:150px 1fr 120px;gap:10px;align-items:center;margin:5px 0;padding:2px 4px;border-radius:4px;cursor:pointer}
 .lrrow:hover{background:#f0f3f7}
 .lrrow.on{background:#e6edf5;outline:1px solid var(--ink)}
 .lrrow .n{font-weight:600}
