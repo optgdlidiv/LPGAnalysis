@@ -15,6 +15,12 @@
   const st = { files: [], cur: null, data: null, sec: null, lobby: null };
   // Sheet lobby code (dashboard tiles) -> CMS lobby code
   const SHEET_TO_CMS = { JHI: "JIND" };
+  // Private name list: the VIEWER Apps Script web app (cms-automation/apps_script/viewer.gs), "Only myself" access,
+  // so names open only after Google sign-in with the owner's account. Nothing with names is stored in this repo.
+  // Paste its /exec URL here; leave "" to hide the name links.
+  const VIEWER_URL = "";
+  const vlink = (q) => VIEWER_URL + (Object.values(q).some(Boolean) ? "?" : "") + Object.entries(q).filter(([, v]) => v).map(([k, v]) => `${k}=${encodeURIComponent(v)}`).join("&");
+  const ext = (href, text, cls = "") => `<a class="${cls}" href="${href}" target="_blank" rel="noopener">${text}</a>`;
   let ready = false, pending = null;
 
   async function init() {
@@ -60,8 +66,15 @@
     const tot = (o) => v(o, "hq_now") + v(o, "hq_next") + v(o, "os_now") + v(o, "os_next");
     const order = Object.keys(st.data.sections).sort((a, b) => can(st.data.sections[b]) - can(st.data.sections[a]));
     const from = Object.entries(L.os_from || {}).map(([k, n]) => `${k} ${n}`).join(", ");
+    const lob = st.data.lobby, V = !!VIEWER_URL;
+    const cell = (o, k, s, grp) => { const n = v(o, k); return n && V ? ext(vlink({ lobby: lob, sec: s, grp }), n) : (n || ""); };
+    const names = V ? `<div class="namebar">Names (private, Google sign-in):
+        ${ext(vlink({ lobby: lob }), `${lob} available LPGs`, "nbtn")}
+        ${ext(vlink({ lobby: lob, format: "csv" }), `Download ${lob} list`, "nbtn ghost")}
+        ${ext(vlink({}), "All available LPGs (names)", "nbtn")}
+        ${ext(vlink({ format: "csv" }), "Download all", "nbtn ghost")}</div>` : "";
     $("lrAvail").innerHTML = `
-      <h3>Available LPGs at ${st.data.lobby}: now and next ${A.window_h} h</h3>
+      <h3>Available LPGs at ${st.data.lobby}: now and next ${A.window_h} h</h3>${names}
       <p class="sub">From the CMS rest report printed ${A.printed} (window to ${A.until}). "Now" = rest already over and still on the rest list;
         "next ${A.window_h} h" = coming out of rest by ${A.until.split(" ")[1]}. HQ = ${st.data.lobby} crew; OS = outstation crew of other lobbies resting here,
         checked against their own lobby's LR. Counted under every section where the LR is Y or Y#.</p>
@@ -71,7 +84,7 @@
         <div class="dstat"><div class="l">Data checks</div><div class="v">${(L.lr_unknown || 0) + (L.stale || 0)}</div><div class="p">${L.lr_unknown || 0} without LR data · ${L.stale || 0} with rest ended over 24 h ago (left out)</div></div>
       </div>
       <div class="tablewrap"><table><thead><tr><th>Section</th><th>HQ now</th><th>HQ next ${A.window_h} h</th><th>OS now</th><th>OS next ${A.window_h} h</th><th>Total</th></tr></thead><tbody>
-      ${order.map((s) => { const o = L.sections[s] || {}; return `<tr><td>${s}</td><td>${v(o, "hq_now") || ""}</td><td>${v(o, "hq_next") || ""}</td><td>${v(o, "os_now") || ""}</td><td>${v(o, "os_next") || ""}</td><td><b>${tot(o)}</b></td></tr>`; }).join("")}
+      ${order.map((s) => { const o = L.sections[s] || {}; return `<tr><td>${V && tot(o) ? ext(vlink({ lobby: lob, sec: s }), s) : s}</td><td>${cell(o, "hq_now", s, "HQ")}</td><td>${cell(o, "hq_next", s, "HQ")}</td><td>${cell(o, "os_now", s, "OS")}</td><td>${cell(o, "os_next", s, "OS")}</td><td><b>${tot(o) && V ? ext(vlink({ lobby: lob, sec: s }), tot(o)) : tot(o)}</b></td></tr>`; }).join("")}
       </tbody></table></div>`;
   }
 

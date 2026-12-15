@@ -109,3 +109,6 @@ svg text.vl{fill:var(--ink);font-weight:600}
 .lrbar span{display:flex;align-items:center;justify-content:center;font-size:12px;font-weight:600;color:#1d2330;white-space:nowrap;overflow:hidden}
 #lrDetail th small{font-weight:500}
 #lrDetail th .sw{display:inline-block;width:10px;height:10px;border-radius:2px;margin-right:4px;border:1px solid #c9ced6}
+.namebar{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:8px 0 4px;font-size:13px;color:var(--muted)}
+.nbtn{display:inline-block;padding:5px 12px;border-radius:6px;background:var(--ink);color:#fff;text-decoration:none;font-weight:600}
+.nbtn.ghost{background:#fff;color:var(--ink);border:1px solid var(--line)}
