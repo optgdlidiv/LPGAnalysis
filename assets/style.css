@@ -112,3 +112,5 @@ svg text.vl{fill:var(--ink);font-weight:600}
 .namebar{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:8px 0 4px;font-size:13px;color:var(--muted)}
 .nbtn{display:inline-block;padding:5px 12px;border-radius:6px;background:var(--ink);color:#fff;text-decoration:none;font-weight:600}
 .nbtn.ghost{background:#fff;color:var(--ink);border:1px solid var(--line)}
+.asof{display:inline-block;margin:4px 0 6px;padding:6px 10px;border-radius:6px;background:#eef6ff;border:1px solid #cfe3fb;font-size:13px}
+.asof .old{color:var(--cas);font-weight:700}

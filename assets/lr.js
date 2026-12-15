@@ -59,6 +59,16 @@
     st.sec = null; render();
   }
 
+  // "15-12-2026 17:17" -> Date / "5:17 PM, 15 Dec"
+  const parseT = (t) => { const m = /(\d+)-(\d+)-(\d+)\s+(\d+):(\d+)/.exec(t || ""); return m ? new Date(+m[3], m[2] - 1, +m[1], +m[4], +m[5]) : null; };
+  const fmtT = (t) => { const d = parseT(t); return d ? d.toLocaleTimeString("en-IN", { hour: "numeric", minute: "2-digit", hour12: true }) + ", " + d.toLocaleDateString("en-IN", { day: "numeric", month: "short" }) : t; };
+  function asof(t, what) {
+    const d = parseT(t); if (!d) return `${what} ${t}`;
+    const min = Math.round((Date.now() - d) / 60000);
+    const ago = min < 1 ? "just now" : min < 60 ? `${min} min ago` : min < 1440 ? `${Math.floor(min / 60)} h ${min % 60} min ago` : `${Math.floor(min / 1440)} days ago`;
+    return `<b>${what} at ${fmtT(t)}</b> <span class="${min > 120 ? "old" : ""}">(${ago})</span>`;
+  }
+
   function renderAvail() {
     const A = st.avail, L = A && A.lobbies && A.lobbies[st.data.lobby];
     if (!L) { $("lrAvail").innerHTML = ""; return; }
@@ -74,8 +84,9 @@
         ${ext(vlink({}), "All available LPGs (names)", "nbtn")}
         ${ext(vlink({ format: "csv" }), "Download all", "nbtn ghost")}</div>` : "";
     $("lrAvail").innerHTML = `
-      <h3>Available LPGs at ${st.data.lobby}: now and next ${A.window_h} h</h3>${names}
-      <p class="sub">From the CMS rest report printed ${A.printed} (window to ${A.until}). "Now" = rest already over and still on the rest list;
+      <h3>Available LPGs at ${st.data.lobby}: now and next ${A.window_h} h</h3>
+      <div class="asof">${asof(A.printed, "CMS rest report fetched")} · counts up to ${fmtT(A.until)} · LR report of ${fmtT(st.data.printed)}</div>${names}
+      <p class="sub">"Now" = rest already over and still on the rest list;
         "next ${A.window_h} h" = coming out of rest by ${A.until.split(" ")[1]}. HQ = ${st.data.lobby} crew; OS = outstation crew of other lobbies resting here,
         checked against their own lobby's LR. Counted under every section where the LR is Y or Y#.</p>
       <div class="dstats">
