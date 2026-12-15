@@ -16,6 +16,10 @@ It shows:
 
 Availability is OR minus casualty, training, non-drafted, miscellaneous and crew working at other lobbies. Crew working at other lobbies are always counted as unavailable and are also listed in their own table. (The ALP sheet itself leaves them out of its total, so its printed availability is higher.)
 
+## LPG names (private)
+
+The dashboard itself shows counts only. Names of available LPGs live in a private Google Sheet, shown by the viewer web app from the `cms-automation` repository (`apps_script/viewer.gs`), which opens only after Google sign-in with the owner's account. Once `VIEWER_URL` in `assets/lr.js` holds that web app's `/exec` URL, the "Available LPGs" table links every section and count to the matching name list, and buttons open or download (Excel CSV) the lobby's list or all lobbies. While `VIEWER_URL` is empty the links are hidden.
+
 ## Viewing it
 
 Turn on GitHub Pages for this repository (Settings → Pages → Deploy from branch → `main`, folder `/`). The page will then be at `https://optgdlidiv.github.io/LPGAnalysis/`.
