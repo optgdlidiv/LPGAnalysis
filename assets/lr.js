@@ -47,7 +47,32 @@
   async function load(i) {
     st.cur = st.files[i];
     st.data = await (await fetch(`data/lr/${st.cur.file}`, { cache: "no-store" })).json();
+    if (st.avail === undefined) {
+      try { st.avail = await (await fetch("data/avail/latest.json", { cache: "no-store" })).json(); } catch { st.avail = null; }
+    }
     st.sec = null; render();
+  }
+
+  function renderAvail() {
+    const A = st.avail, L = A && A.lobbies && A.lobbies[st.data.lobby];
+    if (!L) { $("lrAvail").innerHTML = ""; return; }
+    const c = L.crew || {}, v = (o, k) => (o && o[k]) || 0;
+    const tot = (o) => v(o, "hq_now") + v(o, "hq_next") + v(o, "os_now") + v(o, "os_next");
+    const order = Object.keys(st.data.sections).sort((a, b) => can(st.data.sections[b]) - can(st.data.sections[a]));
+    const from = Object.entries(L.os_from || {}).map(([k, n]) => `${k} ${n}`).join(", ");
+    $("lrAvail").innerHTML = `
+      <h3>Available LPGs at ${st.data.lobby}: now and next ${A.window_h} h</h3>
+      <p class="sub">From the CMS rest report printed ${A.printed} (window to ${A.until}). "Now" = rest already over and still on the rest list;
+        "next ${A.window_h} h" = coming out of rest by ${A.until.split(" ")[1]}. HQ = ${st.data.lobby} crew; OS = outstation crew of other lobbies resting here,
+        checked against their own lobby's LR. Counted under every section where the LR is Y or Y#.</p>
+      <div class="dstats">
+        <div class="dstat av"><div class="l">HQ crew (${st.data.lobby})</div><div class="v">${v(c, "hq_now") + v(c, "hq_next")}</div><div class="p">${v(c, "hq_now")} now · ${v(c, "hq_next")} in next ${A.window_h} h</div></div>
+        <div class="dstat"><div class="l">OS crew (other lobbies)</div><div class="v">${v(c, "os_now") + v(c, "os_next")}</div><div class="p">${v(c, "os_now")} now · ${v(c, "os_next")} in next ${A.window_h} h${from ? " · " + from : ""}</div></div>
+        <div class="dstat"><div class="l">Data checks</div><div class="v">${(L.lr_unknown || 0) + (L.stale || 0)}</div><div class="p">${L.lr_unknown || 0} without LR data · ${L.stale || 0} with rest ended over 24 h ago (left out)</div></div>
+      </div>
+      <div class="tablewrap"><table><thead><tr><th>Section</th><th>HQ now</th><th>HQ next ${A.window_h} h</th><th>OS now</th><th>OS next ${A.window_h} h</th><th>Total</th></tr></thead><tbody>
+      ${order.map((s) => { const o = L.sections[s] || {}; return `<tr><td>${s}</td><td>${v(o, "hq_now") || ""}</td><td>${v(o, "hq_next") || ""}</td><td>${v(o, "os_now") || ""}</td><td>${v(o, "os_next") || ""}</td><td><b>${tot(o)}</b></td></tr>`; }).join("")}
+      </tbody></table></div>`;
   }
 
   function render() {
@@ -67,6 +92,7 @@
         <div class="p"><b>${can(c)}</b> <small>can work</small></div></div>`;
     }).join("");
     renderDetail();
+    renderAvail();
   }
 
   function renderDetail() {
