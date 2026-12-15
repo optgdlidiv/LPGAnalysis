@@ -1,20 +1,21 @@
 {
  "report": "LR",
  "lobby": "PNP",
- "printed": "15-12-2026 11:58",
- "fetched": "15-12-2026 11:59",
+ "printed": "15-12-2026 13:18",
+ "fetched": "15-12-2026 13:18",
  "crew_total": 71,
  "desig": {
   "LPG": 71
  },
  "status": {
-  "REST": 45,
+  "REST": 47,
   "LEAVE": 8,
   "BOOKED": 1,
   "NONRUN": 2,
   "SIGNON": 8,
-  "SGNOFF": 3,
-  "ABSEN": 4
+  "ABSEN": 3,
+  "CALLED": 1,
+  "SGNOFF": 1
  },
  "sections": {
   "PNP-KKDE": {
@@ -77,7 +78,7 @@
  "sections_by_status": {
   "PNP-KKDE": {
    "REST": {
-    "Y": 45
+    "Y": 47
    },
    "LEAVE": {
     "Y": 8
@@ -92,16 +93,19 @@
    "SIGNON": {
     "Y": 8
    },
-   "SGNOFF": {
+   "ABSEN": {
     "Y": 3
    },
-   "ABSEN": {
-    "Y": 4
+   "CALLED": {
+    "Y": 1
+   },
+   "SGNOFF": {
+    "Y": 1
    }
   },
   "ROK-PNP": {
    "REST": {
-    "Y": 42,
+    "Y": 44,
     "Y#": 1,
     "Y*": 2
    },
@@ -117,17 +121,20 @@
    "SIGNON": {
     "Y": 8
    },
-   "SGNOFF": {
-    "Y": 3
-   },
    "ABSEN": {
-    "Y": 3,
+    "Y": 2,
     "Y*": 1
+   },
+   "CALLED": {
+    "Y": 1
+   },
+   "SGNOFF": {
+    "Y": 1
    }
   },
   "PNP-ROK": {
    "REST": {
-    "Y": 44,
+    "Y": 46,
     "Y*": 1
    },
    "LEAVE": {
@@ -142,16 +149,19 @@
    "SIGNON": {
     "Y": 8
    },
-   "SGNOFF": {
+   "ABSEN": {
     "Y": 3
    },
-   "ABSEN": {
-    "Y": 4
+   "CALLED": {
+    "Y": 1
+   },
+   "SGNOFF": {
+    "Y": 1
    }
   },
   "UMB-PNP": {
    "REST": {
-    "Y": 44,
+    "Y": 46,
     "Y*": 1
    },
    "LEAVE": {
@@ -166,16 +176,19 @@
    "SIGNON": {
     "Y": 8
    },
-   "SGNOFF": {
+   "ABSEN": {
     "Y": 3
    },
-   "ABSEN": {
-    "Y": 4
+   "CALLED": {
+    "Y": 1
+   },
+   "SGNOFF": {
+    "Y": 1
    }
   },
   "KKDE-PNP": {
    "REST": {
-    "Y": 45
+    "Y": 47
    },
    "LEAVE": {
     "Y": 8
@@ -189,16 +202,19 @@
    "SIGNON": {
     "Y": 8
    },
-   "SGNOFF": {
+   "ABSEN": {
     "Y": 3
    },
-   "ABSEN": {
-    "Y": 4
+   "CALLED": {
+    "Y": 1
+   },
+   "SGNOFF": {
+    "Y": 1
    }
   },
   "KKDE-UMB": {
    "REST": {
-    "Y": 45
+    "Y": 47
    },
    "LEAVE": {
     "Y": 8
@@ -213,16 +229,19 @@
    "SIGNON": {
     "Y": 8
    },
-   "SGNOFF": {
+   "ABSEN": {
     "Y": 3
    },
-   "ABSEN": {
-    "Y": 4
+   "CALLED": {
+    "Y": 1
+   },
+   "SGNOFF": {
+    "Y": 1
    }
   },
   "PNP-UMB": {
    "REST": {
-    "Y": 45
+    "Y": 47
    },
    "LEAVE": {
     "Y": 8
@@ -237,16 +256,19 @@
    "SIGNON": {
     "Y": 8
    },
-   "SGNOFF": {
+   "ABSEN": {
     "Y": 3
    },
-   "ABSEN": {
-    "Y": 4
+   "CALLED": {
+    "Y": 1
+   },
+   "SGNOFF": {
+    "Y": 1
    }
   },
   "JIND-PNP": {
    "REST": {
-    "Y": 38,
+    "Y": 40,
     "Y#": 3,
     "Y*": 4
    },
@@ -264,17 +286,20 @@
     "Y": 7,
     "Y*": 1
    },
-   "SGNOFF": {
-    "Y": 3
-   },
    "ABSEN": {
-    "Y": 3,
+    "Y": 2,
     "Y#": 1
+   },
+   "CALLED": {
+    "Y": 1
+   },
+   "SGNOFF": {
+    "Y": 1
    }
   },
   "PNP-JIND": {
    "REST": {
-    "Y": 41,
+    "Y": 43,
     "Y*": 4
    },
    "LEAVE": {
@@ -291,17 +316,20 @@
     "Y": 7,
     "Y*": 1
    },
-   "SGNOFF": {
-    "Y": 3
-   },
    "ABSEN": {
-    "Y": 3,
+    "Y": 2,
     "Y#": 1
+   },
+   "CALLED": {
+    "Y": 1
+   },
+   "SGNOFF": {
+    "Y": 1
    }
   },
   "UMB-KKDE": {
    "REST": {
-    "Y": 44,
+    "Y": 46,
     "Y*": 1
    },
    "LEAVE": {
@@ -316,16 +344,19 @@
    "SIGNON": {
     "Y": 8
    },
-   "SGNOFF": {
+   "ABSEN": {
     "Y": 3
    },
-   "ABSEN": {
-    "Y": 4
+   "CALLED": {
+    "Y": 1
+   },
+   "SGNOFF": {
+    "Y": 1
    }
   },
   "UMB-ROK": {
    "REST": {
-    "Y": 43,
+    "Y": 45,
     "Y*": 2
    },
    "LEAVE": {
@@ -340,16 +371,19 @@
    "SIGNON": {
     "Y": 8
    },
-   "SGNOFF": {
+   "ABSEN": {
     "Y": 3
    },
-   "ABSEN": {
-    "Y": 4
+   "CALLED": {
+    "Y": 1
+   },
+   "SGNOFF": {
+    "Y": 1
    }
   },
   "JIND-ROK": {
    "REST": {
-    "Y": 38,
+    "Y": 40,
     "Y#": 3,
     "Y*": 4
    },
@@ -367,17 +401,20 @@
     "Y": 7,
     "Y*": 1
    },
-   "SGNOFF": {
-    "Y": 3
-   },
    "ABSEN": {
-    "Y": 3,
+    "Y": 2,
     "Y#": 1
+   },
+   "CALLED": {
+    "Y": 1
+   },
+   "SGNOFF": {
+    "Y": 1
    }
   },
   "DLI-PNP": {
    "REST": {
-    "Y*": 40,
+    "Y*": 42,
     "Y": 3,
     "Y$": 2
    },
@@ -393,11 +430,14 @@
    "SIGNON": {
     "Y*": 8
    },
-   "SGNOFF": {
+   "ABSEN": {
     "Y*": 3
    },
-   "ABSEN": {
-    "Y*": 4
+   "CALLED": {
+    "Y*": 1
+   },
+   "SGNOFF": {
+    "Y*": 1
    }
   }
  },

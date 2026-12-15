@@ -1,18 +1,18 @@
 {
  "report": "LR",
  "lobby": "GHH",
- "printed": "15-12-2026 12:01",
- "fetched": "15-12-2026 12:01",
+ "printed": "15-12-2026 13:21",
+ "fetched": "15-12-2026 13:21",
  "crew_total": 52,
  "desig": {
   "LPG": 52
  },
  "status": {
-  "SIGNON": 13,
-  "REST": 25,
+  "SIGNON": 12,
+  "REST": 26,
   "NONRUN": 9,
-  "BOOKED": 1,
   "SGNOFF": 2,
+  "BOOKED": 1,
   "LEAVE": 2
  },
  "sections": {
@@ -67,19 +67,19 @@
  "sections_by_status": {
   "RE-GHH": {
    "SIGNON": {
-    "Y": 13
+    "Y": 12
    },
    "REST": {
-    "Y": 25
+    "Y": 26
    },
    "NONRUN": {
     "Y": 9
    },
-   "BOOKED": {
-    "Y": 1
-   },
    "SGNOFF": {
     "Y": 2
+   },
+   "BOOKED": {
+    "Y": 1
    },
    "LEAVE": {
     "Y": 2
@@ -87,19 +87,19 @@
   },
   "GHH-MSGM": {
    "SIGNON": {
-    "Y": 13
+    "Y": 12
    },
    "REST": {
-    "Y": 25
+    "Y": 26
    },
    "NONRUN": {
     "Y": 9
    },
-   "BOOKED": {
-    "Y": 1
-   },
    "SGNOFF": {
     "Y": 2
+   },
+   "BOOKED": {
+    "Y": 1
    },
    "LEAVE": {
     "Y": 2
@@ -107,20 +107,20 @@
   },
   "MSGM-GHH": {
    "SIGNON": {
-    "Y": 12,
+    "Y": 11,
     "Y#": 1
    },
    "REST": {
-    "Y": 25
+    "Y": 26
    },
    "NONRUN": {
     "Y": 9
    },
-   "BOOKED": {
-    "Y": 1
-   },
    "SGNOFF": {
     "Y": 2
+   },
+   "BOOKED": {
+    "Y": 1
    },
    "LEAVE": {
     "Y": 2
@@ -128,19 +128,19 @@
   },
   "IHP-GHH": {
    "SIGNON": {
-    "Y": 13
+    "Y": 12
    },
    "REST": {
-    "Y": 25
+    "Y": 26
    },
    "NONRUN": {
     "Y": 9
    },
-   "BOOKED": {
-    "Y": 1
-   },
    "SGNOFF": {
     "Y": 2
+   },
+   "BOOKED": {
+    "Y": 1
    },
    "LEAVE": {
     "Y": 2
@@ -148,19 +148,19 @@
   },
   "GHH-RE": {
    "SIGNON": {
-    "Y": 13
+    "Y": 12
    },
    "REST": {
-    "Y": 25
+    "Y": 26
    },
    "NONRUN": {
     "Y": 9
    },
-   "BOOKED": {
-    "Y": 1
-   },
    "SGNOFF": {
     "Y": 2
+   },
+   "BOOKED": {
+    "Y": 1
    },
    "LEAVE": {
     "Y": 2
@@ -168,19 +168,19 @@
   },
   "RE-IHP": {
    "SIGNON": {
-    "Y": 13
+    "Y": 12
    },
    "REST": {
-    "Y": 25
+    "Y": 26
    },
    "NONRUN": {
     "Y": 9
    },
-   "BOOKED": {
-    "Y": 1
-   },
    "SGNOFF": {
     "Y": 2
+   },
+   "BOOKED": {
+    "Y": 1
    },
    "LEAVE": {
     "Y": 2
@@ -188,19 +188,19 @@
   },
   "GHH-DEC": {
    "SIGNON": {
-    "Y": 13
+    "Y": 12
    },
    "REST": {
-    "Y": 25
+    "Y": 26
    },
    "NONRUN": {
     "Y": 9
    },
-   "BOOKED": {
-    "Y": 1
-   },
    "SGNOFF": {
     "Y": 2
+   },
+   "BOOKED": {
+    "Y": 1
    },
    "LEAVE": {
     "Y": 2
@@ -209,11 +209,11 @@
   "DEC-GHH": {
    "SIGNON": {
     "Y": 8,
-    "Y*": 5
+    "Y*": 4
    },
    "REST": {
-    "Y": 19,
-    "Y*": 5,
+    "Y": 21,
+    "Y*": 4,
     "Y#": 1
    },
    "NONRUN": {
@@ -221,11 +221,12 @@
     "Y*": 1,
     "Y#": 1
    },
-   "BOOKED": {
-    "Y": 1
-   },
    "SGNOFF": {
-    "Y": 2
+    "Y": 1,
+    "Y*": 1
+   },
+   "BOOKED": {
+    "Y*": 1
    },
    "LEAVE": {
     "Y": 2
@@ -233,19 +234,19 @@
   },
   "GHH-IHP": {
    "SIGNON": {
-    "Y": 13
+    "Y": 12
    },
    "REST": {
-    "Y": 25
+    "Y": 26
    },
    "NONRUN": {
     "Y": 9
    },
-   "BOOKED": {
-    "Y": 1
-   },
    "SGNOFF": {
     "Y": 2
+   },
+   "BOOKED": {
+    "Y": 1
    },
    "LEAVE": {
     "Y": 2
@@ -254,12 +255,11 @@
   "FLN-RE": {
    "SIGNON": {
     "Y": 9,
-    "Y*": 1,
     "N": 3
    },
    "REST": {
     "Y*": 6,
-    "Y": 14,
+    "Y": 15,
     "Y#": 2,
     "N": 3
    },
@@ -269,11 +269,12 @@
     "Y#": 1,
     "N": 1
    },
+   "SGNOFF": {
+    "Y": 1,
+    "Y*": 1
+   },
    "BOOKED": {
     "Y": 1
-   },
-   "SGNOFF": {
-    "Y": 2
    },
    "LEAVE": {
     "N": 1,
@@ -283,12 +284,11 @@
   "GHH-FLN": {
    "SIGNON": {
     "Y": 9,
-    "Y*": 1,
     "Y$": 3
    },
    "REST": {
     "Y*": 7,
-    "Y": 14,
+    "Y": 15,
     "Y#": 1,
     "Y$": 3
    },
@@ -298,11 +298,12 @@
     "Y#": 2,
     "Y$": 1
    },
+   "SGNOFF": {
+    "Y": 1,
+    "Y*": 1
+   },
    "BOOKED": {
     "Y": 1
-   },
-   "SGNOFF": {
-    "Y": 2
    },
    "LEAVE": {
     "Y$": 1,
@@ -312,11 +313,11 @@
   "SSB-GHH": {
    "SIGNON": {
     "Y*": 8,
-    "Y": 5
+    "Y": 4
    },
    "REST": {
     "Y*": 11,
-    "Y": 12,
+    "Y": 13,
     "Y#": 2
    },
    "NONRUN": {
@@ -324,12 +325,12 @@
     "Y*": 3,
     "Y#": 1
    },
-   "BOOKED": {
+   "SGNOFF": {
+    "Y": 1,
     "Y*": 1
    },
-   "SGNOFF": {
-    "Y*": 1,
-    "Y": 1
+   "BOOKED": {
+    "Y*": 1
    },
    "LEAVE": {
     "Y": 2

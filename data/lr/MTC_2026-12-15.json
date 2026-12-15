@@ -1,16 +1,18 @@
 {
  "report": "LR",
  "lobby": "MTC",
- "printed": "15-12-2026 11:59",
- "fetched": "15-12-2026 11:59",
+ "printed": "15-12-2026 13:19",
+ "fetched": "15-12-2026 13:19",
  "crew_total": 41,
  "desig": {
   "LPG": 41
  },
  "status": {
-  "REST": 31,
+  "REST": 26,
   "LEAVE": 3,
-  "SIGNON": 7
+  "SIGNON": 10,
+  "CALLED": 1,
+  "BOOKED": 1
  },
  "sections": {
   "SRE-PKYN": {
@@ -84,99 +86,139 @@
  "sections_by_status": {
   "SRE-PKYN": {
    "REST": {
-    "N": 24,
-    "Y*": 7
+    "N": 21,
+    "Y*": 5
    },
    "LEAVE": {
     "N": 3
    },
    "SIGNON": {
-    "N": 6,
+    "N": 8,
+    "Y*": 2
+   },
+   "CALLED": {
     "Y*": 1
+   },
+   "BOOKED": {
+    "N": 1
    }
   },
   "PKYN-KRJN": {
    "REST": {
     "Y*": 2,
-    "Y": 28,
-    "Y#": 1
+    "Y": 24
    },
    "LEAVE": {
     "Y": 3
    },
    "SIGNON": {
-    "Y": 7
+    "Y": 10
+   },
+   "CALLED": {
+    "Y#": 1
+   },
+   "BOOKED": {
+    "Y": 1
    }
   },
   "KRJN-PKYN": {
    "REST": {
     "Y*": 3,
-    "Y": 27,
-    "Y#": 1
+    "Y": 23
    },
    "LEAVE": {
     "Y": 3
    },
    "SIGNON": {
-    "Y": 7
+    "Y": 10
+   },
+   "CALLED": {
+    "Y#": 1
+   },
+   "BOOKED": {
+    "Y": 1
    }
   },
   "PKYN-SRE": {
    "REST": {
     "N": 2,
-    "Y*": 29
+    "Y*": 24
    },
    "LEAVE": {
     "Y*": 3
    },
    "SIGNON": {
-    "Y*": 7
+    "Y*": 10
+   },
+   "CALLED": {
+    "Y*": 1
+   },
+   "BOOKED": {
+    "Y*": 1
    }
   },
   "KRJ-KRJN": {
    "REST": {
-    "N": 28,
+    "N": 23,
     "Y*": 3
    },
    "LEAVE": {
     "N": 3
    },
    "SIGNON": {
-    "N": 7
+    "N": 10
+   },
+   "CALLED": {
+    "N": 1
+   },
+   "BOOKED": {
+    "N": 1
    }
   },
   "MTC-KRJ": {
    "REST": {
-    "Y*": 3,
-    "Y": 27,
+    "Y*": 2,
+    "Y": 23,
     "Y#": 1
    },
    "LEAVE": {
     "Y": 3
    },
    "SIGNON": {
-    "Y": 6,
+    "Y": 9,
     "Y*": 1
+   },
+   "CALLED": {
+    "Y*": 1
+   },
+   "BOOKED": {
+    "Y": 1
    }
   },
   "GZB-MTC": {
    "REST": {
-    "Y": 19,
-    "Y*": 12
+    "Y": 15,
+    "Y*": 11
    },
    "LEAVE": {
     "Y*": 2,
     "Y": 1
    },
    "SIGNON": {
-    "Y": 5,
+    "Y": 8,
     "Y*": 2
+   },
+   "CALLED": {
+    "Y": 1
+   },
+   "BOOKED": {
+    "Y*": 1
    }
   },
   "MTC-SRE": {
    "REST": {
-    "Y": 25,
-    "Y*": 5,
+    "Y": 22,
+    "Y*": 3,
     "Y#": 1
    },
    "LEAVE": {
@@ -184,56 +226,80 @@
     "Y": 2
    },
    "SIGNON": {
-    "Y": 5,
-    "Y*": 2
+    "Y": 7,
+    "Y*": 3
+   },
+   "CALLED": {
+    "Y*": 1
+   },
+   "BOOKED": {
+    "Y": 1
    }
   },
   "KRJN-KRJ": {
    "REST": {
-    "N": 16,
-    "Y*": 15
+    "N": 15,
+    "Y*": 11
    },
    "LEAVE": {
     "N": 1,
     "Y*": 2
    },
    "SIGNON": {
-    "Y*": 4,
-    "N": 3
+    "Y*": 6,
+    "N": 4
+   },
+   "CALLED": {
+    "Y*": 1
+   },
+   "BOOKED": {
+    "Y*": 1
    }
   },
   "KRJ-MTC": {
    "REST": {
-    "Y*": 10,
-    "Y": 18,
+    "Y*": 7,
+    "Y": 16,
     "Y#": 3
    },
    "LEAVE": {
     "Y": 3
    },
    "SIGNON": {
-    "Y*": 1,
-    "Y": 5,
+    "Y*": 2,
+    "Y": 7,
     "Y#": 1
+   },
+   "CALLED": {
+    "Y*": 1
+   },
+   "BOOKED": {
+    "Y*": 1
    }
   },
   "KRJN-MTC": {
    "REST": {
-    "Y*": 20,
-    "Y$": 11
+    "Y*": 16,
+    "Y$": 10
    },
    "LEAVE": {
     "Y$": 1,
     "Y*": 2
    },
    "SIGNON": {
-    "Y*": 4,
-    "Y$": 3
+    "Y*": 6,
+    "Y$": 4
+   },
+   "CALLED": {
+    "Y*": 1
+   },
+   "BOOKED": {
+    "Y*": 1
    }
   },
   "KRJ-GZB": {
    "REST": {
-    "N": 30,
+    "N": 25,
     "Y*": 1
    },
    "LEAVE": {
@@ -241,27 +307,39 @@
     "N": 2
    },
    "SIGNON": {
-    "N": 7
+    "N": 10
+   },
+   "CALLED": {
+    "N": 1
+   },
+   "BOOKED": {
+    "N": 1
    }
   },
   "SRE-MTC": {
    "REST": {
-    "Y": 20,
-    "Y*": 9,
+    "Y": 19,
+    "Y*": 5,
     "Y#": 2
    },
    "LEAVE": {
     "Y*": 3
    },
    "SIGNON": {
-    "Y": 5,
-    "Y*": 2
+    "Y": 6,
+    "Y*": 4
+   },
+   "CALLED": {
+    "Y*": 1
+   },
+   "BOOKED": {
+    "Y*": 1
    }
   },
   "MTC-GZB": {
    "REST": {
-    "Y": 23,
-    "Y*": 7,
+    "Y": 19,
+    "Y*": 6,
     "Y#": 1
    },
    "LEAVE": {
@@ -270,22 +348,34 @@
     "Y*": 1
    },
    "SIGNON": {
-    "Y": 5,
+    "Y": 8,
     "Y*": 1,
     "Y#": 1
+   },
+   "CALLED": {
+    "Y": 1
+   },
+   "BOOKED": {
+    "Y*": 1
    }
   },
   "MTC-KRJN": {
    "REST": {
-    "Y*": 6,
-    "Y$": 25
+    "Y*": 5,
+    "Y$": 21
    },
    "LEAVE": {
     "Y$": 3
    },
    "SIGNON": {
-    "Y$": 6,
+    "Y$": 9,
     "Y*": 1
+   },
+   "CALLED": {
+    "Y*": 1
+   },
+   "BOOKED": {
+    "Y$": 1
    }
   }
  },
