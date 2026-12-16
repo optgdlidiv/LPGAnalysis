@@ -120,3 +120,4 @@ svg text.vl{fill:var(--ink);font-weight:600}
 .rbar{position:relative;background:#eceff3;border-radius:4px;height:20px;min-width:180px}
 .rbar i{position:absolute;left:0;top:0;bottom:0;background:#7fd37f;border-radius:4px}
 .rbar span{position:relative;padding-left:6px;font-size:12px;line-height:20px;font-weight:600}
+.rtab td.avn{text-align:center;font-weight:700;font-size:15px}
