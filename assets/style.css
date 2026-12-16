@@ -114,3 +114,9 @@ svg text.vl{fill:var(--ink);font-weight:600}
 .nbtn.ghost{background:#fff;color:var(--ink);border:1px solid var(--line)}
 .asof{display:inline-block;margin:4px 0 6px;padding:6px 10px;border-radius:6px;background:#eef6ff;border:1px solid #cfe3fb;font-size:13px}
 .asof .old{color:var(--cas);font-weight:700}
+.rtab tr.rhead td{background:#f6f7f9;padding-top:10px}
+.rtab .muted,.muted{color:var(--muted);font-weight:400}
+.rtab td.secs{font-size:12px}
+.rbar{position:relative;background:#eceff3;border-radius:4px;height:20px;min-width:180px}
+.rbar i{position:absolute;left:0;top:0;bottom:0;background:#7fd37f;border-radius:4px}
+.rbar span{position:relative;padding-left:6px;font-size:12px;line-height:20px;font-weight:600}
