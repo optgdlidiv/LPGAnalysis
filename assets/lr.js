@@ -71,22 +71,26 @@
     const cov = R.routes.reduce((a, r) => a + r.own_bookings, 0);
     const rows = R.routes.map((r) => {
       const bt = (r.beats || []).filter((b) => b.bookings > 0);
-      const head = `<tr class="rhead"><td colspan="5"><b>Route ${r.route}</b> ${r.route_name ? "· " + r.route_name.replace(/-?\(\d+\)$/, "") : ""}
+      const head = `<tr class="rhead"><td colspan="6"><b>Route ${r.route}</b> ${r.route_name ? "· " + r.route_name.replace(/-?\(\d+\)$/, "") : ""}
         <span class="muted">· ${r.own_bookings} bookings by ${R.lobby} LPGs (${r.own_lpgs} LPGs)${r.all_bookings > r.own_bookings ? ` · ${r.all_bookings - r.own_bookings} by other lobbies' crew, not counted` : ""}</span></td></tr>`;
       return head + bt.map((b) => {
         const pct = r.crew_total ? Math.round((b.can / r.crew_total) * 100) : 0;
-        const rest = (b.can_by_status || {}).REST || 0;
+        const lab = `Route ${r.route} ${b.beat}`;
+        const AB = (st.avail && st.avail.lobbies && st.avail.lobbies[R.lobby] && st.avail.lobbies[R.lobby].beats) || null;
+        const a = (AB && AB[lab]) || {};
+        const av = (n) => n ? (VIEWER_URL ? ext(vlink({ lobby: R.lobby, sec: lab, grp: "HQ" }), n) : n) : (AB ? "0" : "–");
         return `<tr><td>${b.beat}</td><td>${b.bookings}</td><td class="secs">${b.sections.join(" → ")}${b.dest_on_route ? "" : ' <span class="muted" title="Destination is not the end of a section: checked up to the farthest booked point on this route">*</span>'}</td>
-          <td><div class="rbar"><i style="width:${pct}%"></i><span>${b.can} of ${r.crew_total} (${pct}%)</span></div></td><td>${rest || ""}</td></tr>`;
+          <td><div class="rbar"><i style="width:${pct}%"></i><span>${b.can} of ${r.crew_total} (${pct}%)</span></div></td><td class="avn">${av(a.hq_now || 0)}</td><td class="avn">${av(a.hq_next || 0)}</td></tr>`;
       }).join("");
     }).join("");
     $("lrRoutes").innerHTML = `
       <h3>Busiest routes of ${R.lobby} and LPGs with LR for them</h3>
-      <div class="asof">${asof(R.routes[0].printed, "CMS route LR fetched")} · bookings ${per} (CMS Booking on TA)</div>
+      <div class="asof">${asof(R.routes[0].printed, "CMS route LR fetched")}${st.avail ? ` · ${asof(st.avail.printed, "rest report fetched")}` : ""} · busiest routes from bookings ${per}</div>
       <p class="sub">Busiest routes counted from bookings of ${R.lobby}'s own LPGs only (top ${R.routes.length} cover ${cov} of ${R.own_total}).
         Each line is a beat actually booked (from-to). An LPG can work a beat when every section from ${R.lobby} up to the destination is
-        Y or Y# (Y* over due, Y$ partial and N do not count). * = destination is not a section end, checked up to the farthest booked point.</p>
-      <div class="tablewrap"><table class="rtab"><thead><tr><th>Beat</th><th>Bookings</th><th>Sections needed</th><th>LPGs who can work it</th><th>Of them on rest (at fetch)</th></tr></thead>
+        Y or Y# (Y* over due, Y$ partial and N do not count). * = destination is not a section end, checked up to the farthest booked point.
+        Available = ${R.lobby}'s own LPGs on the rest list at ${R.lobby} with this LR, rest over now or within the next ${(st.avail && st.avail.window_h) || 4} h.${VIEWER_URL ? " Click a number for the names." : ""}</p>
+      <div class="tablewrap"><table class="rtab"><thead><tr><th>Beat</th><th>Bookings</th><th>Sections needed</th><th>LPGs with LR for it</th><th>Available now</th><th>Next ${(st.avail && st.avail.window_h) || 4} h</th></tr></thead>
       <tbody>${rows}</tbody></table></div>`;
   }
 
