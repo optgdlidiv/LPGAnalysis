@@ -20,22 +20,22 @@
    "can_route": 30,
    "problems": {},
    "stretch": [
-    "JIND-JHL",
-    "JHL-BTI"
+    "JIND-JHL"
    ],
    "codes": {
-    "Y": 27,
-    "Y#": 3,
-    "Y$": 7,
-    "Y*": 76
+    "Y": 99,
+    "Y#": 1,
+    "Y*": 13
    },
-   "can_stretch": 30,
+   "can_stretch": 100,
    "can_stretch_by_status": {
-    "SIGNON": 9,
-    "LEAVE": 4,
-    "REST": 15,
-    "SGNOFF": 1,
-    "CALLED": 1
+    "SIGNON": 26,
+    "LEAVE": 10,
+    "REST": 54,
+    "SGNOFF": 7,
+    "ABSEN": 1,
+    "CALLED": 1,
+    "NONRUN": 1
    },
    "own_bookings": 353,
    "own_lpgs": 99,
@@ -360,19 +360,22 @@
    "can_route": 0,
    "problems": {},
    "stretch": [
-    "JIND-ROK",
-    "ROK-SSB",
-    "SSB-DLI"
+    "JIND-ROK"
    ],
    "codes": {
-    "Y": 2,
-    "Y*": 64,
-    "N": 47
+    "Y": 91,
+    "Y*": 20,
+    "N": 2
    },
-   "can_stretch": 2,
+   "can_stretch": 91,
    "can_stretch_by_status": {
-    "LEAVE": 1,
-    "SIGNON": 1
+    "SIGNON": 22,
+    "REST": 46,
+    "LEAVE": 10,
+    "SGNOFF": 8,
+    "ABSEN": 2,
+    "NONRUN": 2,
+    "CALLED": 1
    },
    "own_bookings": 187,
    "own_lpgs": 69,
@@ -766,22 +769,22 @@
    "can_route": 0,
    "problems": {},
    "stretch": [
-    "JIND-JHL",
-    "JHL-BTI"
+    "JIND-JHL"
    ],
    "codes": {
-    "Y": 27,
-    "Y#": 3,
-    "Y$": 7,
-    "Y*": 76
+    "Y": 99,
+    "Y#": 1,
+    "Y*": 13
    },
-   "can_stretch": 30,
+   "can_stretch": 100,
    "can_stretch_by_status": {
-    "SIGNON": 9,
-    "LEAVE": 4,
-    "REST": 15,
-    "SGNOFF": 1,
-    "CALLED": 1
+    "SIGNON": 26,
+    "LEAVE": 10,
+    "REST": 54,
+    "SGNOFF": 7,
+    "ABSEN": 1,
+    "CALLED": 1,
+    "NONRUN": 1
    },
    "own_bookings": 97,
    "own_lpgs": 65,
@@ -1160,19 +1163,22 @@
    "can_route": 0,
    "problems": {},
    "stretch": [
-    "JIND-PNP",
-    "PNP-ROK"
+    "JIND-PNP"
    ],
    "codes": {
-    "Y": 3,
-    "Y*": 91,
-    "N": 19
+    "Y": 44,
+    "Y#": 2,
+    "Y*": 55,
+    "N": 12
    },
-   "can_stretch": 3,
+   "can_stretch": 46,
    "can_stretch_by_status": {
-    "LEAVE": 1,
-    "REST": 1,
-    "SIGNON": 1
+    "LEAVE": 6,
+    "REST": 21,
+    "SIGNON": 11,
+    "SGNOFF": 5,
+    "ABSEN": 2,
+    "NONRUN": 1
    },
    "own_bookings": 41,
    "own_lpgs": 29,

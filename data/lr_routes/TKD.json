@@ -308,22 +308,22 @@
    "problems": {},
    "stretch": [
     "TKD-REJN",
-    "REJN-AELN",
-    "AELN-FLN"
+    "REJN-AELN"
    ],
    "codes": {
-    "Y": 35,
-    "Y*": 31,
-    "N": 126
+    "Y": 65,
+    "Y*": 13,
+    "N": 114
    },
-   "can_stretch": 35,
+   "can_stretch": 65,
    "can_stretch_by_status": {
-    "SIGNON": 12,
-    "REST": 16,
+    "SIGNON": 19,
+    "REST": 31,
     "CALLED": 3,
-    "NONRUN": 1,
-    "SGNOFF": 2,
-    "LEAVE": 1
+    "NONRUN": 2,
+    "SGNOFF": 5,
+    "ABSEN": 3,
+    "LEAVE": 2
    },
    "own_bookings": 356,
    "own_lpgs": 65,
@@ -616,25 +616,24 @@
    "problems": {},
    "stretch": [
     "TKD-NZM",
-    "NZM-NDLS",
-    "NDLS-DLI",
-    "DLI-DEE",
-    "DEE-SSB"
+    "NZM-NDLS"
    ],
    "codes": {
-    "Y": 15,
-    "Y#": 2,
-    "Y*": 169,
-    "N": 6
+    "Y": 86,
+    "Y#": 5,
+    "Y*": 98,
+    "N": 3
    },
-   "can_stretch": 17,
+   "can_stretch": 91,
    "can_stretch_by_status": {
-    "CALLED": 2,
-    "SIGNON": 5,
-    "REST": 6,
+    "CALLED": 3,
+    "REST": 43,
+    "LEAVE": 5,
+    "SIGNON": 29,
     "BOOKED": 2,
-    "LEAVE": 1,
-    "ABSEN": 1
+    "ABSEN": 3,
+    "SGNOFF": 4,
+    "NONRUN": 2
    },
    "own_bookings": 323,
    "own_lpgs": 92,

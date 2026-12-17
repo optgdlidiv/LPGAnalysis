@@ -474,22 +474,22 @@
    "problems": {},
    "stretch": [
     "DEE-DLI",
-    "DLI-PNP",
-    "PNP-KKDE",
-    "KKDE-UMB"
+    "DLI-PNP"
    ],
    "codes": {
-    "Y": 19,
-    "Y#": 7,
-    "Y*": 66,
-    "N": 33
+    "Y": 26,
+    "Y#": 9,
+    "Y$": 1,
+    "Y*": 73,
+    "N": 16
    },
-   "can_stretch": 26,
+   "can_stretch": 35,
    "can_stretch_by_status": {
-    "SGNOFF": 3,
-    "SIGNON": 3,
-    "REST": 15,
+    "SGNOFF": 5,
+    "SIGNON": 5,
+    "REST": 19,
     "ABSEN": 3,
+    "NONRUN": 1,
     "CALLED": 1,
     "LEAVE": 1
    },
@@ -672,25 +672,24 @@
    "can_route": 0,
    "problems": {},
    "stretch": [
-    "DEE-NDLS",
-    "NDLS-NZM",
-    "NZM-TKD"
+    "DEE-NDLS"
    ],
    "codes": {
-    "Y": 29,
-    "Y#": 2,
-    "Y*": 90,
-    "N": 4
+    "Y": 84,
+    "Y#": 3,
+    "Y*": 37,
+    "N": 1
    },
-   "can_stretch": 31,
+   "can_stretch": 87,
    "can_stretch_by_status": {
-    "SIGNON": 8,
+    "REST": 50,
+    "SIGNON": 20,
+    "ABSEN": 3,
+    "LEAVE": 4,
+    "NONRUN": 4,
     "BOOKED": 2,
-    "SGNOFF": 1,
-    "REST": 17,
-    "CALLED": 1,
-    "ABSEN": 1,
-    "LEAVE": 1
+    "SGNOFF": 3,
+    "CALLED": 1
    },
    "own_bookings": 70,
    "own_lpgs": 44,
