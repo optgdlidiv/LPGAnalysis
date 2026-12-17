@@ -85,17 +85,15 @@
       const av = (k) => { const v = a[k] || 0; return v && VIEWER_URL ? ext(vlink({ lobby: R.lobby, sec: lab, grp: "HQ" }), v) : (AB ? v : "–"); };
       const stretch = (r.stretch || []).map((x) => x.split("-")[0]).concat((r.stretch || []).slice(-1).map((x) => x.split("-").slice(-1)[0])).join(" → ");
       return `<tr><td><b>${name}</b><div class="muted">Route ${r.route} · ${R.lobby} crew work ${stretch}</div></td>
-        <td>${r.own_bookings}<div class="muted">${r.own_lpgs} LPGs</div></td>
         <td style="min-width:260px"><div class="bar lrbar">${segs}</div></td><td><b>${canN}</b> <span class="muted">of ${n}</span></td>
         <td class="avn">${av("hq_now")}</td><td class="avn">${av("hq_next")}</td></tr>`;
     }).join("");
     $("lrRoutes").innerHTML = `
       <h3>Busiest routes of ${R.lobby}</h3>
-      <div class="asof">${asof(R.routes[0].printed, "CMS route LR fetched")}${A ? ` · ${asof(A.printed, "rest report fetched")}` : ""} · busiest routes from bookings ${per}</div>
-      <p class="sub">Top ${R.routes.length} routes by bookings of ${R.lobby}'s own LPGs (${cov} of ${R.own_total}; other lobbies' crew not counted).
-        Each LPG gets one code per route: the worst of his codes on the sections ${R.lobby} crew work on that route (up to the farthest point they were booked to).
+      <div class="asof">${asof(R.routes[0].printed, "CMS route LR fetched")}${A ? ` · ${asof(A.printed, "rest report fetched")}` : ""}</div>
+      <p class="sub">Each LPG gets one code per route: the worst of his codes on the sections ${R.lobby} crew work on that route (up to the farthest point they were booked to).
         Can work = Y or Y#. Available = ${R.lobby} LPGs on the rest list at ${R.lobby} who can work the route, rest over now or within ${W} h.${VIEWER_URL ? " Click a number for the names." : ""}</p>
-      <div class="tablewrap"><table class="rtab"><thead><tr><th>Route</th><th>Bookings</th><th>LR of ${R.lobby} LPGs</th><th>Can work</th><th>Available now</th><th>Next ${W} h</th></tr></thead>
+      <div class="tablewrap"><table class="rtab"><thead><tr><th>Route</th><th>LR of ${R.lobby} LPGs</th><th>Can work</th><th>Available now</th><th>Next ${W} h</th></tr></thead>
       <tbody>${rows}</tbody></table></div>`;
   }
 
