@@ -117,7 +117,7 @@
     const from = Object.entries(L.os_from || {}).map(([k, n]) => `${k} ${n}`).join(", ");
     const lob = st.data.lobby, V = !!VIEWER_URL;
     const cell = (o, k, s, grp) => { const n = v(o, k); return n && V ? ext(vlink({ lobby: lob, sec: s, grp }), n) : (n || ""); };
-    const names = V ? `<div class="namebar">Names (private, Google sign-in):
+    const names = V ? `<div class="namebar">Names:
         ${ext(vlink({ lobby: lob }), `${lob} available LPGs`, "nbtn")}
         ${ext(vlink({ lobby: lob, format: "csv" }), `Download ${lob} list`, "nbtn ghost")}
         ${ext(vlink({}), "All available LPGs (names)", "nbtn")}
