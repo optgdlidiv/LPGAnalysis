@@ -309,7 +309,43 @@
      "hq_next": 10
     }
    },
-   "beats": {}
+   "beats": {
+    "Route 15283": {
+     "hq_now": 11,
+     "hq_next": 6
+    },
+    "Route 22567": {
+     "hq_now": 17,
+     "hq_next": 10
+    },
+    "Route 30820": {
+     "hq_now": 17,
+     "hq_next": 10
+    },
+    "Route 15046": {
+     "hq_now": 10,
+     "hq_next": 7
+    },
+    "Route 33338": {
+     "hq_now": 6
+    },
+    "Route 23556": {
+     "hq_now": 7,
+     "hq_next": 5
+    },
+    "Route 33108": {
+     "hq_now": 8,
+     "hq_next": 1
+    },
+    "Route 33109": {
+     "hq_now": 6,
+     "hq_next": 3
+    },
+    "Route 33467": {
+     "hq_now": 3,
+     "hq_next": 3
+    }
+   }
   },
   "PWL": {
    "lr_date": "2026-12-17",
