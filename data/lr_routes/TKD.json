@@ -4,7 +4,7 @@
   "01-11-2026",
   "01-12-2026"
  ],
- "source": "pwl.xlsx",
+ "source": "booking_nov.xlsx",
  "own_total": 2178,
  "all_total": 3609,
  "routes": [
@@ -1090,87 +1090,6 @@
       "SIGNON": 1,
       "CALLED": 1,
       "SGNOFF": 1
-     }
-    }
-   ]
-  },
-  {
-   "route": "14886",
-   "route_name": "TKD-RE-NZM-DSA-DLI-PTNR-DEC(14886)",
-   "printed": "17-12-2026 13:36",
-   "sections": [
-    "TKD-NZM",
-    "NZM-NDLS",
-    "NDLS-DLI",
-    "DLI-DLI",
-    "DLI-DEC",
-    "DEC-GHH",
-    "GHH-IHP",
-    "IHP-RE"
-   ],
-   "crew_total": 192,
-   "can_route": 1,
-   "problems": {},
-   "stretch": [
-    "TKD-NZM",
-    "NZM-NDLS",
-    "NDLS-DLI",
-    "DLI-DLI",
-    "DLI-DEC",
-    "DEC-GHH",
-    "GHH-IHP",
-    "IHP-RE"
-   ],
-   "codes": {
-    "Y": 1,
-    "Y*": 82,
-    "N": 109
-   },
-   "can_stretch": 1,
-   "can_stretch_by_status": {
-    "CALLED": 1
-   },
-   "own_bookings": 4,
-   "own_lpgs": 3,
-   "all_bookings": 6,
-   "beats": [
-    {
-     "beat": "TKD-RE",
-     "bookings": 2,
-     "sections": [
-      "TKD-NZM",
-      "NZM-NDLS",
-      "NDLS-DLI",
-      "DLI-DLI",
-      "DLI-DEC",
-      "DEC-GHH",
-      "GHH-IHP",
-      "IHP-RE"
-     ],
-     "dest_on_route": true,
-     "can": 1,
-     "can_by_status": {
-      "CALLED": 1
-     }
-    },
-    {
-     "beat": "TKD-NZM",
-     "bookings": 2,
-     "sections": [
-      "TKD-NZM"
-     ],
-     "dest_on_route": true,
-     "can": 110,
-     "can_by_status": {
-      "CALLED": 4,
-      "REST": 50,
-      "LEAVE": 6,
-      "SIGNON": 32,
-      "SGNOFF": 6,
-      "BOOKED": 3,
-      "ABSEN": 6,
-      "SYSNF": 1,
-      "NONRUN": 2
      }
     }
    ]

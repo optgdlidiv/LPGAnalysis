@@ -714,7 +714,31 @@
     },
     "MTC-KRJN": {}
    },
-   "beats": {}
+   "beats": {
+    "Route 14391": {
+     "hq_next": 3,
+     "hq_now": 3
+    },
+    "Route 14946": {
+     "hq_next": 1
+    },
+    "Route 15208": {
+     "hq_next": 3,
+     "hq_now": 3
+    },
+    "Route 15210": {
+     "hq_next": 3,
+     "hq_now": 3
+    },
+    "Route 29517": {
+     "hq_next": 5,
+     "hq_now": 1
+    },
+    "Route 34673": {
+     "hq_next": 5,
+     "hq_now": 1
+    }
+   }
   },
   "SSB": {
    "lr_date": "2026-12-17",
