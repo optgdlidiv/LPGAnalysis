@@ -121,3 +121,5 @@ svg text.vl{fill:var(--ink);font-weight:600}
 .rbar i{position:absolute;left:0;top:0;bottom:0;background:#7fd37f;border-radius:4px}
 .rbar span{position:relative;padding-left:6px;font-size:12px;line-height:20px;font-weight:600}
 .rtab td.avn{text-align:center;font-weight:700;font-size:15px}
+#lrSecWrap{margin:14px 0}#lrSecWrap summary{cursor:pointer;font-weight:600;color:var(--ink)}
+.rtab .lrbar{height:22px}
