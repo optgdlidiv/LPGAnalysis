@@ -716,7 +716,39 @@
      "hq_now": 7
     }
    },
-   "beats": {}
+   "beats": {
+    "Route 15066": {
+     "hq_now": 6,
+     "hq_next": 1
+    },
+    "Route 15082": {
+     "hq_now": 6,
+     "hq_next": 1
+    },
+    "Route 15171": {
+     "hq_now": 1
+    },
+    "Route 15173": {
+     "hq_now": 8,
+     "hq_next": 9
+    },
+    "Route 15085": {
+     "hq_next": 4,
+     "hq_now": 5
+    },
+    "Route 20458": {
+     "hq_next": 8,
+     "hq_now": 6
+    },
+    "Route 15060": {
+     "hq_next": 5,
+     "hq_now": 7
+    },
+    "Route 15156": {
+     "hq_next": 5,
+     "hq_now": 7
+    }
+   }
   },
   "JHL": {
    "lr_date": "2026-12-17",
