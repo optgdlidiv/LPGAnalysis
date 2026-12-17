@@ -112,7 +112,7 @@
 
   function renderAvail() {
     const A = st.avail, L = A && A.lobbies && A.lobbies[st.data.lobby];
-    if (!L) { $("lrAvail").innerHTML = ""; return; }
+    if (!L) { $("lrAvail").innerHTML = ""; $("lrSecAvail").innerHTML = ""; return; }
     const c = L.crew || {}, v = (o, k) => (o && o[k]) || 0;
     const tot = (o) => v(o, "hq_now") + v(o, "hq_next") + v(o, "os_now") + v(o, "os_next");
     const order = Object.keys(st.data.sections).sort((a, b) => can(st.data.sections[b]) - can(st.data.sections[a]));
@@ -128,13 +128,14 @@
       <h3>Available LPGs at ${st.data.lobby}: now and next ${A.window_h} h</h3>
       <div class="asof">${asof(A.printed, "CMS rest report fetched")} · counts up to ${fmtT(A.until)} · LR report of ${fmtT(st.data.printed)}</div>${names}
       <p class="sub">"Now" = rest already over and still on the rest list;
-        "next ${A.window_h} h" = coming out of rest by ${A.until.split(" ")[1]}. HQ = ${st.data.lobby} crew; OS = outstation crew of other lobbies resting here,
-        checked against their own lobby's LR. Counted under every section where the LR is Y or Y#.</p>
+        "next ${A.window_h} h" = coming out of rest by ${A.until.split(" ")[1]}. HQ = ${st.data.lobby} crew; OS = outstation crew of other lobbies resting here.</p>
       <div class="dstats">
         <div class="dstat av"><div class="l">HQ crew (${st.data.lobby})</div><div class="v">${v(c, "hq_now") + v(c, "hq_next")}</div><div class="p">${v(c, "hq_now")} now · ${v(c, "hq_next")} in next ${A.window_h} h</div></div>
         <div class="dstat"><div class="l">OS crew (other lobbies)</div><div class="v">${v(c, "os_now") + v(c, "os_next")}</div><div class="p">${v(c, "os_now")} now · ${v(c, "os_next")} in next ${A.window_h} h${from ? " · " + from : ""}</div></div>
         <div class="dstat"><div class="l">Data checks</div><div class="v">${(L.lr_unknown || 0) + (L.stale || 0)}</div><div class="p">${L.lr_unknown || 0} without LR data · ${L.stale || 0} with rest ended over 24 h ago (left out)</div></div>
       </div>
+`;
+    $("lrSecAvail").innerHTML = `<h3>Available LPGs per section</h3>
       <div class="tablewrap"><table><thead><tr><th>Section</th><th>HQ now</th><th>HQ next ${A.window_h} h</th><th>OS now</th><th>OS next ${A.window_h} h</th><th>Total</th></tr></thead><tbody>
       ${order.map((s) => { const o = L.sections[s] || {}; return `<tr><td>${V && tot(o) ? ext(vlink({ lobby: lob, sec: s }), s) : s}</td><td>${cell(o, "hq_now", s, "HQ")}</td><td>${cell(o, "hq_next", s, "HQ")}</td><td>${cell(o, "os_now", s, "OS")}</td><td>${cell(o, "os_next", s, "OS")}</td><td><b>${tot(o) && V ? ext(vlink({ lobby: lob, sec: s }), tot(o)) : tot(o)}</b></td></tr>`; }).join("")}
       </tbody></table></div>`;
