@@ -627,7 +627,36 @@
      "hq_next": 2
     }
    },
-   "beats": {}
+   "beats": {
+    "Route 12742": {
+     "hq_now": 6,
+     "hq_next": 2
+    },
+    "Route 13294": {
+     "hq_now": 6,
+     "hq_next": 2
+    },
+    "Route 15100": {
+     "hq_now": 6,
+     "hq_next": 2
+    },
+    "Route 22504": {
+     "hq_now": 6,
+     "hq_next": 2
+    },
+    "Route 3536": {
+     "hq_now": 6,
+     "hq_next": 2
+    },
+    "Route 24618": {
+     "hq_next": 1,
+     "hq_now": 1
+    },
+    "Route 28273": {
+     "hq_next": 2,
+     "hq_now": 3
+    }
+   }
   },
   "MTC": {
    "lr_date": "2026-12-17",
