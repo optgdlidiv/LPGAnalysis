@@ -44,15 +44,16 @@
 
   <section class="card" id="lrCard" style="display:none">
     <h2>Route learning (LR) by route · LPG</h2>
-    <p class="sub"><span id="lrInfo"></span><br>Each bar is all LPGs of the lobby, coloured by their LR status for that section. "Can work" = not due + due within 15 days. One LPG is counted in every section he holds LR for, so the sections do not add up to the lobby total. Click a section for the split by crew status.</p>
+    <p class="sub"><span id="lrInfo"></span><br>Available LPGs at the lobby, then its busiest routes with LR and availability per route. Section-by-section figures are under the toggle at the bottom.</p>
     <label>Day <select id="lrPick"></select></label>
     <div class="legend" id="lrLegend" style="margin-top:10px"></div>
+    <div id="lrAvail"></div>
     <div id="lrRoutes"></div>
-    <details id="lrSecWrap"><summary>Section-wise LR (each section separately)</summary>
+    <details id="lrSecWrap"><summary>Section-wise LR and availability (each section separately)</summary>
     <div id="lrBars"></div>
     <div id="lrDetail"></div>
+    <div id="lrSecAvail"></div>
     </details>
-    <div id="lrAvail"></div>
   </section>
 
   <section class="card">
