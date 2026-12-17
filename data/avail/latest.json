@@ -650,7 +650,44 @@
      "hq_next": 1
     }
    },
-   "beats": {}
+   "beats": {
+    "Route 14891": {
+     "hq_now": 23,
+     "hq_next": 2
+    },
+    "Route 15029": {
+     "hq_now": 14,
+     "hq_next": 1
+    },
+    "Route 15054": {
+     "hq_now": 25,
+     "hq_next": 2
+    },
+    "Route 22554": {
+     "hq_now": 18,
+     "hq_next": 2
+    },
+    "Route 24554": {
+     "hq_now": 13,
+     "hq_next": 1
+    },
+    "Route 24555": {
+     "hq_now": 6
+    },
+    "Route 26336": {
+     "hq_now": 16,
+     "hq_next": 2
+    },
+    "Route 15246": {
+     "hq_now": 2
+    },
+    "Route 30536": {
+     "hq_now": 2
+    },
+    "Route 33175": {
+     "hq_now": 9
+    }
+   }
   },
   "JIND": {
    "lr_date": "2026-12-17",
