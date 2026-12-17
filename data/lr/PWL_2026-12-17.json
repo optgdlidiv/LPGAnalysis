@@ -1,19 +1,18 @@
 {
  "report": "LR",
  "lobby": "PWL",
- "printed": "17-12-2026 12:45",
- "fetched": "17-12-2026 12:45",
+ "printed": "17-12-2026 16:19",
+ "fetched": "17-12-2026 16:20",
  "crew_total": 22,
  "desig": {
   "LPG": 22
  },
  "status": {
-  "REST": 10,
+  "REST": 11,
   "SIGNON": 6,
   "NONRUN": 2,
-  "CALLED": 1,
-  "BOOKED": 1,
-  "LEAVE": 2
+  "LEAVE": 2,
+  "SGNOFF": 1
  },
  "sections": {
   "BNW-PWL": {
@@ -64,7 +63,7 @@
  "sections_by_status": {
   "BNW-PWL": {
    "REST": {
-    "Y": 10
+    "Y": 11
    },
    "SIGNON": {
     "Y": 6
@@ -72,19 +71,16 @@
    "NONRUN": {
     "Y": 2
    },
-   "CALLED": {
-    "Y": 1
-   },
-   "BOOKED": {
-    "Y": 1
-   },
    "LEAVE": {
     "Y": 2
+   },
+   "SGNOFF": {
+    "Y": 1
    }
   },
   "JHL-PWL": {
    "REST": {
-    "Y": 10
+    "Y": 11
    },
    "SIGNON": {
     "Y": 6
@@ -92,19 +88,16 @@
    "NONRUN": {
     "Y": 2
    },
-   "CALLED": {
-    "Y": 1
-   },
-   "BOOKED": {
-    "Y": 1
-   },
    "LEAVE": {
     "Y": 2
+   },
+   "SGNOFF": {
+    "Y": 1
    }
   },
   "JHL-BNW": {
    "REST": {
-    "Y": 10
+    "Y": 11
    },
    "SIGNON": {
     "Y": 6
@@ -112,19 +105,16 @@
    "NONRUN": {
     "Y": 2
    },
-   "CALLED": {
-    "Y": 1
-   },
-   "BOOKED": {
-    "Y": 1
-   },
    "LEAVE": {
     "Y": 2
+   },
+   "SGNOFF": {
+    "Y": 1
    }
   },
   "PWL-JHL": {
    "REST": {
-    "Y": 10
+    "Y": 11
    },
    "SIGNON": {
     "Y": 6
@@ -132,19 +122,16 @@
    "NONRUN": {
     "Y": 2
    },
-   "CALLED": {
-    "Y": 1
-   },
-   "BOOKED": {
-    "Y": 1
-   },
    "LEAVE": {
     "Y": 2
+   },
+   "SGNOFF": {
+    "Y": 1
    }
   },
   "JRL-PWL": {
    "REST": {
-    "Y": 10
+    "Y": 11
    },
    "SIGNON": {
     "Y": 6
@@ -152,20 +139,17 @@
    "NONRUN": {
     "Y": 2
    },
-   "CALLED": {
-    "Y": 1
-   },
-   "BOOKED": {
-    "Y": 1
-   },
    "LEAVE": {
     "Y": 2
+   },
+   "SGNOFF": {
+    "Y": 1
    }
   },
   "HSR-PWL": {
    "REST": {
     "Y*": 3,
-    "Y$": 7
+    "Y$": 8
    },
    "SIGNON": {
     "Y$": 6
@@ -173,69 +157,58 @@
    "NONRUN": {
     "Y$": 2
    },
-   "CALLED": {
-    "Y$": 1
-   },
-   "BOOKED": {
-    "Y$": 1
-   },
    "LEAVE": {
     "Y$": 2
+   },
+   "SGNOFF": {
+    "Y$": 1
    }
   },
   "TKD-PWL": {
    "REST": {
-    "Y": 2,
-    "N": 4,
+    "Y": 1,
+    "N": 6,
     "Y*": 4
    },
    "SIGNON": {
-    "Y": 2,
-    "N": 2,
-    "Y*": 2
+    "Y": 3,
+    "Y*": 3
    },
    "NONRUN": {
     "Y*": 2
-   },
-   "CALLED": {
-    "Y*": 1
-   },
-   "BOOKED": {
-    "Y*": 1
    },
    "LEAVE": {
     "Y*": 1,
     "N": 1
+   },
+   "SGNOFF": {
+    "Y*": 1
    }
   },
   "PWL-TKD": {
    "REST": {
-    "Y": 2,
-    "N": 4,
+    "Y": 1,
+    "N": 6,
     "Y*": 4
    },
    "SIGNON": {
-    "Y": 2,
-    "N": 3,
-    "Y*": 1
+    "Y": 3,
+    "Y*": 3
    },
    "NONRUN": {
     "Y*": 2
    },
-   "CALLED": {
-    "Y*": 1
-   },
-   "BOOKED": {
-    "Y*": 1
-   },
    "LEAVE": {
     "Y*": 1,
+    "N": 1
+   },
+   "SGNOFF": {
     "N": 1
    }
   },
   "BNW-JHL": {
    "REST": {
-    "Y": 10
+    "Y": 11
    },
    "SIGNON": {
     "Y": 6
@@ -243,19 +216,16 @@
    "NONRUN": {
     "Y": 2
    },
-   "CALLED": {
-    "Y": 1
-   },
-   "BOOKED": {
-    "Y": 1
-   },
    "LEAVE": {
     "Y": 2
+   },
+   "SGNOFF": {
+    "Y": 1
    }
   },
   "BNW-JRL": {
    "REST": {
-    "Y": 10
+    "Y": 11
    },
    "SIGNON": {
     "Y": 6
@@ -263,19 +233,16 @@
    "NONRUN": {
     "Y": 2
    },
-   "CALLED": {
-    "Y": 1
-   },
-   "BOOKED": {
-    "Y": 1
-   },
    "LEAVE": {
     "Y": 2
+   },
+   "SGNOFF": {
+    "Y": 1
    }
   },
   "JHL-JRL": {
    "REST": {
-    "Y": 10
+    "Y": 11
    },
    "SIGNON": {
     "Y": 6
@@ -283,19 +250,16 @@
    "NONRUN": {
     "Y": 2
    },
-   "CALLED": {
-    "Y": 1
-   },
-   "BOOKED": {
-    "Y": 1
-   },
    "LEAVE": {
     "Y": 2
+   },
+   "SGNOFF": {
+    "Y": 1
    }
   },
   "JRL-JHL": {
    "REST": {
-    "Y": 10
+    "Y": 11
    },
    "SIGNON": {
     "Y": 6
@@ -303,19 +267,16 @@
    "NONRUN": {
     "Y": 2
    },
-   "CALLED": {
-    "Y": 1
-   },
-   "BOOKED": {
-    "Y": 1
-   },
    "LEAVE": {
     "Y": 2
+   },
+   "SGNOFF": {
+    "Y": 1
    }
   },
   "PWL-JRL": {
    "REST": {
-    "Y": 10
+    "Y": 11
    },
    "SIGNON": {
     "Y": 6
@@ -323,14 +284,11 @@
    "NONRUN": {
     "Y": 2
    },
-   "CALLED": {
-    "Y": 1
-   },
-   "BOOKED": {
-    "Y": 1
-   },
    "LEAVE": {
     "Y": 2
+   },
+   "SGNOFF": {
+    "Y": 1
    }
   }
  },

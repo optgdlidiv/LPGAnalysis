@@ -1,0 +1,1103 @@
+{
+ "lobby": "PNP",
+ "period": [
+  "01-11-2026",
+  "01-12-2026"
+ ],
+ "source": "pwl.xlsx",
+ "own_total": 944,
+ "all_total": 1692,
+ "routes": [
+  {
+   "route": "26881",
+   "route_name": "PNP-JUC-UMB-LDH-(26881)",
+   "printed": "17-12-2026 16:27",
+   "sections": [
+    "PNP-KKDE",
+    "KKDE-UMB",
+    "UMB-LDH",
+    "LDH-JUC"
+   ],
+   "crew_total": 72,
+   "can_route": 0,
+   "problems": {},
+   "stretch": [
+    "PNP-KKDE",
+    "KKDE-UMB"
+   ],
+   "codes": {
+    "Y": 71,
+    "Y#": 1
+   },
+   "can_stretch": 72,
+   "can_stretch_by_status": {
+    "REST": 51,
+    "LEAVE": 7,
+    "SIGNON": 11,
+    "NONRUN": 2,
+    "ABSEN": 1
+   },
+   "own_bookings": 276,
+   "own_lpgs": 68,
+   "all_bookings": 446,
+   "beats": [
+    {
+     "beat": "PNP-UMB",
+     "bookings": 96,
+     "sections": [
+      "PNP-KKDE",
+      "KKDE-UMB"
+     ],
+     "dest_on_route": true,
+     "can": 72,
+     "can_by_status": {
+      "REST": 51,
+      "LEAVE": 7,
+      "SIGNON": 11,
+      "NONRUN": 2,
+      "ABSEN": 1
+     }
+    },
+    {
+     "beat": "PNP-KKDE",
+     "bookings": 75,
+     "sections": [
+      "PNP-KKDE"
+     ],
+     "dest_on_route": true,
+     "can": 72,
+     "can_by_status": {
+      "REST": 51,
+      "LEAVE": 7,
+      "SIGNON": 11,
+      "NONRUN": 2,
+      "ABSEN": 1
+     }
+    },
+    {
+     "beat": "PNP-KUN",
+     "bookings": 33,
+     "sections": [
+      "PNP-KKDE"
+     ],
+     "dest_on_route": false,
+     "can": 72,
+     "can_by_status": {
+      "REST": 51,
+      "LEAVE": 7,
+      "SIGNON": 11,
+      "NONRUN": 2,
+      "ABSEN": 1
+     }
+    },
+    {
+     "beat": "PNP-SHDM",
+     "bookings": 15,
+     "sections": [
+      "PNP-KKDE"
+     ],
+     "dest_on_route": false,
+     "can": 72,
+     "can_by_status": {
+      "REST": 51,
+      "LEAVE": 7,
+      "SIGNON": 11,
+      "NONRUN": 2,
+      "ABSEN": 1
+     }
+    },
+    {
+     "beat": "PNP-BBDE",
+     "bookings": 14,
+     "sections": [
+      "PNP-KKDE"
+     ],
+     "dest_on_route": false,
+     "can": 72,
+     "can_by_status": {
+      "REST": 51,
+      "LEAVE": 7,
+      "SIGNON": 11,
+      "NONRUN": 2,
+      "ABSEN": 1
+     }
+    },
+    {
+     "beat": "PNP-DPP",
+     "bookings": 11,
+     "sections": [
+      "PNP-KKDE"
+     ],
+     "dest_on_route": false,
+     "can": 72,
+     "can_by_status": {
+      "REST": 51,
+      "LEAVE": 7,
+      "SIGNON": 11,
+      "NONRUN": 2,
+      "ABSEN": 1
+     }
+    },
+    {
+     "beat": "PNP-BZK",
+     "bookings": 6,
+     "sections": [
+      "PNP-KKDE"
+     ],
+     "dest_on_route": false,
+     "can": 72,
+     "can_by_status": {
+      "REST": 51,
+      "LEAVE": 7,
+      "SIGNON": 11,
+      "NONRUN": 2,
+      "ABSEN": 1
+     }
+    },
+    {
+     "beat": "PNP-AMIN",
+     "bookings": 6,
+     "sections": [
+      "PNP-KKDE"
+     ],
+     "dest_on_route": false,
+     "can": 72,
+     "can_by_status": {
+      "REST": 51,
+      "LEAVE": 7,
+      "SIGNON": 11,
+      "NONRUN": 2,
+      "ABSEN": 1
+     }
+    },
+    {
+     "beat": "PNP-BZJT",
+     "bookings": 5,
+     "sections": [
+      "PNP-KKDE"
+     ],
+     "dest_on_route": false,
+     "can": 72,
+     "can_by_status": {
+      "REST": 51,
+      "LEAVE": 7,
+      "SIGNON": 11,
+      "NONRUN": 2,
+      "ABSEN": 1
+     }
+    },
+    {
+     "beat": "PNP-MOY",
+     "bookings": 5,
+     "sections": [
+      "PNP-KKDE"
+     ],
+     "dest_on_route": false,
+     "can": 72,
+     "can_by_status": {
+      "REST": 51,
+      "LEAVE": 7,
+      "SIGNON": 11,
+      "NONRUN": 2,
+      "ABSEN": 1
+     }
+    },
+    {
+     "beat": "PNP-DHKR",
+     "bookings": 3,
+     "sections": [
+      "PNP-KKDE"
+     ],
+     "dest_on_route": false,
+     "can": 72,
+     "can_by_status": {
+      "REST": 51,
+      "LEAVE": 7,
+      "SIGNON": 11,
+      "NONRUN": 2,
+      "ABSEN": 1
+     }
+    },
+    {
+     "beat": "PNP-GRA",
+     "bookings": 2,
+     "sections": [
+      "PNP-KKDE"
+     ],
+     "dest_on_route": false,
+     "can": 72,
+     "can_by_status": {
+      "REST": 51,
+      "LEAVE": 7,
+      "SIGNON": 11,
+      "NONRUN": 2,
+      "ABSEN": 1
+     }
+    },
+    {
+     "beat": "PNP-DHMZ",
+     "bookings": 2,
+     "sections": [
+      "PNP-KKDE"
+     ],
+     "dest_on_route": false,
+     "can": 72,
+     "can_by_status": {
+      "REST": 51,
+      "LEAVE": 7,
+      "SIGNON": 11,
+      "NONRUN": 2,
+      "ABSEN": 1
+     }
+    },
+    {
+     "beat": "PNP-TRR",
+     "bookings": 2,
+     "sections": [
+      "PNP-KKDE"
+     ],
+     "dest_on_route": false,
+     "can": 72,
+     "can_by_status": {
+      "REST": 51,
+      "LEAVE": 7,
+      "SIGNON": 11,
+      "NONRUN": 2,
+      "ABSEN": 1
+     }
+    },
+    {
+     "beat": "PNP-NLKR",
+     "bookings": 1,
+     "sections": [
+      "PNP-KKDE"
+     ],
+     "dest_on_route": false,
+     "can": 72,
+     "can_by_status": {
+      "REST": 51,
+      "LEAVE": 7,
+      "SIGNON": 11,
+      "NONRUN": 2,
+      "ABSEN": 1
+     }
+    }
+   ]
+  },
+  {
+   "route": "15874",
+   "route_name": "PNP-CYZ-DLI(15874)",
+   "printed": "17-12-2026 16:27",
+   "sections": [
+    "PNP-DLI",
+    "DLI-GZB",
+    "GZB-CYZ"
+   ],
+   "crew_total": 72,
+   "can_route": 0,
+   "problems": {},
+   "stretch": [
+    "PNP-DLI"
+   ],
+   "codes": {
+    "Y": 2,
+    "Y$": 2,
+    "Y*": 68
+   },
+   "can_stretch": 2,
+   "can_stretch_by_status": {
+    "LEAVE": 1,
+    "REST": 1
+   },
+   "own_bookings": 141,
+   "own_lpgs": 57,
+   "all_bookings": 330,
+   "beats": [
+    {
+     "beat": "PNP-DWNA",
+     "bookings": 58,
+     "sections": [
+      "PNP-DLI"
+     ],
+     "dest_on_route": false,
+     "can": 2,
+     "can_by_status": {
+      "LEAVE": 1,
+      "REST": 1
+     }
+    },
+    {
+     "beat": "PNP-BDMJ",
+     "bookings": 28,
+     "sections": [
+      "PNP-DLI"
+     ],
+     "dest_on_route": false,
+     "can": 2,
+     "can_by_status": {
+      "LEAVE": 1,
+      "REST": 1
+     }
+    },
+    {
+     "beat": "PNP-SNP",
+     "bookings": 20,
+     "sections": [
+      "PNP-DLI"
+     ],
+     "dest_on_route": false,
+     "can": 2,
+     "can_by_status": {
+      "LEAVE": 1,
+      "REST": 1
+     }
+    },
+    {
+     "beat": "PNP-ANDI",
+     "bookings": 15,
+     "sections": [
+      "PNP-DLI"
+     ],
+     "dest_on_route": false,
+     "can": 2,
+     "can_by_status": {
+      "LEAVE": 1,
+      "REST": 1
+     }
+    },
+    {
+     "beat": "PNP-RUG",
+     "bookings": 5,
+     "sections": [
+      "PNP-DLI"
+     ],
+     "dest_on_route": false,
+     "can": 2,
+     "can_by_status": {
+      "LEAVE": 1,
+      "REST": 1
+     }
+    },
+    {
+     "beat": "PNP-SZM",
+     "bookings": 3,
+     "sections": [
+      "PNP-DLI"
+     ],
+     "dest_on_route": false,
+     "can": 2,
+     "can_by_status": {
+      "LEAVE": 1,
+      "REST": 1
+     }
+    },
+    {
+     "beat": "PNP-SMK",
+     "bookings": 3,
+     "sections": [
+      "PNP-DLI"
+     ],
+     "dest_on_route": false,
+     "can": 2,
+     "can_by_status": {
+      "LEAVE": 1,
+      "REST": 1
+     }
+    },
+    {
+     "beat": "PNP-GNU",
+     "bookings": 3,
+     "sections": [
+      "PNP-DLI"
+     ],
+     "dest_on_route": false,
+     "can": 2,
+     "can_by_status": {
+      "LEAVE": 1,
+      "REST": 1
+     }
+    },
+    {
+     "beat": "PNP-BHD",
+     "bookings": 3,
+     "sections": [
+      "PNP-DLI"
+     ],
+     "dest_on_route": false,
+     "can": 2,
+     "can_by_status": {
+      "LEAVE": 1,
+      "REST": 1
+     }
+    },
+    {
+     "beat": "PNP-HUK",
+     "bookings": 2,
+     "sections": [
+      "PNP-DLI"
+     ],
+     "dest_on_route": false,
+     "can": 2,
+     "can_by_status": {
+      "LEAVE": 1,
+      "REST": 1
+     }
+    },
+    {
+     "beat": "PNP-DLI",
+     "bookings": 1,
+     "sections": [
+      "PNP-DLI"
+     ],
+     "dest_on_route": true,
+     "can": 2,
+     "can_by_status": {
+      "LEAVE": 1,
+      "REST": 1
+     }
+    }
+   ]
+  },
+  {
+   "route": "14897",
+   "route_name": "PNP-BNW-ROK(14897)",
+   "printed": "17-12-2026 16:27",
+   "sections": [
+    "PNP-ROK",
+    "ROK-BNW"
+   ],
+   "crew_total": 72,
+   "can_route": 0,
+   "problems": {},
+   "stretch": [
+    "PNP-ROK"
+   ],
+   "codes": {
+    "Y": 72
+   },
+   "can_stretch": 72,
+   "can_stretch_by_status": {
+    "REST": 51,
+    "LEAVE": 7,
+    "SIGNON": 11,
+    "NONRUN": 2,
+    "ABSEN": 1
+   },
+   "own_bookings": 135,
+   "own_lpgs": 64,
+   "all_bookings": 168,
+   "beats": [
+    {
+     "beat": "PNP-ROK",
+     "bookings": 119,
+     "sections": [
+      "PNP-ROK"
+     ],
+     "dest_on_route": true,
+     "can": 72,
+     "can_by_status": {
+      "REST": 51,
+      "LEAVE": 7,
+      "SIGNON": 11,
+      "NONRUN": 2,
+      "ABSEN": 1
+     }
+    },
+    {
+     "beat": "PNP-NLH",
+     "bookings": 10,
+     "sections": [
+      "PNP-ROK"
+     ],
+     "dest_on_route": false,
+     "can": 72,
+     "can_by_status": {
+      "REST": 51,
+      "LEAVE": 7,
+      "SIGNON": 11,
+      "NONRUN": 2,
+      "ABSEN": 1
+     }
+    },
+    {
+     "beat": "PNP-GHNA",
+     "bookings": 6,
+     "sections": [
+      "PNP-ROK"
+     ],
+     "dest_on_route": false,
+     "can": 72,
+     "can_by_status": {
+      "REST": 51,
+      "LEAVE": 7,
+      "SIGNON": 11,
+      "NONRUN": 2,
+      "ABSEN": 1
+     }
+    }
+   ]
+  },
+  {
+   "route": "26885",
+   "route_name": "PNP-TKD-PTNR-DSJ-(26885)",
+   "printed": "17-12-2026 16:28",
+   "sections": [
+    "PNP-TKD"
+   ],
+   "crew_total": 72,
+   "can_route": 0,
+   "problems": {},
+   "stretch": [
+    "PNP-TKD"
+   ],
+   "codes": {
+    "Y$": 14,
+    "Y*": 58
+   },
+   "can_stretch": 0,
+   "can_stretch_by_status": {},
+   "own_bookings": 125,
+   "own_lpgs": 54,
+   "all_bookings": 339,
+   "beats": [
+    {
+     "beat": "PNP-DWNA",
+     "bookings": 40,
+     "sections": [
+      "PNP-TKD"
+     ],
+     "dest_on_route": false,
+     "can": 0,
+     "can_by_status": {}
+    },
+    {
+     "beat": "PNP-SNP",
+     "bookings": 22,
+     "sections": [
+      "PNP-TKD"
+     ],
+     "dest_on_route": false,
+     "can": 0,
+     "can_by_status": {}
+    },
+    {
+     "beat": "PNP-ANDI",
+     "bookings": 21,
+     "sections": [
+      "PNP-TKD"
+     ],
+     "dest_on_route": false,
+     "can": 0,
+     "can_by_status": {}
+    },
+    {
+     "beat": "PNP-BDMJ",
+     "bookings": 16,
+     "sections": [
+      "PNP-TKD"
+     ],
+     "dest_on_route": false,
+     "can": 0,
+     "can_by_status": {}
+    },
+    {
+     "beat": "PNP-RUG",
+     "bookings": 10,
+     "sections": [
+      "PNP-TKD"
+     ],
+     "dest_on_route": false,
+     "can": 0,
+     "can_by_status": {}
+    },
+    {
+     "beat": "PNP-PTNR",
+     "bookings": 6,
+     "sections": [
+      "PNP-TKD"
+     ],
+     "dest_on_route": false,
+     "can": 0,
+     "can_by_status": {}
+    },
+    {
+     "beat": "PNP-GNU",
+     "bookings": 6,
+     "sections": [
+      "PNP-TKD"
+     ],
+     "dest_on_route": false,
+     "can": 0,
+     "can_by_status": {}
+    },
+    {
+     "beat": "PNP-BHD",
+     "bookings": 3,
+     "sections": [
+      "PNP-TKD"
+     ],
+     "dest_on_route": false,
+     "can": 0,
+     "can_by_status": {}
+    },
+    {
+     "beat": "PNP-SMK",
+     "bookings": 1,
+     "sections": [
+      "PNP-TKD"
+     ],
+     "dest_on_route": false,
+     "can": 0,
+     "can_by_status": {}
+    }
+   ]
+  },
+  {
+   "route": "15172",
+   "route_name": "PNP-JIND-KURN-SFDE-(15172)",
+   "printed": "17-12-2026 16:28",
+   "sections": [
+    "PNP-JIND"
+   ],
+   "crew_total": 72,
+   "can_route": 66,
+   "problems": {},
+   "stretch": [
+    "PNP-JIND"
+   ],
+   "codes": {
+    "Y": 65,
+    "Y#": 1,
+    "Y*": 6
+   },
+   "can_stretch": 66,
+   "can_stretch_by_status": {
+    "REST": 47,
+    "LEAVE": 6,
+    "SIGNON": 10,
+    "NONRUN": 2,
+    "ABSEN": 1
+   },
+   "own_bookings": 120,
+   "own_lpgs": 57,
+   "all_bookings": 167,
+   "beats": [
+    {
+     "beat": "PNP-KURN",
+     "bookings": 64,
+     "sections": [
+      "PNP-JIND"
+     ],
+     "dest_on_route": false,
+     "can": 66,
+     "can_by_status": {
+      "REST": 47,
+      "LEAVE": 6,
+      "SIGNON": 10,
+      "NONRUN": 2,
+      "ABSEN": 1
+     }
+    },
+    {
+     "beat": "PNP-JIND",
+     "bookings": 53,
+     "sections": [
+      "PNP-JIND"
+     ],
+     "dest_on_route": true,
+     "can": 66,
+     "can_by_status": {
+      "REST": 47,
+      "LEAVE": 6,
+      "SIGNON": 10,
+      "NONRUN": 2,
+      "ABSEN": 1
+     }
+    },
+    {
+     "beat": "PNP-SFDE",
+     "bookings": 2,
+     "sections": [
+      "PNP-JIND"
+     ],
+     "dest_on_route": false,
+     "can": 66,
+     "can_by_status": {
+      "REST": 47,
+      "LEAVE": 6,
+      "SIGNON": 10,
+      "NONRUN": 2,
+      "ABSEN": 1
+     }
+    },
+    {
+     "beat": "PNP-ASAN",
+     "bookings": 1,
+     "sections": [
+      "PNP-JIND"
+     ],
+     "dest_on_route": false,
+     "can": 66,
+     "can_by_status": {
+      "REST": 47,
+      "LEAVE": 6,
+      "SIGNON": 10,
+      "NONRUN": 2,
+      "ABSEN": 1
+     }
+    }
+   ]
+  },
+  {
+   "route": "11242",
+   "route_name": "PNP-BHUL-UP(11242)",
+   "printed": "17-12-2026 16:28",
+   "sections": [
+    "PNP-BHUL"
+   ],
+   "crew_total": 72,
+   "can_route": 71,
+   "problems": {},
+   "stretch": [
+    "PNP-BHUL"
+   ],
+   "codes": {
+    "Y": 70,
+    "Y#": 1,
+    "Y*": 1
+   },
+   "can_stretch": 71,
+   "can_stretch_by_status": {
+    "REST": 51,
+    "LEAVE": 7,
+    "SIGNON": 10,
+    "NONRUN": 2,
+    "ABSEN": 1
+   },
+   "own_bookings": 60,
+   "own_lpgs": 42,
+   "all_bookings": 67,
+   "beats": [
+    {
+     "beat": "PNP-BHUL",
+     "bookings": 37,
+     "sections": [
+      "PNP-BHUL"
+     ],
+     "dest_on_route": true,
+     "can": 71,
+     "can_by_status": {
+      "REST": 51,
+      "LEAVE": 7,
+      "SIGNON": 10,
+      "NONRUN": 2,
+      "ABSEN": 1
+     }
+    },
+    {
+     "beat": "PNP-KURN",
+     "bookings": 23,
+     "sections": [
+      "PNP-BHUL"
+     ],
+     "dest_on_route": false,
+     "can": 71,
+     "can_by_status": {
+      "REST": 51,
+      "LEAVE": 7,
+      "SIGNON": 10,
+      "NONRUN": 2,
+      "ABSEN": 1
+     }
+    }
+   ]
+  },
+  {
+   "route": "12641",
+   "route_name": "PNP-JIND-BHUL(12641)",
+   "printed": "17-12-2026 16:29",
+   "sections": [
+    "PNP-JIND"
+   ],
+   "crew_total": 72,
+   "can_route": 65,
+   "problems": {},
+   "stretch": [
+    "PNP-JIND"
+   ],
+   "codes": {
+    "Y": 63,
+    "Y#": 2,
+    "Y*": 7
+   },
+   "can_stretch": 65,
+   "can_stretch_by_status": {
+    "REST": 47,
+    "LEAVE": 6,
+    "SIGNON": 9,
+    "NONRUN": 2,
+    "ABSEN": 1
+   },
+   "own_bookings": 52,
+   "own_lpgs": 41,
+   "all_bookings": 63,
+   "beats": [
+    {
+     "beat": "PNP-BHUL",
+     "bookings": 36,
+     "sections": [
+      "PNP-JIND"
+     ],
+     "dest_on_route": false,
+     "can": 65,
+     "can_by_status": {
+      "REST": 47,
+      "LEAVE": 6,
+      "SIGNON": 9,
+      "NONRUN": 2,
+      "ABSEN": 1
+     }
+    },
+    {
+     "beat": "PNP-KURN",
+     "bookings": 12,
+     "sections": [
+      "PNP-JIND"
+     ],
+     "dest_on_route": false,
+     "can": 65,
+     "can_by_status": {
+      "REST": 47,
+      "LEAVE": 6,
+      "SIGNON": 9,
+      "NONRUN": 2,
+      "ABSEN": 1
+     }
+    },
+    {
+     "beat": "PNP-JIND",
+     "bookings": 3,
+     "sections": [
+      "PNP-JIND"
+     ],
+     "dest_on_route": true,
+     "can": 65,
+     "can_by_status": {
+      "REST": 47,
+      "LEAVE": 6,
+      "SIGNON": 9,
+      "NONRUN": 2,
+      "ABSEN": 1
+     }
+    },
+    {
+     "beat": "PNP-JCY",
+     "bookings": 1,
+     "sections": [
+      "PNP-JIND"
+     ],
+     "dest_on_route": false,
+     "can": 65,
+     "can_by_status": {
+      "REST": 47,
+      "LEAVE": 6,
+      "SIGNON": 9,
+      "NONRUN": 2,
+      "ABSEN": 1
+     }
+    }
+   ]
+  },
+  {
+   "route": "21013",
+   "route_name": "PNP-JHL-KKDE(21013)",
+   "printed": "17-12-2026 16:29",
+   "sections": [
+    "PNP-KKDE",
+    "KKDE-JHL"
+   ],
+   "crew_total": 72,
+   "can_route": 0,
+   "problems": {},
+   "stretch": [
+    "PNP-KKDE"
+   ],
+   "codes": {
+    "Y": 71,
+    "Y#": 1
+   },
+   "can_stretch": 72,
+   "can_stretch_by_status": {
+    "REST": 51,
+    "LEAVE": 7,
+    "SIGNON": 11,
+    "NONRUN": 2,
+    "ABSEN": 1
+   },
+   "own_bookings": 17,
+   "own_lpgs": 15,
+   "all_bookings": 22,
+   "beats": [
+    {
+     "beat": "PNP-KKDE",
+     "bookings": 8,
+     "sections": [
+      "PNP-KKDE"
+     ],
+     "dest_on_route": true,
+     "can": 72,
+     "can_by_status": {
+      "REST": 51,
+      "LEAVE": 7,
+      "SIGNON": 11,
+      "NONRUN": 2,
+      "ABSEN": 1
+     }
+    },
+    {
+     "beat": "PNP-KUN",
+     "bookings": 6,
+     "sections": [
+      "PNP-KKDE"
+     ],
+     "dest_on_route": false,
+     "can": 72,
+     "can_by_status": {
+      "REST": 51,
+      "LEAVE": 7,
+      "SIGNON": 11,
+      "NONRUN": 2,
+      "ABSEN": 1
+     }
+    },
+    {
+     "beat": "PNP-GRA",
+     "bookings": 1,
+     "sections": [
+      "PNP-KKDE"
+     ],
+     "dest_on_route": false,
+     "can": 72,
+     "can_by_status": {
+      "REST": 51,
+      "LEAVE": 7,
+      "SIGNON": 11,
+      "NONRUN": 2,
+      "ABSEN": 1
+     }
+    },
+    {
+     "beat": "PNP-BZJT",
+     "bookings": 1,
+     "sections": [
+      "PNP-KKDE"
+     ],
+     "dest_on_route": false,
+     "can": 72,
+     "can_by_status": {
+      "REST": 51,
+      "LEAVE": 7,
+      "SIGNON": 11,
+      "NONRUN": 2,
+      "ABSEN": 1
+     }
+    },
+    {
+     "beat": "PNP-BZK",
+     "bookings": 1,
+     "sections": [
+      "PNP-KKDE"
+     ],
+     "dest_on_route": false,
+     "can": 72,
+     "can_by_status": {
+      "REST": 51,
+      "LEAVE": 7,
+      "SIGNON": 11,
+      "NONRUN": 2,
+      "ABSEN": 1
+     }
+    }
+   ]
+  },
+  {
+   "route": "15875",
+   "route_name": "PNP-CYZ-NDLS-TKJ-(15875)",
+   "printed": "17-12-2026 16:30",
+   "sections": [
+    "PNP-NDLS",
+    "NDLS-GZB",
+    "GZB-CYZ"
+   ],
+   "crew_total": 72,
+   "can_route": 0,
+   "problems": {},
+   "stretch": [
+    "PNP-NDLS"
+   ],
+   "codes": {
+    "Y": 2,
+    "Y#": 1,
+    "Y$": 3,
+    "Y*": 66
+   },
+   "can_stretch": 3,
+   "can_stretch_by_status": {
+    "REST": 3
+   },
+   "own_bookings": 6,
+   "own_lpgs": 6,
+   "all_bookings": 27,
+   "beats": [
+    {
+     "beat": "PNP-SNP",
+     "bookings": 2,
+     "sections": [
+      "PNP-NDLS"
+     ],
+     "dest_on_route": true,
+     "can": 3,
+     "can_by_status": {
+      "REST": 3
+     }
+    },
+    {
+     "beat": "PNP-RUG",
+     "bookings": 2,
+     "sections": [
+      "PNP-NDLS"
+     ],
+     "dest_on_route": false,
+     "can": 3,
+     "can_by_status": {
+      "REST": 3
+     }
+    },
+    {
+     "beat": "PNP-ANDI",
+     "bookings": 1,
+     "sections": [
+      "PNP-NDLS"
+     ],
+     "dest_on_route": false,
+     "can": 3,
+     "can_by_status": {
+      "REST": 3
+     }
+    },
+    {
+     "beat": "PNP-GNU",
+     "bookings": 1,
+     "sections": [
+      "PNP-NDLS"
+     ],
+     "dest_on_route": false,
+     "can": 3,
+     "can_by_status": {
+      "REST": 3
+     }
+    }
+   ]
+  }
+ ]
+}

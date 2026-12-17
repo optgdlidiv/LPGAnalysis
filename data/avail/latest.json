@@ -443,7 +443,35 @@
     },
     "DLI-PNP": {}
    },
-   "beats": {}
+   "beats": {
+    "Route 11242": {
+     "hq_now": 19,
+     "hq_next": 4
+    },
+    "Route 12641": {
+     "hq_now": 17,
+     "hq_next": 4
+    },
+    "Route 14897": {
+     "hq_now": 19,
+     "hq_next": 4
+    },
+    "Route 15172": {
+     "hq_now": 17,
+     "hq_next": 4
+    },
+    "Route 21013": {
+     "hq_now": 19,
+     "hq_next": 4
+    },
+    "Route 26881": {
+     "hq_now": 19,
+     "hq_next": 4
+    },
+    "Route 15875": {
+     "hq_now": 2
+    }
+   }
   },
   "ROK": {
    "lr_date": "2026-12-17",
