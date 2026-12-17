@@ -18,6 +18,25 @@
    "crew_total": 192,
    "can_route": 117,
    "problems": {},
+   "stretch": [
+    "TKD-PWL"
+   ],
+   "codes": {
+    "Y": 112,
+    "Y#": 5,
+    "Y*": 41,
+    "N": 34
+   },
+   "can_stretch": 117,
+   "can_stretch_by_status": {
+    "REST": 69,
+    "SIGNON": 32,
+    "BOOKED": 3,
+    "LEAVE": 6,
+    "NONRUN": 2,
+    "ABSEN": 2,
+    "SGNOFF": 3
+   },
    "own_bookings": 579,
    "own_lpgs": 132,
    "all_bookings": 580,
@@ -146,6 +165,26 @@
    "crew_total": 192,
    "can_route": 0,
    "problems": {},
+   "stretch": [
+    "TKD-SSB",
+    "SSB-ROK",
+    "ROK-JIND"
+   ],
+   "codes": {
+    "Y": 96,
+    "Y*": 59,
+    "N": 37
+   },
+   "can_stretch": 96,
+   "can_stretch_by_status": {
+    "SIGNON": 29,
+    "REST": 48,
+    "LEAVE": 5,
+    "BOOKED": 7,
+    "ABSEN": 1,
+    "SGNOFF": 5,
+    "NONRUN": 1
+   },
    "own_bookings": 383,
    "own_lpgs": 101,
    "all_bookings": 453,
@@ -243,6 +282,23 @@
    "crew_total": 192,
    "can_route": 0,
    "problems": {},
+   "stretch": [
+    "TKD-REJN",
+    "REJN-AELN",
+    "AELN-FLN"
+   ],
+   "codes": {
+    "Y": 35,
+    "Y*": 31,
+    "N": 126
+   },
+   "can_stretch": 35,
+   "can_stretch_by_status": {
+    "SIGNON": 5,
+    "REST": 28,
+    "NONRUN": 1,
+    "LEAVE": 1
+   },
    "own_bookings": 356,
    "own_lpgs": 65,
    "all_bookings": 356,
@@ -331,6 +387,27 @@
    "crew_total": 192,
    "can_route": 75,
    "problems": {},
+   "stretch": [
+    "TKD-PNP",
+    "PNP-KKDE",
+    "KKDE-UMB"
+   ],
+   "codes": {
+    "Y": 69,
+    "Y#": 6,
+    "Y*": 89,
+    "N": 28
+   },
+   "can_stretch": 75,
+   "can_stretch_by_status": {
+    "SIGNON": 24,
+    "REST": 35,
+    "BOOKED": 5,
+    "LEAVE": 4,
+    "ABSEN": 2,
+    "SGNOFF": 3,
+    "NONRUN": 2
+   },
    "own_bookings": 341,
    "own_lpgs": 90,
    "all_bookings": 360,
@@ -489,6 +566,27 @@
    "crew_total": 192,
    "can_route": 19,
    "problems": {},
+   "stretch": [
+    "TKD-NZM",
+    "NZM-NDLS",
+    "NDLS-DLI",
+    "DLI-DEE",
+    "DEE-SSB"
+   ],
+   "codes": {
+    "Y": 15,
+    "Y#": 4,
+    "Y*": 167,
+    "N": 6
+   },
+   "can_stretch": 19,
+   "can_stretch_by_status": {
+    "REST": 10,
+    "SIGNON": 6,
+    "SGNOFF": 1,
+    "LEAVE": 1,
+    "BOOKED": 1
+   },
    "own_bookings": 323,
    "own_lpgs": 92,
    "all_bookings": 383,
@@ -682,6 +780,25 @@
    "crew_total": 192,
    "can_route": 0,
    "problems": {},
+   "stretch": [
+    "TKD-NZM",
+    "NZM-GZB"
+   ],
+   "codes": {
+    "Y": 70,
+    "Y#": 3,
+    "Y*": 114,
+    "N": 5
+   },
+   "can_stretch": 73,
+   "can_stretch_by_status": {
+    "SIGNON": 24,
+    "REST": 32,
+    "BOOKED": 5,
+    "LEAVE": 5,
+    "SGNOFF": 5,
+    "NONRUN": 2
+   },
    "own_bookings": 91,
    "own_lpgs": 52,
    "all_bookings": 359,
@@ -735,6 +852,25 @@
    "crew_total": 192,
    "can_route": 0,
    "problems": {},
+   "stretch": [
+    "TKD-KRJN"
+   ],
+   "codes": {
+    "Y": 45,
+    "Y#": 1,
+    "Y$": 39,
+    "Y*": 75,
+    "N": 32
+   },
+   "can_stretch": 46,
+   "can_stretch_by_status": {
+    "SIGNON": 10,
+    "REST": 30,
+    "BOOKED": 1,
+    "LEAVE": 3,
+    "NONRUN": 1,
+    "ABSEN": 1
+   },
    "own_bookings": 69,
    "own_lpgs": 35,
    "all_bookings": 72,
@@ -788,6 +924,26 @@
    "crew_total": 192,
    "can_route": 13,
    "problems": {},
+   "stretch": [
+    "TKD-NZM",
+    "NZM-NDLS",
+    "NDLS-DLI",
+    "DLI-GZB"
+   ],
+   "codes": {
+    "Y": 11,
+    "Y#": 2,
+    "Y*": 173,
+    "N": 6
+   },
+   "can_stretch": 13,
+   "can_stretch_by_status": {
+    "REST": 5,
+    "SIGNON": 4,
+    "LEAVE": 2,
+    "ABSEN": 1,
+    "SGNOFF": 1
+   },
    "own_bookings": 13,
    "own_lpgs": 5,
    "all_bookings": 13,
@@ -828,6 +984,23 @@
    "crew_total": 192,
    "can_route": 0,
    "problems": {},
+   "stretch": [
+    "TKD-NZM",
+    "NZM-NDLS",
+    "NDLS-SSB",
+    "SSB-ROK"
+   ],
+   "codes": {
+    "Y": 8,
+    "Y*": 147,
+    "N": 37
+   },
+   "can_stretch": 8,
+   "can_stretch_by_status": {
+    "REST": 4,
+    "LEAVE": 1,
+    "SIGNON": 3
+   },
    "own_bookings": 8,
    "own_lpgs": 7,
    "all_bookings": 8,
@@ -868,6 +1041,25 @@
    "crew_total": 192,
    "can_route": 1,
    "problems": {},
+   "stretch": [
+    "TKD-NZM",
+    "NZM-NDLS",
+    "NDLS-DLI",
+    "DLI-DLI",
+    "DLI-DEC",
+    "DEC-GHH",
+    "GHH-IHP",
+    "IHP-RE"
+   ],
+   "codes": {
+    "Y": 1,
+    "Y*": 82,
+    "N": 109
+   },
+   "can_stretch": 1,
+   "can_stretch_by_status": {
+    "SIGNON": 1
+   },
    "own_bookings": 4,
    "own_lpgs": 3,
    "all_bookings": 6,

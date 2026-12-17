@@ -182,145 +182,36 @@
     }
    },
    "beats": {
-    "Route 14886 TKD-NZM": {
-     "hq_now": 3,
-     "hq_next": 5
-    },
-    "Route 14930 TKD-NDLS": {
-     "hq_now": 3,
-     "hq_next": 4
-    },
-    "Route 14930 TKD-NZM": {
-     "hq_now": 3,
-     "hq_next": 5
-    },
-    "Route 14930 TKD-DLI": {
-     "hq_now": 2,
-     "hq_next": 2
-    },
-    "Route 14930 TKD-DEE": {
-     "hq_now": 2,
-     "hq_next": 2
-    },
-    "Route 14930 TKD-SSB": {
+    "Route 14930": {
      "hq_now": 1,
      "hq_next": 2
     },
-    "Route 14930 TKD-DKZ": {
-     "hq_now": 1,
-     "hq_next": 2
-    },
-    "Route 14930 NZM-NZM": {
-     "hq_now": 3,
-     "hq_next": 5
-    },
-    "Route 14930 TKD-OKA": {
-     "hq_now": 1,
-     "hq_next": 2
-    },
-    "Route 14930 TKD-TKJ": {
-     "hq_now": 1,
-     "hq_next": 2
-    },
-    "Route 22654 TKD-PWL": {
+    "Route 22654": {
      "hq_now": 7,
      "hq_next": 11
     },
-    "Route 22654 TKD-BVH": {
-     "hq_now": 7,
-     "hq_next": 11
-    },
-    "Route 22654 TKD-AST": {
-     "hq_now": 7,
-     "hq_next": 11
-    },
-    "Route 22654 TKD-PYLA": {
-     "hq_now": 7,
-     "hq_next": 11
-    },
-    "Route 22654 TKD-FDB": {
-     "hq_now": 7,
-     "hq_next": 11
-    },
-    "Route 22654 TKD-FDN": {
-     "hq_now": 7,
-     "hq_next": 11
-    },
-    "Route 24212 TKD-GZB": {
+    "Route 24212": {
      "hq_now": 1,
      "hq_next": 1
     },
-    "Route 24260 TKD-NZM": {
-     "hq_now": 3,
-     "hq_next": 5
-    },
-    "Route 26040 TKD-AELN": {
-     "hq_now": 4,
-     "hq_next": 8
-    },
-    "Route 26040 TKD-PRLN": {
+    "Route 26040": {
      "hq_now": 2,
      "hq_next": 4
     },
-    "Route 26040 TKD-AST": {
-     "hq_now": 2,
-     "hq_next": 4
-    },
-    "Route 26040 TKD-FLN": {
-     "hq_now": 2,
-     "hq_next": 4
-    },
-    "Route 26041 TKD-KRJN": {
+    "Route 26041": {
      "hq_now": 4,
      "hq_next": 6
     },
-    "Route 26041 TKD-PRLN": {
-     "hq_now": 4,
-     "hq_next": 6
-    },
-    "Route 15068 TKD-SSB": {
-     "hq_next": 5
-    },
-    "Route 24260 TKD-GZB": {
+    "Route 24260": {
      "hq_next": 4
     },
-    "Route 15068 TKD-JIND": {
+    "Route 15068": {
      "hq_next": 4
     },
-    "Route 15068 TKD-PTNR": {
-     "hq_next": 4
-    },
-    "Route 15068 TKD-DSJ": {
-     "hq_next": 4
-    },
-    "Route 22908 TKD-ROK": {
+    "Route 22908": {
      "hq_next": 1
     },
-    "Route 12760 TKD-UMB": {
-     "hq_now": 1,
-     "hq_next": 3
-    },
-    "Route 12760 TKD-PNP": {
-     "hq_now": 1,
-     "hq_next": 3
-    },
-    "Route 12760 TKD-PTNR": {
-     "hq_now": 1,
-     "hq_next": 3
-    },
-    "Route 12760 TKD-ANDI": {
-     "hq_now": 1,
-     "hq_next": 3
-    },
-    "Route 12760 TKD-DSJ": {
-     "hq_now": 1,
-     "hq_next": 3
-    },
-    "Route 12760 TKD-OKA": {
-     "hq_now": 1,
-     "hq_next": 3
-    },
-    "Route 12760 TKD-SNP": {
+    "Route 12760": {
      "hq_now": 1,
      "hq_next": 3
     }
