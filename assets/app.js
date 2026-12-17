@@ -26,7 +26,7 @@ const LABELS = {
 const LOBBY_NAMES = { JHI: "JHI (Jind)" };
 const SUBTOTALS = { cas_subtotal: "cas_", trg_subtotal: "trg_", nd_total: "nd_", misc_subtotal: "misc_", ol_subtotal: "ol_" };
 
-const state = { dates: [], data: {}, date: null, crew: "LPG", incOL: true, trendLobby: "Division", sel: "Division", hideZero: false, reason: null };
+const state = { dates: [], data: {}, date: null, crew: "LPG", incOL: true, trendLobby: "Division", sel: "Division", hideZero: true, reason: null };
 const $ = (id) => document.getElementById(id);
 const fmtPct = (x) => (isFinite(x) ? x.toFixed(1) + "%" : "–");
 
