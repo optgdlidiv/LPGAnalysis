@@ -66,33 +66,39 @@
 
   function renderRoutes() {
     const R = st.routes && st.routes[st.data.lobby];
-    if (!R || !R.routes || !R.routes.length) { $("lrRoutes").innerHTML = ""; return; }
+    const has = !!(R && R.routes && R.routes.length);
+    $("lrSecWrap").open = !has;
+    if (!has) { $("lrRoutes").innerHTML = ""; return; }
+    const A = st.avail, W = (A && A.window_h) || 4;
+    const AB = (A && A.lobbies && A.lobbies[R.lobby] && A.lobbies[R.lobby].beats) || null;
     const per = R.period ? `${R.period[0]} to ${R.period[1]}` : "";
-    const cov = R.routes.reduce((a, r) => a + r.own_bookings, 0);
+    const cov = R.routes.reduce((x, r) => x + r.own_bookings, 0);
     const rows = R.routes.map((r) => {
-      const bt = (r.beats || []).filter((b) => b.bookings > 0);
-      const head = `<tr class="rhead"><td colspan="6"><b>Route ${r.route}</b> ${r.route_name ? "· " + r.route_name.replace(/-?\(\d+\)$/, "") : ""}
-        <span class="muted">· ${r.own_bookings} bookings by ${R.lobby} LPGs (${r.own_lpgs} LPGs)${r.all_bookings > r.own_bookings ? ` · ${r.all_bookings - r.own_bookings} by other lobbies' crew, not counted` : ""}</span></td></tr>`;
-      return head + bt.map((b) => {
-        const pct = r.crew_total ? Math.round((b.can / r.crew_total) * 100) : 0;
-        const lab = `Route ${r.route} ${b.beat}`;
-        const AB = (st.avail && st.avail.lobbies && st.avail.lobbies[R.lobby] && st.avail.lobbies[R.lobby].beats) || null;
-        const a = (AB && AB[lab]) || {};
-        const av = (n) => n ? (VIEWER_URL ? ext(vlink({ lobby: R.lobby, sec: lab, grp: "HQ" }), n) : n) : (AB ? "0" : "–");
-        return `<tr><td>${b.beat}</td><td>${b.bookings}</td><td class="secs">${b.sections.join(" → ")}${b.dest_on_route ? "" : ' <span class="muted" title="Destination is not the end of a section: checked up to the farthest booked point on this route">*</span>'}</td>
-          <td><div class="rbar"><i style="width:${pct}%"></i><span>${b.can} of ${r.crew_total} (${pct}%)</span></div></td><td class="avn">${av(a.hq_now || 0)}</td><td class="avn">${av(a.hq_next || 0)}</td></tr>`;
+      const name = (r.route_name || "").replace(/-*\s*\(\d+\)\s*$/, "") || `Route ${r.route}`;
+      const n = r.crew_total || 0, c = r.codes || {}, lab = `Route ${r.route}`;
+      const canN = r.can_stretch != null ? r.can_stretch : r.can_route;
+      const segs = CODES.filter((x) => c[x.k]).map((x) => {
+        const w = (100 * c[x.k]) / n, txt = w >= 9 ? `${x.k} ${c[x.k]}` : w >= 2.5 ? `${c[x.k]}` : "";
+        return `<span style="width:${w}%;background:${x.color}" data-tip="${name}: ${x.label} (${x.k}) ${c[x.k]} of ${n}">${txt}</span>`;
       }).join("");
+      const a = (AB && AB[lab]) || {};
+      const av = (k) => { const v = a[k] || 0; return v && VIEWER_URL ? ext(vlink({ lobby: R.lobby, sec: lab, grp: "HQ" }), v) : (AB ? v : "–"); };
+      const stretch = (r.stretch || []).map((x) => x.split("-")[0]).concat((r.stretch || []).slice(-1).map((x) => x.split("-").slice(-1)[0])).join(" → ");
+      return `<tr><td><b>${name}</b><div class="muted">Route ${r.route} · ${R.lobby} crew work ${stretch}</div></td>
+        <td>${r.own_bookings}<div class="muted">${r.own_lpgs} LPGs</div></td>
+        <td style="min-width:260px"><div class="bar lrbar">${segs}</div></td><td><b>${canN}</b> <span class="muted">of ${n}</span></td>
+        <td class="avn">${av("hq_now")}</td><td class="avn">${av("hq_next")}</td></tr>`;
     }).join("");
     $("lrRoutes").innerHTML = `
-      <h3>Busiest routes of ${R.lobby} and LPGs with LR for them</h3>
-      <div class="asof">${asof(R.routes[0].printed, "CMS route LR fetched")}${st.avail ? ` · ${asof(st.avail.printed, "rest report fetched")}` : ""} · busiest routes from bookings ${per}</div>
-      <p class="sub">Busiest routes counted from bookings of ${R.lobby}'s own LPGs only (top ${R.routes.length} cover ${cov} of ${R.own_total}).
-        Each line is a beat actually booked (from-to). An LPG can work a beat when every section from ${R.lobby} up to the destination is
-        Y or Y# (Y* over due, Y$ partial and N do not count). * = destination is not a section end, checked up to the farthest booked point.
-        Available = ${R.lobby}'s own LPGs on the rest list at ${R.lobby} with this LR, rest over now or within the next ${(st.avail && st.avail.window_h) || 4} h.${VIEWER_URL ? " Click a number for the names." : ""}</p>
-      <div class="tablewrap"><table class="rtab"><thead><tr><th>Beat</th><th>Bookings</th><th>Sections needed</th><th>LPGs with LR for it</th><th>Available now</th><th>Next ${(st.avail && st.avail.window_h) || 4} h</th></tr></thead>
+      <h3>Busiest routes of ${R.lobby}</h3>
+      <div class="asof">${asof(R.routes[0].printed, "CMS route LR fetched")}${A ? ` · ${asof(A.printed, "rest report fetched")}` : ""} · busiest routes from bookings ${per}</div>
+      <p class="sub">Top ${R.routes.length} routes by bookings of ${R.lobby}'s own LPGs (${cov} of ${R.own_total}; other lobbies' crew not counted).
+        Each LPG gets one code per route: the worst of his codes on the sections ${R.lobby} crew work on that route (up to the farthest point they were booked to).
+        Can work = Y or Y#. Available = ${R.lobby} LPGs on the rest list at ${R.lobby} who can work the route, rest over now or within ${W} h.${VIEWER_URL ? " Click a number for the names." : ""}</p>
+      <div class="tablewrap"><table class="rtab"><thead><tr><th>Route</th><th>Bookings</th><th>LR of ${R.lobby} LPGs</th><th>Can work</th><th>Available now</th><th>Next ${W} h</th></tr></thead>
       <tbody>${rows}</tbody></table></div>`;
   }
+
 
   // "15-12-2026 17:17" -> Date / "5:17 PM, 15 Dec"
   const parseT = (t) => { const m = /(\d+)-(\d+)-(\d+)\s+(\d+):(\d+)/.exec(t || ""); return m ? new Date(+m[3], m[2] - 1, +m[1], +m[4], +m[5]) : null; };
