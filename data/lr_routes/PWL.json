@@ -1,0 +1,69 @@
+{
+ "lobby": "PWL",
+ "period": [
+  "01-11-2026",
+  "01-12-2026"
+ ],
+ "source": "booking_nov.xlsx",
+ "own_total": 150,
+ "all_total": 293,
+ "routes": [
+  {
+   "route": "30985",
+   "route_name": "PWL-JHL-REJN(30985)",
+   "printed": "18-12-2026 11:13",
+   "sections": [
+    "PWL-REJN",
+    "REJN-JRL",
+    "JRL-BNW",
+    "BNW-JHL"
+   ],
+   "crew_total": 22,
+   "can_route": 22,
+   "problems": {},
+   "stretch": [
+    "PWL-REJN",
+    "REJN-JRL",
+    "JRL-BNW",
+    "BNW-JHL"
+   ],
+   "codes": {
+    "Y": 22
+   },
+   "can_stretch": 22,
+   "can_stretch_by_status": {
+    "LEAVE": 5,
+    "REST": 9,
+    "NONRUN": 2,
+    "SGNOFF": 1,
+    "BOOKED": 1,
+    "SIGNON": 4
+   },
+   "own_bookings": 146,
+   "own_lpgs": 22,
+   "all_bookings": 148,
+   "beats": [
+    {
+     "beat": "PWL-JHL",
+     "bookings": 146,
+     "sections": [
+      "PWL-REJN",
+      "REJN-JRL",
+      "JRL-BNW",
+      "BNW-JHL"
+     ],
+     "dest_on_route": true,
+     "can": 22,
+     "can_by_status": {
+      "LEAVE": 5,
+      "REST": 9,
+      "NONRUN": 2,
+      "SGNOFF": 1,
+      "BOOKED": 1,
+      "SIGNON": 4
+     }
+    }
+   ]
+  }
+ ]
+}

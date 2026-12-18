@@ -1,0 +1,161 @@
+{
+ "lobby": "JHL",
+ "period": [
+  "01-11-2026",
+  "01-12-2026"
+ ],
+ "source": "booking_nov.xlsx",
+ "own_total": 32,
+ "all_total": 406,
+ "routes": [
+  {
+   "route": "15122",
+   "route_name": "JHL-SOG-KZW(15122)",
+   "printed": "18-12-2026 10:59",
+   "sections": [
+    "JHL-HMH",
+    "HMH-SOG"
+   ],
+   "crew_total": 10,
+   "can_route": 10,
+   "problems": {},
+   "stretch": [
+    "JHL-HMH"
+   ],
+   "codes": {
+    "Y": 10
+   },
+   "can_stretch": 10,
+   "can_stretch_by_status": {
+    "REST": 7,
+    "BOOKED": 1,
+    "SIGNON": 2
+   },
+   "own_bookings": 15,
+   "own_lpgs": 7,
+   "all_bookings": 42,
+   "beats": [
+    {
+     "beat": "JHL-HMH",
+     "bookings": 13,
+     "sections": [
+      "JHL-HMH"
+     ],
+     "dest_on_route": true,
+     "can": 10,
+     "can_by_status": {
+      "REST": 7,
+      "BOOKED": 1,
+      "SIGNON": 2
+     }
+    },
+    {
+     "beat": "JHL-SOG",
+     "bookings": 1,
+     "sections": [
+      "JHL-HMH",
+      "HMH-SOG"
+     ],
+     "dest_on_route": true,
+     "can": 10,
+     "can_by_status": {
+      "REST": 7,
+      "BOOKED": 1,
+      "SIGNON": 2
+     }
+    },
+    {
+     "beat": "JHL-KZW",
+     "bookings": 1,
+     "sections": [
+      "JHL-HMH"
+     ],
+     "dest_on_route": false,
+     "can": 10,
+     "can_by_status": {
+      "REST": 7,
+      "BOOKED": 1,
+      "SIGNON": 2
+     }
+    }
+   ]
+  },
+  {
+   "route": "15187",
+   "route_name": "JHL-DLI-JIND-ROK-(15187)",
+   "printed": "18-12-2026 10:59",
+   "sections": [
+    "JHL-JIND",
+    "JIND-ROK",
+    "ROK-SSB",
+    "SSB-DLI"
+   ],
+   "crew_total": 10,
+   "can_route": 0,
+   "problems": {},
+   "stretch": [
+    "JHL-JIND",
+    "JIND-ROK",
+    "ROK-SSB"
+   ],
+   "codes": {
+    "Y": 10
+   },
+   "can_stretch": 10,
+   "can_stretch_by_status": {
+    "REST": 7,
+    "BOOKED": 1,
+    "SIGNON": 2
+   },
+   "own_bookings": 7,
+   "own_lpgs": 4,
+   "all_bookings": 65,
+   "beats": [
+    {
+     "beat": "JHL-SSB",
+     "bookings": 4,
+     "sections": [
+      "JHL-JIND",
+      "JIND-ROK",
+      "ROK-SSB"
+     ],
+     "dest_on_route": true,
+     "can": 10,
+     "can_by_status": {
+      "REST": 7,
+      "BOOKED": 1,
+      "SIGNON": 2
+     }
+    },
+    {
+     "beat": "JHL-JIND",
+     "bookings": 2,
+     "sections": [
+      "JHL-JIND"
+     ],
+     "dest_on_route": true,
+     "can": 10,
+     "can_by_status": {
+      "REST": 7,
+      "BOOKED": 1,
+      "SIGNON": 2
+     }
+    },
+    {
+     "beat": "JHL-TUN",
+     "bookings": 1,
+     "sections": [
+      "JHL-JIND"
+     ],
+     "dest_on_route": false,
+     "can": 10,
+     "can_by_status": {
+      "REST": 7,
+      "BOOKED": 1,
+      "SIGNON": 2
+     }
+    }
+   ]
+  }
+ ]
+}

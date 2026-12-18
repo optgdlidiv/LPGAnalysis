@@ -1,0 +1,278 @@
+{
+ "report": "LR",
+ "lobby": "KRJN",
+ "printed": "18-12-2026 10:48",
+ "fetched": "18-12-2026 10:49",
+ "crew_total": 53,
+ "desig": {
+  "LPG": 53
+ },
+ "status": {
+  "REST": 43,
+  "LEAVE": 2,
+  "SIGNON": 6,
+  "CALLED": 1,
+  "SGNOFF": 1
+ },
+ "sections": {
+  "SRE-PKYN": {
+   "Y*": 15,
+   "N": 38
+  },
+  "PKYN-KRJN": {
+   "Y": 53
+  },
+  "KRJN-PKYN": {
+   "Y": 52,
+   "Y#": 1
+  },
+  "PKYN-SRE": {
+   "Y*": 47,
+   "Y": 2,
+   "Y#": 1,
+   "N": 3
+  },
+  "BNW-JRL": {
+   "Y*": 52,
+   "Y": 1
+  },
+  "KRJN-BNW": {
+   "Y*": 22,
+   "Y": 30,
+   "Y#": 1
+  },
+  "REJN-AELN": {
+   "Y": 20,
+   "Y*": 19,
+   "N": 13,
+   "Y#": 1
+  },
+  "KRJN-REJN": {
+   "Y": 53
+  },
+  "AELN-REJN": {
+   "Y": 21,
+   "Y*": 15,
+   "N": 16,
+   "Y#": 1
+  },
+  "REJN-KRJN": {
+   "Y": 53
+  },
+  "JRL-KRJN": {
+   "Y": 53
+  }
+ },
+ "sections_by_status": {
+  "SRE-PKYN": {
+   "REST": {
+    "Y*": 9,
+    "N": 34
+   },
+   "LEAVE": {
+    "N": 1,
+    "Y*": 1
+   },
+   "SIGNON": {
+    "N": 1,
+    "Y*": 5
+   },
+   "CALLED": {
+    "N": 1
+   },
+   "SGNOFF": {
+    "N": 1
+   }
+  },
+  "PKYN-KRJN": {
+   "REST": {
+    "Y": 43
+   },
+   "LEAVE": {
+    "Y": 2
+   },
+   "SIGNON": {
+    "Y": 6
+   },
+   "CALLED": {
+    "Y": 1
+   },
+   "SGNOFF": {
+    "Y": 1
+   }
+  },
+  "KRJN-PKYN": {
+   "REST": {
+    "Y": 42,
+    "Y#": 1
+   },
+   "LEAVE": {
+    "Y": 2
+   },
+   "SIGNON": {
+    "Y": 6
+   },
+   "CALLED": {
+    "Y": 1
+   },
+   "SGNOFF": {
+    "Y": 1
+   }
+  },
+  "PKYN-SRE": {
+   "REST": {
+    "Y*": 39,
+    "Y#": 1,
+    "N": 3
+   },
+   "LEAVE": {
+    "Y*": 2
+   },
+   "SIGNON": {
+    "Y*": 5,
+    "Y": 1
+   },
+   "CALLED": {
+    "Y*": 1
+   },
+   "SGNOFF": {
+    "Y": 1
+   }
+  },
+  "BNW-JRL": {
+   "REST": {
+    "Y*": 43
+   },
+   "LEAVE": {
+    "Y": 1,
+    "Y*": 1
+   },
+   "SIGNON": {
+    "Y*": 6
+   },
+   "CALLED": {
+    "Y*": 1
+   },
+   "SGNOFF": {
+    "Y*": 1
+   }
+  },
+  "KRJN-BNW": {
+   "REST": {
+    "Y*": 19,
+    "Y": 24
+   },
+   "LEAVE": {
+    "Y*": 1,
+    "Y#": 1
+   },
+   "SIGNON": {
+    "Y": 4,
+    "Y*": 2
+   },
+   "CALLED": {
+    "Y": 1
+   },
+   "SGNOFF": {
+    "Y": 1
+   }
+  },
+  "REJN-AELN": {
+   "REST": {
+    "Y": 15,
+    "N": 12,
+    "Y*": 15,
+    "Y#": 1
+   },
+   "LEAVE": {
+    "Y*": 1,
+    "Y": 1
+   },
+   "SIGNON": {
+    "Y*": 2,
+    "Y": 4
+   },
+   "CALLED": {
+    "Y*": 1
+   },
+   "SGNOFF": {
+    "N": 1
+   }
+  },
+  "KRJN-REJN": {
+   "REST": {
+    "Y": 43
+   },
+   "LEAVE": {
+    "Y": 2
+   },
+   "SIGNON": {
+    "Y": 6
+   },
+   "CALLED": {
+    "Y": 1
+   },
+   "SGNOFF": {
+    "Y": 1
+   }
+  },
+  "AELN-REJN": {
+   "REST": {
+    "Y": 16,
+    "N": 14,
+    "Y*": 12,
+    "Y#": 1
+   },
+   "LEAVE": {
+    "Y*": 1,
+    "Y": 1
+   },
+   "SIGNON": {
+    "Y*": 2,
+    "Y": 4
+   },
+   "CALLED": {
+    "N": 1
+   },
+   "SGNOFF": {
+    "N": 1
+   }
+  },
+  "REJN-KRJN": {
+   "REST": {
+    "Y": 43
+   },
+   "LEAVE": {
+    "Y": 2
+   },
+   "SIGNON": {
+    "Y": 6
+   },
+   "CALLED": {
+    "Y": 1
+   },
+   "SGNOFF": {
+    "Y": 1
+   }
+  },
+  "JRL-KRJN": {
+   "REST": {
+    "Y": 43
+   },
+   "LEAVE": {
+    "Y": 2
+   },
+   "SIGNON": {
+    "Y": 6
+   },
+   "CALLED": {
+    "Y": 1
+   },
+   "SGNOFF": {
+    "Y": 1
+   }
+  }
+ },
+ "split_by_train": [],
+ "problems": {}
+}

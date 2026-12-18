@@ -1,0 +1,611 @@
+{
+ "lobby": "GHH",
+ "period": [
+  "01-11-2026",
+  "01-12-2026"
+ ],
+ "source": "booking_nov.xlsx",
+ "own_total": 565,
+ "all_total": 708,
+ "routes": [
+  {
+   "route": "28597",
+   "route_name": "GHH-AELN-RE(28597)",
+   "printed": "18-12-2026 10:53",
+   "sections": [
+    "GHH-IHP",
+    "IHP-RE",
+    "RE-AELN"
+   ],
+   "crew_total": 54,
+   "can_route": 40,
+   "problems": {},
+   "stretch": [
+    "GHH-IHP",
+    "IHP-RE"
+   ],
+   "codes": {
+    "Y": 54
+   },
+   "can_stretch": 54,
+   "can_stretch_by_status": {
+    "REST": 30,
+    "LEAVE": 4,
+    "NONRUN": 9,
+    "ABSEN": 1,
+    "SIGNON": 8,
+    "CALLED": 1,
+    "BOOKED": 1
+   },
+   "own_bookings": 310,
+   "own_lpgs": 53,
+   "all_bookings": 341,
+   "beats": [
+    {
+     "beat": "GHH-PT",
+     "bookings": 203,
+     "sections": [
+      "GHH-IHP"
+     ],
+     "dest_on_route": false,
+     "can": 54,
+     "can_by_status": {
+      "REST": 30,
+      "LEAVE": 4,
+      "NONRUN": 9,
+      "ABSEN": 1,
+      "SIGNON": 8,
+      "CALLED": 1,
+      "BOOKED": 1
+     }
+    },
+    {
+     "beat": "GHH-RE",
+     "bookings": 52,
+     "sections": [
+      "GHH-IHP",
+      "IHP-RE"
+     ],
+     "dest_on_route": true,
+     "can": 54,
+     "can_by_status": {
+      "REST": 30,
+      "LEAVE": 4,
+      "NONRUN": 9,
+      "ABSEN": 1,
+      "SIGNON": 8,
+      "CALLED": 1,
+      "BOOKED": 1
+     }
+    },
+    {
+     "beat": "GHH-IHP",
+     "bookings": 28,
+     "sections": [
+      "GHH-IHP"
+     ],
+     "dest_on_route": true,
+     "can": 54,
+     "can_by_status": {
+      "REST": 30,
+      "LEAVE": 4,
+      "NONRUN": 9,
+      "ABSEN": 1,
+      "SIGNON": 8,
+      "CALLED": 1,
+      "BOOKED": 1
+     }
+    },
+    {
+     "beat": "GHH-PTRD",
+     "bookings": 18,
+     "sections": [
+      "GHH-IHP"
+     ],
+     "dest_on_route": false,
+     "can": 54,
+     "can_by_status": {
+      "REST": 30,
+      "LEAVE": 4,
+      "NONRUN": 9,
+      "ABSEN": 1,
+      "SIGNON": 8,
+      "CALLED": 1,
+      "BOOKED": 1
+     }
+    },
+    {
+     "beat": "GHH-JSKA",
+     "bookings": 5,
+     "sections": [
+      "GHH-IHP"
+     ],
+     "dest_on_route": false,
+     "can": 54,
+     "can_by_status": {
+      "REST": 30,
+      "LEAVE": 4,
+      "NONRUN": 9,
+      "ABSEN": 1,
+      "SIGNON": 8,
+      "CALLED": 1,
+      "BOOKED": 1
+     }
+    },
+    {
+     "beat": "GHH-KIP",
+     "bookings": 4,
+     "sections": [
+      "GHH-IHP"
+     ],
+     "dest_on_route": false,
+     "can": 54,
+     "can_by_status": {
+      "REST": 30,
+      "LEAVE": 4,
+      "NONRUN": 9,
+      "ABSEN": 1,
+      "SIGNON": 8,
+      "CALLED": 1,
+      "BOOKED": 1
+     }
+    }
+   ]
+  },
+  {
+   "route": "28599",
+   "route_name": "GHH-SSB-PTNR(28599)",
+   "printed": "18-12-2026 10:53",
+   "sections": [
+    "GHH-DEC",
+    "DEC-SSB"
+   ],
+   "crew_total": 54,
+   "can_route": 36,
+   "problems": {},
+   "stretch": [
+    "GHH-DEC"
+   ],
+   "codes": {
+    "Y": 54
+   },
+   "can_stretch": 54,
+   "can_stretch_by_status": {
+    "REST": 30,
+    "LEAVE": 4,
+    "NONRUN": 9,
+    "ABSEN": 1,
+    "SIGNON": 8,
+    "CALLED": 1,
+    "BOOKED": 1
+   },
+   "own_bookings": 93,
+   "own_lpgs": 39,
+   "all_bookings": 141,
+   "beats": [
+    {
+     "beat": "GHH-GGN",
+     "bookings": 68,
+     "sections": [
+      "GHH-DEC"
+     ],
+     "dest_on_route": false,
+     "can": 54,
+     "can_by_status": {
+      "REST": 30,
+      "LEAVE": 4,
+      "NONRUN": 9,
+      "ABSEN": 1,
+      "SIGNON": 8,
+      "CALLED": 1,
+      "BOOKED": 1
+     }
+    },
+    {
+     "beat": "GHH-DEC",
+     "bookings": 11,
+     "sections": [
+      "GHH-DEC"
+     ],
+     "dest_on_route": true,
+     "can": 54,
+     "can_by_status": {
+      "REST": 30,
+      "LEAVE": 4,
+      "NONRUN": 9,
+      "ABSEN": 1,
+      "SIGNON": 8,
+      "CALLED": 1,
+      "BOOKED": 1
+     }
+    },
+    {
+     "beat": "GHH-PM",
+     "bookings": 7,
+     "sections": [
+      "GHH-DEC"
+     ],
+     "dest_on_route": false,
+     "can": 54,
+     "can_by_status": {
+      "REST": 30,
+      "LEAVE": 4,
+      "NONRUN": 9,
+      "ABSEN": 1,
+      "SIGNON": 8,
+      "CALLED": 1,
+      "BOOKED": 1
+     }
+    },
+    {
+     "beat": "GHH-PTNR",
+     "bookings": 3,
+     "sections": [
+      "GHH-DEC"
+     ],
+     "dest_on_route": false,
+     "can": 54,
+     "can_by_status": {
+      "REST": 30,
+      "LEAVE": 4,
+      "NONRUN": 9,
+      "ABSEN": 1,
+      "SIGNON": 8,
+      "CALLED": 1,
+      "BOOKED": 1
+     }
+    },
+    {
+     "beat": "GHH-SSB",
+     "bookings": 3,
+     "sections": [
+      "GHH-DEC",
+      "DEC-SSB"
+     ],
+     "dest_on_route": true,
+     "can": 36,
+     "can_by_status": {
+      "REST": 19,
+      "NONRUN": 6,
+      "ABSEN": 1,
+      "LEAVE": 2,
+      "SIGNON": 6,
+      "CALLED": 1,
+      "BOOKED": 1
+     }
+    },
+    {
+     "beat": "GHH-BWSN",
+     "bookings": 1,
+     "sections": [
+      "GHH-DEC"
+     ],
+     "dest_on_route": false,
+     "can": 54,
+     "can_by_status": {
+      "REST": 30,
+      "LEAVE": 4,
+      "NONRUN": 9,
+      "ABSEN": 1,
+      "SIGNON": 8,
+      "CALLED": 1,
+      "BOOKED": 1
+     }
+    }
+   ]
+  },
+  {
+   "route": "30540",
+   "route_name": "GHH-MSGM-PT-MNAR-(30540)",
+   "printed": "18-12-2026 10:54",
+   "sections": [
+    "GHH-MSGM"
+   ],
+   "crew_total": 54,
+   "can_route": 54,
+   "problems": {},
+   "stretch": [
+    "GHH-MSGM"
+   ],
+   "codes": {
+    "Y": 54
+   },
+   "can_stretch": 54,
+   "can_stretch_by_status": {
+    "REST": 30,
+    "LEAVE": 4,
+    "NONRUN": 9,
+    "ABSEN": 1,
+    "SIGNON": 8,
+    "CALLED": 1,
+    "BOOKED": 1
+   },
+   "own_bookings": 69,
+   "own_lpgs": 38,
+   "all_bookings": 69,
+   "beats": [
+    {
+     "beat": "GHH-MSGM",
+     "bookings": 52,
+     "sections": [
+      "GHH-MSGM"
+     ],
+     "dest_on_route": true,
+     "can": 54,
+     "can_by_status": {
+      "REST": 30,
+      "LEAVE": 4,
+      "NONRUN": 9,
+      "ABSEN": 1,
+      "SIGNON": 8,
+      "CALLED": 1,
+      "BOOKED": 1
+     }
+    },
+    {
+     "beat": "GHH-PT",
+     "bookings": 17,
+     "sections": [
+      "GHH-MSGM"
+     ],
+     "dest_on_route": false,
+     "can": 54,
+     "can_by_status": {
+      "REST": 30,
+      "LEAVE": 4,
+      "NONRUN": 9,
+      "ABSEN": 1,
+      "SIGNON": 8,
+      "CALLED": 1,
+      "BOOKED": 1
+     }
+    }
+   ]
+  },
+  {
+   "route": "28593",
+   "route_name": "GHH-FN-(28593)",
+   "printed": "18-12-2026 10:54",
+   "sections": [
+    "GHH-FN"
+   ],
+   "crew_total": 54,
+   "can_route": 51,
+   "problems": {},
+   "stretch": [
+    "GHH-FN"
+   ],
+   "codes": {
+    "Y": 49,
+    "Y#": 2,
+    "Y*": 3
+   },
+   "can_stretch": 51,
+   "can_stretch_by_status": {
+    "REST": 29,
+    "LEAVE": 4,
+    "NONRUN": 7,
+    "ABSEN": 1,
+    "SIGNON": 8,
+    "CALLED": 1,
+    "BOOKED": 1
+   },
+   "own_bookings": 56,
+   "own_lpgs": 36,
+   "all_bookings": 113,
+   "beats": [
+    {
+     "beat": "GHH-FN",
+     "bookings": 56,
+     "sections": [
+      "GHH-FN"
+     ],
+     "dest_on_route": true,
+     "can": 51,
+     "can_by_status": {
+      "REST": 29,
+      "LEAVE": 4,
+      "NONRUN": 7,
+      "ABSEN": 1,
+      "SIGNON": 8,
+      "CALLED": 1,
+      "BOOKED": 1
+     }
+    }
+   ]
+  },
+  {
+   "route": "28595",
+   "route_name": "GHH-TKD-DEC-PTNR-DSJ(28595)",
+   "printed": "18-12-2026 10:55",
+   "sections": [
+    "GHH-DEC",
+    "DEC-TKD"
+   ],
+   "crew_total": 54,
+   "can_route": 1,
+   "problems": {},
+   "stretch": [
+    "GHH-DEC"
+   ],
+   "codes": {
+    "Y": 54
+   },
+   "can_stretch": 54,
+   "can_stretch_by_status": {
+    "REST": 30,
+    "LEAVE": 4,
+    "NONRUN": 9,
+    "ABSEN": 1,
+    "SIGNON": 8,
+    "CALLED": 1,
+    "BOOKED": 1
+   },
+   "own_bookings": 19,
+   "own_lpgs": 17,
+   "all_bookings": 25,
+   "beats": [
+    {
+     "beat": "GHH-DEC",
+     "bookings": 9,
+     "sections": [
+      "GHH-DEC"
+     ],
+     "dest_on_route": true,
+     "can": 54,
+     "can_by_status": {
+      "REST": 30,
+      "LEAVE": 4,
+      "NONRUN": 9,
+      "ABSEN": 1,
+      "SIGNON": 8,
+      "CALLED": 1,
+      "BOOKED": 1
+     }
+    },
+    {
+     "beat": "GHH-GGN",
+     "bookings": 8,
+     "sections": [
+      "GHH-DEC"
+     ],
+     "dest_on_route": false,
+     "can": 54,
+     "can_by_status": {
+      "REST": 30,
+      "LEAVE": 4,
+      "NONRUN": 9,
+      "ABSEN": 1,
+      "SIGNON": 8,
+      "CALLED": 1,
+      "BOOKED": 1
+     }
+    },
+    {
+     "beat": "GHH-PM",
+     "bookings": 2,
+     "sections": [
+      "GHH-DEC"
+     ],
+     "dest_on_route": false,
+     "can": 54,
+     "can_by_status": {
+      "REST": 30,
+      "LEAVE": 4,
+      "NONRUN": 9,
+      "ABSEN": 1,
+      "SIGNON": 8,
+      "CALLED": 1,
+      "BOOKED": 1
+     }
+    }
+   ]
+  },
+  {
+   "route": "29309",
+   "route_name": "GHH-FLN-RE-KORI-AELN(29309)",
+   "printed": "18-12-2026 10:55",
+   "sections": [
+    "GHH-IHP",
+    "IHP-RE",
+    "RE-AELN",
+    "AELN-FLN"
+   ],
+   "crew_total": 54,
+   "can_route": 33,
+   "problems": {},
+   "stretch": [
+    "GHH-IHP",
+    "IHP-RE"
+   ],
+   "codes": {
+    "Y": 54
+   },
+   "can_stretch": 54,
+   "can_stretch_by_status": {
+    "REST": 30,
+    "LEAVE": 4,
+    "NONRUN": 9,
+    "ABSEN": 1,
+    "SIGNON": 9,
+    "CALLED": 1
+   },
+   "own_bookings": 17,
+   "own_lpgs": 14,
+   "all_bookings": 17,
+   "beats": [
+    {
+     "beat": "GHH-RE",
+     "bookings": 9,
+     "sections": [
+      "GHH-IHP",
+      "IHP-RE"
+     ],
+     "dest_on_route": true,
+     "can": 54,
+     "can_by_status": {
+      "REST": 30,
+      "LEAVE": 4,
+      "NONRUN": 9,
+      "ABSEN": 1,
+      "SIGNON": 9,
+      "CALLED": 1
+     }
+    },
+    {
+     "beat": "GHH-FLN",
+     "bookings": 4,
+     "sections": [
+      "GHH-IHP",
+      "IHP-RE",
+      "RE-AELN",
+      "AELN-FLN"
+     ],
+     "dest_on_route": true,
+     "can": 33,
+     "can_by_status": {
+      "REST": 20,
+      "LEAVE": 2,
+      "ABSEN": 1,
+      "NONRUN": 5,
+      "SIGNON": 5
+     }
+    },
+    {
+     "beat": "GHH-PT",
+     "bookings": 3,
+     "sections": [
+      "GHH-IHP"
+     ],
+     "dest_on_route": false,
+     "can": 54,
+     "can_by_status": {
+      "REST": 30,
+      "LEAVE": 4,
+      "NONRUN": 9,
+      "ABSEN": 1,
+      "SIGNON": 9,
+      "CALLED": 1
+     }
+    },
+    {
+     "beat": "GHH-PTRD",
+     "bookings": 1,
+     "sections": [
+      "GHH-IHP"
+     ],
+     "dest_on_route": false,
+     "can": 54,
+     "can_by_status": {
+      "REST": 30,
+      "LEAVE": 4,
+      "NONRUN": 9,
+      "ABSEN": 1,
+      "SIGNON": 9,
+      "CALLED": 1
+     }
+    }
+   ]
+  }
+ ]
+}

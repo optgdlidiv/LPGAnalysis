@@ -1,0 +1,300 @@
+{
+ "report": "LR",
+ "lobby": "PWL",
+ "printed": "18-12-2026 10:46",
+ "fetched": "18-12-2026 10:46",
+ "crew_total": 22,
+ "desig": {
+  "LPG": 22
+ },
+ "status": {
+  "LEAVE": 5,
+  "REST": 10,
+  "NONRUN": 2,
+  "SGNOFF": 1,
+  "SIGNON": 4
+ },
+ "sections": {
+  "BNW-PWL": {
+   "Y": 22
+  },
+  "JHL-PWL": {
+   "Y": 22
+  },
+  "JHL-BNW": {
+   "Y": 22
+  },
+  "PWL-JHL": {
+   "Y": 22
+  },
+  "JRL-PWL": {
+   "Y": 22
+  },
+  "HSR-PWL": {
+   "Y*": 3,
+   "Y$": 19
+  },
+  "TKD-PWL": {
+   "Y": 4,
+   "N": 7,
+   "Y*": 11
+  },
+  "PWL-TKD": {
+   "Y": 4,
+   "N": 8,
+   "Y*": 10
+  },
+  "BNW-JHL": {
+   "Y": 22
+  },
+  "BNW-JRL": {
+   "Y": 22
+  },
+  "JHL-JRL": {
+   "Y": 22
+  },
+  "JRL-JHL": {
+   "Y": 22
+  },
+  "PWL-JRL": {
+   "Y": 22
+  }
+ },
+ "sections_by_status": {
+  "BNW-PWL": {
+   "LEAVE": {
+    "Y": 5
+   },
+   "REST": {
+    "Y": 10
+   },
+   "NONRUN": {
+    "Y": 2
+   },
+   "SGNOFF": {
+    "Y": 1
+   },
+   "SIGNON": {
+    "Y": 4
+   }
+  },
+  "JHL-PWL": {
+   "LEAVE": {
+    "Y": 5
+   },
+   "REST": {
+    "Y": 10
+   },
+   "NONRUN": {
+    "Y": 2
+   },
+   "SGNOFF": {
+    "Y": 1
+   },
+   "SIGNON": {
+    "Y": 4
+   }
+  },
+  "JHL-BNW": {
+   "LEAVE": {
+    "Y": 5
+   },
+   "REST": {
+    "Y": 10
+   },
+   "NONRUN": {
+    "Y": 2
+   },
+   "SGNOFF": {
+    "Y": 1
+   },
+   "SIGNON": {
+    "Y": 4
+   }
+  },
+  "PWL-JHL": {
+   "LEAVE": {
+    "Y": 5
+   },
+   "REST": {
+    "Y": 10
+   },
+   "NONRUN": {
+    "Y": 2
+   },
+   "SGNOFF": {
+    "Y": 1
+   },
+   "SIGNON": {
+    "Y": 4
+   }
+  },
+  "JRL-PWL": {
+   "LEAVE": {
+    "Y": 5
+   },
+   "REST": {
+    "Y": 10
+   },
+   "NONRUN": {
+    "Y": 2
+   },
+   "SGNOFF": {
+    "Y": 1
+   },
+   "SIGNON": {
+    "Y": 4
+   }
+  },
+  "HSR-PWL": {
+   "LEAVE": {
+    "Y*": 2,
+    "Y$": 3
+   },
+   "REST": {
+    "Y$": 10
+   },
+   "NONRUN": {
+    "Y$": 2
+   },
+   "SGNOFF": {
+    "Y$": 1
+   },
+   "SIGNON": {
+    "Y*": 1,
+    "Y$": 3
+   }
+  },
+  "TKD-PWL": {
+   "LEAVE": {
+    "Y": 2,
+    "Y*": 2,
+    "N": 1
+   },
+   "REST": {
+    "Y": 2,
+    "N": 5,
+    "Y*": 3
+   },
+   "NONRUN": {
+    "Y*": 2
+   },
+   "SGNOFF": {
+    "Y*": 1
+   },
+   "SIGNON": {
+    "Y*": 3,
+    "N": 1
+   }
+  },
+  "PWL-TKD": {
+   "LEAVE": {
+    "Y": 2,
+    "Y*": 2,
+    "N": 1
+   },
+   "REST": {
+    "Y": 2,
+    "N": 5,
+    "Y*": 3
+   },
+   "NONRUN": {
+    "Y*": 2
+   },
+   "SGNOFF": {
+    "Y*": 1
+   },
+   "SIGNON": {
+    "Y*": 2,
+    "N": 2
+   }
+  },
+  "BNW-JHL": {
+   "LEAVE": {
+    "Y": 5
+   },
+   "REST": {
+    "Y": 10
+   },
+   "NONRUN": {
+    "Y": 2
+   },
+   "SGNOFF": {
+    "Y": 1
+   },
+   "SIGNON": {
+    "Y": 4
+   }
+  },
+  "BNW-JRL": {
+   "LEAVE": {
+    "Y": 5
+   },
+   "REST": {
+    "Y": 10
+   },
+   "NONRUN": {
+    "Y": 2
+   },
+   "SGNOFF": {
+    "Y": 1
+   },
+   "SIGNON": {
+    "Y": 4
+   }
+  },
+  "JHL-JRL": {
+   "LEAVE": {
+    "Y": 5
+   },
+   "REST": {
+    "Y": 10
+   },
+   "NONRUN": {
+    "Y": 2
+   },
+   "SGNOFF": {
+    "Y": 1
+   },
+   "SIGNON": {
+    "Y": 4
+   }
+  },
+  "JRL-JHL": {
+   "LEAVE": {
+    "Y": 5
+   },
+   "REST": {
+    "Y": 10
+   },
+   "NONRUN": {
+    "Y": 2
+   },
+   "SGNOFF": {
+    "Y": 1
+   },
+   "SIGNON": {
+    "Y": 4
+   }
+  },
+  "PWL-JRL": {
+   "LEAVE": {
+    "Y": 5
+   },
+   "REST": {
+    "Y": 10
+   },
+   "NONRUN": {
+    "Y": 2
+   },
+   "SGNOFF": {
+    "Y": 1
+   },
+   "SIGNON": {
+    "Y": 4
+   }
+  }
+ },
+ "split_by_train": [],
+ "problems": {}
+}
