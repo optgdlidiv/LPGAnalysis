@@ -1,0 +1,191 @@
+{
+ "report": "LR",
+ "lobby": "JHL",
+ "printed": "21-12-2026 10:45",
+ "fetched": "21-12-2026 10:45",
+ "crew_total": 10,
+ "desig": {
+  "LPG": 10
+ },
+ "status": {
+  "REST": 9,
+  "SIGNON": 1
+ },
+ "sections": {
+  "JHL-HMH": {
+   "Y": 10
+  },
+  "HMH-SOG": {
+   "Y": 6,
+   "Y#": 4
+  },
+  "JHL-JIND": {
+   "Y": 10
+  },
+  "SOG-HMH": {
+   "Y": 10
+  },
+  "JIND-SSB": {
+   "Y": 10
+  },
+  "HMH-JIND": {
+   "Y": 10
+  },
+  "DUI-JHL": {
+   "Y*": 4,
+   "N": 5,
+   "Y": 1
+  },
+  "ROK-JHL": {
+   "Y": 9,
+   "Y#": 1
+  },
+  "SSB-JHL": {
+   "Y": 9,
+   "Y#": 1
+  },
+  "SSB-JIND": {
+   "Y": 9,
+   "Y#": 1
+  },
+  "SSB-ROK": {
+   "Y": 9,
+   "Y#": 1
+  },
+  "JIND-JHL": {
+   "Y": 10
+  },
+  "HSR-JHL": {
+   "Y": 2,
+   "Y*": 2,
+   "N": 6
+  },
+  "HMH-BTI": {
+   "Y": 10
+  }
+ },
+ "sections_by_status": {
+  "JHL-HMH": {
+   "REST": {
+    "Y": 9
+   },
+   "SIGNON": {
+    "Y": 1
+   }
+  },
+  "HMH-SOG": {
+   "REST": {
+    "Y": 6,
+    "Y#": 3
+   },
+   "SIGNON": {
+    "Y#": 1
+   }
+  },
+  "JHL-JIND": {
+   "REST": {
+    "Y": 9
+   },
+   "SIGNON": {
+    "Y": 1
+   }
+  },
+  "SOG-HMH": {
+   "REST": {
+    "Y": 9
+   },
+   "SIGNON": {
+    "Y": 1
+   }
+  },
+  "JIND-SSB": {
+   "REST": {
+    "Y": 9
+   },
+   "SIGNON": {
+    "Y": 1
+   }
+  },
+  "HMH-JIND": {
+   "REST": {
+    "Y": 9
+   },
+   "SIGNON": {
+    "Y": 1
+   }
+  },
+  "DUI-JHL": {
+   "REST": {
+    "Y*": 4,
+    "N": 5
+   },
+   "SIGNON": {
+    "Y": 1
+   }
+  },
+  "ROK-JHL": {
+   "REST": {
+    "Y": 8,
+    "Y#": 1
+   },
+   "SIGNON": {
+    "Y": 1
+   }
+  },
+  "SSB-JHL": {
+   "REST": {
+    "Y": 8,
+    "Y#": 1
+   },
+   "SIGNON": {
+    "Y": 1
+   }
+  },
+  "SSB-JIND": {
+   "REST": {
+    "Y": 8,
+    "Y#": 1
+   },
+   "SIGNON": {
+    "Y": 1
+   }
+  },
+  "SSB-ROK": {
+   "REST": {
+    "Y": 8,
+    "Y#": 1
+   },
+   "SIGNON": {
+    "Y": 1
+   }
+  },
+  "JIND-JHL": {
+   "REST": {
+    "Y": 9
+   },
+   "SIGNON": {
+    "Y": 1
+   }
+  },
+  "HSR-JHL": {
+   "REST": {
+    "Y": 2,
+    "Y*": 1,
+    "N": 6
+   },
+   "SIGNON": {
+    "Y*": 1
+   }
+  },
+  "HMH-BTI": {
+   "REST": {
+    "Y": 9
+   },
+   "SIGNON": {
+    "Y": 1
+   }
+  }
+ },
+ "split_by_train": [],
+ "problems": {}
+}

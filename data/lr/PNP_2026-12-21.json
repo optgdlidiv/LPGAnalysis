@@ -1,0 +1,327 @@
+{
+ "report": "LR",
+ "lobby": "PNP",
+ "printed": "21-12-2026 10:43",
+ "fetched": "21-12-2026 10:44",
+ "crew_total": 76,
+ "desig": {
+  "LPG": 76
+ },
+ "status": {
+  "SIGNON": 15,
+  "REST": 48,
+  "LEAVE": 8,
+  "NONRUN": 4,
+  "ABSEN": 1
+ },
+ "sections": {
+  "PNP-KKDE": {
+   "Y": 75,
+   "Y#": 1
+  },
+  "ROK-PNP": {
+   "Y": 73,
+   "Y*": 2,
+   "Y#": 1
+  },
+  "UMB-PNP": {
+   "Y": 75,
+   "Y*": 1
+  },
+  "PNP-ROK": {
+   "Y": 76
+  },
+  "KKDE-PNP": {
+   "Y": 76
+  },
+  "PNP-UMB": {
+   "Y": 75,
+   "Y#": 1
+  },
+  "KKDE-UMB": {
+   "Y": 75,
+   "Y#": 1
+  },
+  "JIND-PNP": {
+   "Y": 63,
+   "Y*": 7,
+   "Y#": 6
+  },
+  "PNP-JIND": {
+   "Y": 67,
+   "Y*": 5,
+   "Y#": 4
+  },
+  "UMB-ROK": {
+   "Y": 75,
+   "Y*": 1
+  },
+  "UMB-KKDE": {
+   "Y": 75,
+   "Y*": 1
+  },
+  "JIND-ROK": {
+   "Y": 63,
+   "Y*": 7,
+   "Y#": 6
+  },
+  "DLI-PNP": {
+   "Y*": 67,
+   "Y": 2,
+   "Y$": 6,
+   "Y#": 1
+  }
+ },
+ "sections_by_status": {
+  "PNP-KKDE": {
+   "SIGNON": {
+    "Y": 15
+   },
+   "REST": {
+    "Y": 48
+   },
+   "LEAVE": {
+    "Y": 8
+   },
+   "NONRUN": {
+    "Y": 3,
+    "Y#": 1
+   },
+   "ABSEN": {
+    "Y": 1
+   }
+  },
+  "ROK-PNP": {
+   "SIGNON": {
+    "Y": 15
+   },
+   "REST": {
+    "Y": 48
+   },
+   "LEAVE": {
+    "Y": 6,
+    "Y*": 1,
+    "Y#": 1
+   },
+   "NONRUN": {
+    "Y": 4
+   },
+   "ABSEN": {
+    "Y*": 1
+   }
+  },
+  "UMB-PNP": {
+   "SIGNON": {
+    "Y": 15
+   },
+   "REST": {
+    "Y": 47,
+    "Y*": 1
+   },
+   "LEAVE": {
+    "Y": 8
+   },
+   "NONRUN": {
+    "Y": 4
+   },
+   "ABSEN": {
+    "Y": 1
+   }
+  },
+  "PNP-ROK": {
+   "SIGNON": {
+    "Y": 15
+   },
+   "REST": {
+    "Y": 48
+   },
+   "LEAVE": {
+    "Y": 8
+   },
+   "NONRUN": {
+    "Y": 4
+   },
+   "ABSEN": {
+    "Y": 1
+   }
+  },
+  "KKDE-PNP": {
+   "SIGNON": {
+    "Y": 15
+   },
+   "REST": {
+    "Y": 48
+   },
+   "LEAVE": {
+    "Y": 8
+   },
+   "NONRUN": {
+    "Y": 4
+   },
+   "ABSEN": {
+    "Y": 1
+   }
+  },
+  "PNP-UMB": {
+   "SIGNON": {
+    "Y": 15
+   },
+   "REST": {
+    "Y": 48
+   },
+   "LEAVE": {
+    "Y": 8
+   },
+   "NONRUN": {
+    "Y": 3,
+    "Y#": 1
+   },
+   "ABSEN": {
+    "Y": 1
+   }
+  },
+  "KKDE-UMB": {
+   "SIGNON": {
+    "Y": 15
+   },
+   "REST": {
+    "Y": 48
+   },
+   "LEAVE": {
+    "Y": 8
+   },
+   "NONRUN": {
+    "Y": 3,
+    "Y#": 1
+   },
+   "ABSEN": {
+    "Y": 1
+   }
+  },
+  "JIND-PNP": {
+   "SIGNON": {
+    "Y": 12,
+    "Y*": 1,
+    "Y#": 2
+   },
+   "REST": {
+    "Y": 43,
+    "Y*": 5
+   },
+   "LEAVE": {
+    "Y": 7,
+    "Y#": 1
+   },
+   "NONRUN": {
+    "Y*": 1,
+    "Y": 1,
+    "Y#": 2
+   },
+   "ABSEN": {
+    "Y#": 1
+   }
+  },
+  "PNP-JIND": {
+   "SIGNON": {
+    "Y": 14,
+    "Y#": 1
+   },
+   "REST": {
+    "Y": 44,
+    "Y*": 4
+   },
+   "LEAVE": {
+    "Y": 7,
+    "Y*": 1
+   },
+   "NONRUN": {
+    "Y": 2,
+    "Y#": 2
+   },
+   "ABSEN": {
+    "Y#": 1
+   }
+  },
+  "UMB-ROK": {
+   "SIGNON": {
+    "Y": 15
+   },
+   "REST": {
+    "Y": 47,
+    "Y*": 1
+   },
+   "LEAVE": {
+    "Y": 8
+   },
+   "NONRUN": {
+    "Y": 4
+   },
+   "ABSEN": {
+    "Y": 1
+   }
+  },
+  "UMB-KKDE": {
+   "SIGNON": {
+    "Y": 15
+   },
+   "REST": {
+    "Y": 47,
+    "Y*": 1
+   },
+   "LEAVE": {
+    "Y": 8
+   },
+   "NONRUN": {
+    "Y": 4
+   },
+   "ABSEN": {
+    "Y": 1
+   }
+  },
+  "JIND-ROK": {
+   "SIGNON": {
+    "Y": 12,
+    "Y*": 1,
+    "Y#": 2
+   },
+   "REST": {
+    "Y": 43,
+    "Y*": 5
+   },
+   "LEAVE": {
+    "Y": 7,
+    "Y#": 1
+   },
+   "NONRUN": {
+    "Y*": 1,
+    "Y": 1,
+    "Y#": 2
+   },
+   "ABSEN": {
+    "Y#": 1
+   }
+  },
+  "DLI-PNP": {
+   "SIGNON": {
+    "Y*": 15
+   },
+   "REST": {
+    "Y": 2,
+    "Y*": 39,
+    "Y$": 6,
+    "Y#": 1
+   },
+   "LEAVE": {
+    "Y*": 8
+   },
+   "NONRUN": {
+    "Y*": 4
+   },
+   "ABSEN": {
+    "Y*": 1
+   }
+  }
+ },
+ "split_by_train": [],
+ "problems": {}
+}

@@ -11,7 +11,7 @@
   {
    "route": "30985",
    "route_name": "PWL-JHL-REJN(30985)",
-   "printed": "18-12-2026 11:13",
+   "printed": "21-12-2026 11:11",
    "sections": [
     "PWL-REJN",
     "REJN-JRL",
@@ -32,12 +32,10 @@
    },
    "can_stretch": 22,
    "can_stretch_by_status": {
-    "LEAVE": 5,
-    "REST": 9,
-    "NONRUN": 2,
-    "SGNOFF": 1,
+    "REST": 17,
     "BOOKED": 1,
-    "SIGNON": 4
+    "SIGNON": 3,
+    "LEAVE": 1
    },
    "own_bookings": 146,
    "own_lpgs": 22,
@@ -55,12 +53,10 @@
      "dest_on_route": true,
      "can": 22,
      "can_by_status": {
-      "LEAVE": 5,
-      "REST": 9,
-      "NONRUN": 2,
-      "SGNOFF": 1,
+      "REST": 17,
       "BOOKED": 1,
-      "SIGNON": 4
+      "SIGNON": 3,
+      "LEAVE": 1
      }
     }
    ]

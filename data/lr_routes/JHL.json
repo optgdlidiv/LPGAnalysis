@@ -11,7 +11,7 @@
   {
    "route": "15122",
    "route_name": "JHL-SOG-KZW(15122)",
-   "printed": "18-12-2026 10:59",
+   "printed": "21-12-2026 10:57",
    "sections": [
     "JHL-HMH",
     "HMH-SOG"
@@ -27,9 +27,9 @@
    },
    "can_stretch": 10,
    "can_stretch_by_status": {
-    "REST": 7,
     "BOOKED": 1,
-    "SIGNON": 2
+    "REST": 8,
+    "SIGNON": 1
    },
    "own_bookings": 15,
    "own_lpgs": 7,
@@ -44,9 +44,9 @@
      "dest_on_route": true,
      "can": 10,
      "can_by_status": {
-      "REST": 7,
       "BOOKED": 1,
-      "SIGNON": 2
+      "REST": 8,
+      "SIGNON": 1
      }
     },
     {
@@ -59,9 +59,9 @@
      "dest_on_route": true,
      "can": 10,
      "can_by_status": {
-      "REST": 7,
       "BOOKED": 1,
-      "SIGNON": 2
+      "REST": 8,
+      "SIGNON": 1
      }
     },
     {
@@ -73,9 +73,9 @@
      "dest_on_route": false,
      "can": 10,
      "can_by_status": {
-      "REST": 7,
       "BOOKED": 1,
-      "SIGNON": 2
+      "REST": 8,
+      "SIGNON": 1
      }
     }
    ]
@@ -83,7 +83,7 @@
   {
    "route": "15187",
    "route_name": "JHL-DLI-JIND-ROK-(15187)",
-   "printed": "18-12-2026 10:59",
+   "printed": "21-12-2026 10:57",
    "sections": [
     "JHL-JIND",
     "JIND-ROK",
@@ -103,9 +103,9 @@
    },
    "can_stretch": 10,
    "can_stretch_by_status": {
-    "REST": 7,
     "BOOKED": 1,
-    "SIGNON": 2
+    "REST": 8,
+    "SIGNON": 1
    },
    "own_bookings": 7,
    "own_lpgs": 4,
@@ -122,9 +122,9 @@
      "dest_on_route": true,
      "can": 10,
      "can_by_status": {
-      "REST": 7,
       "BOOKED": 1,
-      "SIGNON": 2
+      "REST": 8,
+      "SIGNON": 1
      }
     },
     {
@@ -136,9 +136,9 @@
      "dest_on_route": true,
      "can": 10,
      "can_by_status": {
-      "REST": 7,
       "BOOKED": 1,
-      "SIGNON": 2
+      "REST": 8,
+      "SIGNON": 1
      }
     },
     {
@@ -150,9 +150,9 @@
      "dest_on_route": false,
      "can": 10,
      "can_by_status": {
-      "REST": 7,
       "BOOKED": 1,
-      "SIGNON": 2
+      "REST": 8,
+      "SIGNON": 1
      }
     }
    ]

@@ -1,0 +1,346 @@
+{
+ "report": "LR",
+ "lobby": "MTC",
+ "printed": "21-12-2026 10:44",
+ "fetched": "21-12-2026 10:44",
+ "crew_total": 41,
+ "desig": {
+  "LPG": 41
+ },
+ "status": {
+  "REST": 24,
+  "LEAVE": 5,
+  "SIGNON": 10,
+  "NONRUN": 2
+ },
+ "sections": {
+  "SRE-PKYN": {
+   "N": 33,
+   "Y*": 8
+  },
+  "PKYN-KRJN": {
+   "Y*": 1,
+   "Y": 39,
+   "Y#": 1
+  },
+  "KRJN-PKYN": {
+   "Y*": 2,
+   "Y": 37,
+   "Y#": 2
+  },
+  "PKYN-SRE": {
+   "N": 2,
+   "Y*": 39
+  },
+  "KRJ-KRJN": {
+   "N": 37,
+   "Y*": 4
+  },
+  "MTC-KRJ": {
+   "Y*": 3,
+   "Y": 37,
+   "Y#": 1
+  },
+  "GZB-MTC": {
+   "Y": 25,
+   "Y*": 16
+  },
+  "MTC-SRE": {
+   "Y": 34,
+   "Y*": 6,
+   "Y#": 1
+  },
+  "KRJN-KRJ": {
+   "N": 20,
+   "Y*": 21
+  },
+  "KRJ-MTC": {
+   "Y*": 11,
+   "Y": 27,
+   "Y#": 3
+  },
+  "KRJN-MTC": {
+   "Y*": 27,
+   "Y$": 14
+  },
+  "KRJ-GZB": {
+   "N": 39,
+   "Y*": 2
+  },
+  "SRE-MTC": {
+   "Y": 23,
+   "Y*": 14,
+   "Y#": 4
+  },
+  "MTC-GZB": {
+   "Y": 29,
+   "Y#": 2,
+   "Y*": 10
+  },
+  "MTC-KRJN": {
+   "Y*": 7,
+   "Y$": 34
+  }
+ },
+ "sections_by_status": {
+  "SRE-PKYN": {
+   "REST": {
+    "N": 20,
+    "Y*": 4
+   },
+   "LEAVE": {
+    "N": 4,
+    "Y*": 1
+   },
+   "SIGNON": {
+    "Y*": 3,
+    "N": 7
+   },
+   "NONRUN": {
+    "N": 2
+   }
+  },
+  "PKYN-KRJN": {
+   "REST": {
+    "Y*": 1,
+    "Y": 23
+   },
+   "LEAVE": {
+    "Y": 5
+   },
+   "SIGNON": {
+    "Y": 9,
+    "Y#": 1
+   },
+   "NONRUN": {
+    "Y": 2
+   }
+  },
+  "KRJN-PKYN": {
+   "REST": {
+    "Y*": 2,
+    "Y": 21,
+    "Y#": 1
+   },
+   "LEAVE": {
+    "Y": 5
+   },
+   "SIGNON": {
+    "Y": 9,
+    "Y#": 1
+   },
+   "NONRUN": {
+    "Y": 2
+   }
+  },
+  "PKYN-SRE": {
+   "REST": {
+    "N": 2,
+    "Y*": 22
+   },
+   "LEAVE": {
+    "Y*": 5
+   },
+   "SIGNON": {
+    "Y*": 10
+   },
+   "NONRUN": {
+    "Y*": 2
+   }
+  },
+  "KRJ-KRJN": {
+   "REST": {
+    "N": 22,
+    "Y*": 2
+   },
+   "LEAVE": {
+    "N": 4,
+    "Y*": 1
+   },
+   "SIGNON": {
+    "N": 9,
+    "Y*": 1
+   },
+   "NONRUN": {
+    "N": 2
+   }
+  },
+  "MTC-KRJ": {
+   "REST": {
+    "Y*": 2,
+    "Y": 21,
+    "Y#": 1
+   },
+   "LEAVE": {
+    "Y": 5
+   },
+   "SIGNON": {
+    "Y": 9,
+    "Y*": 1
+   },
+   "NONRUN": {
+    "Y": 2
+   }
+  },
+  "GZB-MTC": {
+   "REST": {
+    "Y": 15,
+    "Y*": 9
+   },
+   "LEAVE": {
+    "Y*": 3,
+    "Y": 2
+   },
+   "SIGNON": {
+    "Y*": 4,
+    "Y": 6
+   },
+   "NONRUN": {
+    "Y": 2
+   }
+  },
+  "MTC-SRE": {
+   "REST": {
+    "Y": 20,
+    "Y*": 3,
+    "Y#": 1
+   },
+   "LEAVE": {
+    "Y": 5
+   },
+   "SIGNON": {
+    "Y": 8,
+    "Y*": 2
+   },
+   "NONRUN": {
+    "Y": 1,
+    "Y*": 1
+   }
+  },
+  "KRJN-KRJ": {
+   "REST": {
+    "N": 12,
+    "Y*": 12
+   },
+   "LEAVE": {
+    "N": 3,
+    "Y*": 2
+   },
+   "SIGNON": {
+    "N": 5,
+    "Y*": 5
+   },
+   "NONRUN": {
+    "Y*": 2
+   }
+  },
+  "KRJ-MTC": {
+   "REST": {
+    "Y*": 7,
+    "Y": 14,
+    "Y#": 3
+   },
+   "LEAVE": {
+    "Y": 4,
+    "Y*": 1
+   },
+   "SIGNON": {
+    "Y": 7,
+    "Y*": 3
+   },
+   "NONRUN": {
+    "Y": 2
+   }
+  },
+  "KRJN-MTC": {
+   "REST": {
+    "Y*": 16,
+    "Y$": 8
+   },
+   "LEAVE": {
+    "Y$": 2,
+    "Y*": 3
+   },
+   "SIGNON": {
+    "Y$": 4,
+    "Y*": 6
+   },
+   "NONRUN": {
+    "Y*": 2
+   }
+  },
+  "KRJ-GZB": {
+   "REST": {
+    "N": 23,
+    "Y*": 1
+   },
+   "LEAVE": {
+    "Y*": 1,
+    "N": 4
+   },
+   "SIGNON": {
+    "N": 10
+   },
+   "NONRUN": {
+    "N": 2
+   }
+  },
+  "SRE-MTC": {
+   "REST": {
+    "Y": 17,
+    "Y#": 2,
+    "Y*": 5
+   },
+   "LEAVE": {
+    "Y*": 4,
+    "Y": 1
+   },
+   "SIGNON": {
+    "Y#": 2,
+    "Y": 5,
+    "Y*": 3
+   },
+   "NONRUN": {
+    "Y*": 2
+   }
+  },
+  "MTC-GZB": {
+   "REST": {
+    "Y": 17,
+    "Y*": 6,
+    "Y#": 1
+   },
+   "LEAVE": {
+    "Y#": 1,
+    "Y*": 2,
+    "Y": 2
+   },
+   "SIGNON": {
+    "Y*": 2,
+    "Y": 8
+   },
+   "NONRUN": {
+    "Y": 2
+   }
+  },
+  "MTC-KRJN": {
+   "REST": {
+    "Y*": 4,
+    "Y$": 20
+   },
+   "LEAVE": {
+    "Y$": 4,
+    "Y*": 1
+   },
+   "SIGNON": {
+    "Y$": 8,
+    "Y*": 2
+   },
+   "NONRUN": {
+    "Y$": 2
+   }
+  }
+ },
+ "split_by_train": [],
+ "problems": {}
+}
