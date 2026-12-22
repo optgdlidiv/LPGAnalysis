@@ -1,0 +1,69 @@
+{
+ "report": "LR",
+ "lobby": "NZM",
+ "printed": "22-12-2026 11:53",
+ "fetched": "22-12-2026 11:54",
+ "crew_total": 8,
+ "desig": {
+  "LPG": 8
+ },
+ "status": {
+  "LEAVE": 1,
+  "SIGNON": 3,
+  "CALLED": 1,
+  "NONRUN": 2,
+  "REST": 1
+ },
+ "sections": {
+  "NZM-TKD": {
+   "Y": 6,
+   "Y*": 1,
+   "N": 1
+  },
+  "TKD-NZM": {
+   "Y": 6,
+   "Y*": 1,
+   "N": 1
+  }
+ },
+ "sections_by_status": {
+  "NZM-TKD": {
+   "LEAVE": {
+    "Y": 1
+   },
+   "SIGNON": {
+    "Y": 3
+   },
+   "CALLED": {
+    "Y": 1
+   },
+   "NONRUN": {
+    "Y*": 1,
+    "N": 1
+   },
+   "REST": {
+    "Y": 1
+   }
+  },
+  "TKD-NZM": {
+   "LEAVE": {
+    "Y": 1
+   },
+   "SIGNON": {
+    "Y": 3
+   },
+   "CALLED": {
+    "Y": 1
+   },
+   "NONRUN": {
+    "Y*": 1,
+    "N": 1
+   },
+   "REST": {
+    "Y": 1
+   }
+  }
+ },
+ "split_by_train": [],
+ "problems": {}
+}

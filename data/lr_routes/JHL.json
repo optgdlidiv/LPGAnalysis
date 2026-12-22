@@ -11,7 +11,7 @@
   {
    "route": "15122",
    "route_name": "JHL-SOG-KZW(15122)",
-   "printed": "21-12-2026 10:57",
+   "printed": "22-12-2026 12:07",
    "sections": [
     "JHL-HMH",
     "HMH-SOG"
@@ -27,8 +27,7 @@
    },
    "can_stretch": 10,
    "can_stretch_by_status": {
-    "BOOKED": 1,
-    "REST": 8,
+    "REST": 9,
     "SIGNON": 1
    },
    "own_bookings": 15,
@@ -44,8 +43,7 @@
      "dest_on_route": true,
      "can": 10,
      "can_by_status": {
-      "BOOKED": 1,
-      "REST": 8,
+      "REST": 9,
       "SIGNON": 1
      }
     },
@@ -59,8 +57,7 @@
      "dest_on_route": true,
      "can": 10,
      "can_by_status": {
-      "BOOKED": 1,
-      "REST": 8,
+      "REST": 9,
       "SIGNON": 1
      }
     },
@@ -73,8 +70,7 @@
      "dest_on_route": false,
      "can": 10,
      "can_by_status": {
-      "BOOKED": 1,
-      "REST": 8,
+      "REST": 9,
       "SIGNON": 1
      }
     }
@@ -83,7 +79,7 @@
   {
    "route": "15187",
    "route_name": "JHL-DLI-JIND-ROK-(15187)",
-   "printed": "21-12-2026 10:57",
+   "printed": "22-12-2026 12:07",
    "sections": [
     "JHL-JIND",
     "JIND-ROK",
@@ -103,8 +99,7 @@
    },
    "can_stretch": 10,
    "can_stretch_by_status": {
-    "BOOKED": 1,
-    "REST": 8,
+    "REST": 9,
     "SIGNON": 1
    },
    "own_bookings": 7,
@@ -122,8 +117,7 @@
      "dest_on_route": true,
      "can": 10,
      "can_by_status": {
-      "BOOKED": 1,
-      "REST": 8,
+      "REST": 9,
       "SIGNON": 1
      }
     },
@@ -136,8 +130,7 @@
      "dest_on_route": true,
      "can": 10,
      "can_by_status": {
-      "BOOKED": 1,
-      "REST": 8,
+      "REST": 9,
       "SIGNON": 1
      }
     },
@@ -150,8 +143,7 @@
      "dest_on_route": false,
      "can": 10,
      "can_by_status": {
-      "BOOKED": 1,
-      "REST": 8,
+      "REST": 9,
       "SIGNON": 1
      }
     }
