@@ -1,15 +1,15 @@
 {
  "report": "AVAIL",
- "printed": "23-12-2026 12:02",
+ "printed": "23-12-2026 12:14",
  "window_h": 4,
- "until": "23-12-2026 16:02",
+ "until": "23-12-2026 16:14",
  "lobbies": {
   "DLI": {
    "lr_date": "2026-12-23",
    "crew": {
     "os_next": 1,
     "hq_now": 4,
-    "hq_next": 2
+    "hq_next": 3
    },
    "os_from": {
     "ROK": 1
@@ -39,7 +39,7 @@
     },
     "NDLS-SSB": {
      "hq_now": 4,
-     "hq_next": 2
+     "hq_next": 3
     },
     "NDLS-TKD": {
      "hq_next": 1,
@@ -67,7 +67,7 @@
   "GZB": {
    "lr_date": "2026-12-23",
    "crew": {
-    "hq_now": 27,
+    "hq_now": 25,
     "hq_next": 19,
     "os_now": 5
    },
@@ -83,11 +83,11 @@
      "hq_next": 13
     },
     "GZB-DLI": {
-     "hq_now": 20,
+     "hq_now": 19,
      "hq_next": 16
     },
     "GZB-ANVT": {
-     "hq_now": 15,
+     "hq_now": 14,
      "hq_next": 9
     },
     "NDLS-GZB 23600": {
@@ -95,7 +95,7 @@
      "hq_next": 10
     },
     "DLI-GZB": {
-     "hq_now": 21,
+     "hq_now": 20,
      "hq_next": 15
     },
     "NDLS-GZB 24276": {
@@ -107,7 +107,7 @@
      "hq_next": 4
     },
     "ANVT-GZB": {
-     "hq_now": 12,
+     "hq_now": 11,
      "hq_next": 9
     },
     "CYZ-GZB": {
@@ -119,7 +119,7 @@
      "hq_next": 10
     },
     "GZB-MTC": {
-     "hq_now": 14,
+     "hq_now": 12,
      "hq_next": 10
     },
     "NDLS-GZB 13884": {
@@ -137,19 +137,19 @@
      "hq_next": 13
     },
     "Route 14817": {
-     "hq_now": 20,
+     "hq_now": 19,
      "hq_next": 16
     },
     "Route 15192": {
-     "hq_now": 14,
+     "hq_now": 12,
      "hq_next": 10
     },
     "Route 17306": {
-     "hq_now": 15,
+     "hq_now": 14,
      "hq_next": 9
     },
     "Route 24299": {
-     "hq_now": 6,
+     "hq_now": 5,
      "hq_next": 1
     },
     "Route 23764": {
@@ -169,9 +169,9 @@
   "TKD": {
    "lr_date": "2026-12-23",
    "crew": {
-    "hq_now": 17,
+    "hq_now": 15,
     "os_now": 6,
-    "hq_next": 8,
+    "hq_next": 9,
     "os_next": 3
    },
    "os_from": {
@@ -183,35 +183,35 @@
    "sections": {
     "PWL-TKD": {
      "hq_now": 9,
-     "hq_next": 6
+     "hq_next": 7
     },
     "TKD-PWL": {
-     "hq_now": 11,
-     "hq_next": 5
+     "hq_now": 10,
+     "hq_next": 6
     },
     "TKD-NZM": {
-     "hq_now": 12,
-     "hq_next": 5
+     "hq_now": 10,
+     "hq_next": 6
     },
     "TKD-NDLS": {
-     "hq_now": 10,
-     "hq_next": 3
+     "hq_now": 9,
+     "hq_next": 4
     },
     "PNP-TKD": {
      "hq_next": 3,
-     "hq_now": 9
+     "hq_now": 7
     },
     "TKD-AELN": {
      "hq_next": 4,
      "hq_now": 5
     },
     "NDLS-TKD": {
-     "hq_now": 9,
-     "hq_next": 3
+     "hq_now": 8,
+     "hq_next": 4
     },
     "NZM-TKD": {
-     "hq_now": 12,
-     "hq_next": 5
+     "hq_now": 10,
+     "hq_next": 6
     },
     "AELN-TKD": {
      "hq_next": 4,
@@ -219,37 +219,37 @@
     },
     "GZB-TKD": {
      "hq_next": 4,
-     "hq_now": 6
+     "hq_now": 4
     },
     "SSB-TKD": {
-     "hq_now": 12,
-     "hq_next": 4
+     "hq_now": 10,
+     "hq_next": 5
     },
     "NZM-NDLS": {
-     "hq_now": 10,
-     "hq_next": 3
+     "hq_now": 9,
+     "hq_next": 4
     }
    },
    "beats": {
     "Route 14930": {
-     "hq_now": 10,
-     "hq_next": 3
-    },
-    "Route 15068": {
      "hq_now": 9,
      "hq_next": 4
     },
-    "Route 22654": {
-     "hq_now": 11,
+    "Route 15068": {
+     "hq_now": 7,
      "hq_next": 5
+    },
+    "Route 22654": {
+     "hq_now": 10,
+     "hq_next": 6
     },
     "Route 12760": {
      "hq_next": 2,
-     "hq_now": 9
+     "hq_now": 7
     },
     "Route 24260": {
      "hq_next": 4,
-     "hq_now": 8
+     "hq_now": 6
     },
     "Route 26040": {
      "hq_next": 4,
@@ -285,97 +285,97 @@
   "DEE": {
    "lr_date": "2026-12-23",
    "crew": {
-    "hq_now": 7,
-    "hq_next": 9
+    "hq_now": 8,
+    "hq_next": 8
    },
    "os_from": {},
    "lr_unknown": 0,
    "stale": 5,
    "sections": {
     "NDLS-DEE 15283": {
-     "hq_now": 4,
-     "hq_next": 5
+     "hq_now": 5,
+     "hq_next": 4
     },
     "DEE-DEC": {
-     "hq_now": 7,
-     "hq_next": 9
+     "hq_now": 8,
+     "hq_next": 8
     },
     "DEE-GHH": {
-     "hq_now": 7,
-     "hq_next": 9
+     "hq_now": 8,
+     "hq_next": 8
     },
     "SSB-DEE": {
      "hq_now": 3,
      "hq_next": 3
     },
     "NDLS-DEE 14930": {
-     "hq_now": 6,
-     "hq_next": 6
+     "hq_now": 7,
+     "hq_next": 5
     },
     "DEE-NDLS": {
-     "hq_now": 7,
-     "hq_next": 9
+     "hq_now": 8,
+     "hq_next": 8
     },
     "GHH-DEE": {
-     "hq_now": 7,
-     "hq_next": 9
+     "hq_now": 8,
+     "hq_next": 8
     },
     "DEC-DEE": {
-     "hq_now": 7,
-     "hq_next": 9
+     "hq_now": 8,
+     "hq_next": 8
     },
     "DEE-IHP": {
-     "hq_now": 7,
-     "hq_next": 9
+     "hq_now": 8,
+     "hq_next": 8
     },
     "PNP-DEE": {
      "hq_next": 2,
      "hq_now": 1
     },
     "NDLS-DLI": {
-     "hq_now": 6,
-     "hq_next": 6
+     "hq_now": 7,
+     "hq_next": 5
     },
     "RE-DEE": {
-     "hq_now": 7,
-     "hq_next": 9
+     "hq_now": 8,
+     "hq_next": 8
     },
     "DEE-SSB": {
-     "hq_next": 6,
-     "hq_now": 2
+     "hq_next": 5,
+     "hq_now": 3
     },
     "GZB-DEE": {
      "hq_next": 1
     },
     "RE-GHH": {
-     "hq_now": 7,
-     "hq_next": 9
+     "hq_now": 8,
+     "hq_next": 8
     }
    },
    "beats": {
     "Route 15283": {
-     "hq_now": 4,
-     "hq_next": 5
+     "hq_now": 5,
+     "hq_next": 4
     },
     "Route 22567": {
-     "hq_now": 7,
-     "hq_next": 9
+     "hq_now": 8,
+     "hq_next": 8
     },
     "Route 30820": {
-     "hq_now": 7,
-     "hq_next": 9
+     "hq_now": 8,
+     "hq_next": 8
     },
     "Route 33467": {
-     "hq_now": 7,
-     "hq_next": 9
+     "hq_now": 8,
+     "hq_next": 8
     },
     "Route 15046": {
-     "hq_next": 7,
-     "hq_now": 4
+     "hq_next": 6,
+     "hq_now": 5
     },
     "Route 23556": {
-     "hq_next": 6,
-     "hq_now": 2
+     "hq_next": 5,
+     "hq_now": 3
     },
     "Route 33108": {
      "hq_next": 2,
@@ -751,7 +751,7 @@
    "crew": {
     "hq_now": 18,
     "os_now": 4,
-    "hq_next": 6,
+    "hq_next": 7,
     "os_next": 2
    },
    "os_from": {
@@ -763,7 +763,7 @@
    "sections": {
     "SSB-NDLS": {
      "hq_now": 13,
-     "hq_next": 4
+     "hq_next": 5
     },
     "NDLS-SSB 15014": {
      "hq_now": 11,
@@ -775,7 +775,7 @@
     },
     "NDLS-SSB 24079": {
      "hq_now": 12,
-     "hq_next": 5
+     "hq_next": 6
     },
     "DEE-NDLS": {
      "hq_now": 12,
@@ -783,7 +783,7 @@
     },
     "DLI-SSB": {
      "hq_now": 15,
-     "hq_next": 5
+     "hq_next": 6
     },
     "DEE-SSB": {
      "hq_now": 15,
@@ -791,15 +791,15 @@
     },
     "SSB-ROK": {
      "hq_now": 18,
-     "hq_next": 5
+     "hq_next": 6
     },
     "NDLS-DEE": {
      "hq_now": 12,
-     "hq_next": 5
+     "hq_next": 6
     },
     "SSB-DEE": {
      "hq_now": 16,
-     "hq_next": 5
+     "hq_next": 6
     },
     "GZB-SSB": {
      "hq_now": 3,
@@ -807,17 +807,17 @@
     },
     "JIND-SSB": {
      "hq_now": 16,
-     "hq_next": 5
+     "hq_next": 6
     },
     "ROK-SSB": {
      "hq_now": 18,
-     "hq_next": 5
+     "hq_next": 6
     }
    },
    "beats": {
     "Route 14891": {
      "hq_now": 16,
-     "hq_next": 5
+     "hq_next": 6
     },
     "Route 15029": {
      "hq_now": 12,
@@ -825,15 +825,15 @@
     },
     "Route 15054": {
      "hq_now": 18,
-     "hq_next": 5
+     "hq_next": 6
     },
     "Route 15246": {
      "hq_now": 13,
-     "hq_next": 4
+     "hq_next": 5
     },
     "Route 22554": {
      "hq_now": 12,
-     "hq_next": 5
+     "hq_next": 6
     },
     "Route 24554": {
      "hq_now": 17,
@@ -841,15 +841,15 @@
     },
     "Route 24555": {
      "hq_now": 13,
-     "hq_next": 4
+     "hq_next": 5
     },
     "Route 33175": {
      "hq_now": 18,
-     "hq_next": 5
+     "hq_next": 6
     },
     "Route 26336": {
      "hq_now": 11,
-     "hq_next": 4
+     "hq_next": 5
     },
     "Route 30536": {
      "hq_next": 1
@@ -859,8 +859,8 @@
   "JIND": {
    "lr_date": "2026-12-23",
    "crew": {
-    "hq_now": 22,
-    "hq_next": 8,
+    "hq_now": 23,
+    "hq_next": 7,
     "os_now": 3,
     "os_next": 4
    },
@@ -873,8 +873,8 @@
    "stale": 2,
    "sections": {
     "JIND-JHL": {
-     "hq_now": 22,
-     "hq_next": 7
+     "hq_now": 23,
+     "hq_next": 6
     },
     "JIND-KKDE": {
      "hq_now": 10,
@@ -889,16 +889,16 @@
      "hq_next": 4
     },
     "JHL-JIND": {
-     "hq_now": 22,
-     "hq_next": 7
+     "hq_now": 23,
+     "hq_next": 6
     },
     "KKDE-JIND": {
      "hq_next": 1,
      "hq_now": 6
     },
     "JIND-ROK": {
-     "hq_now": 19,
-     "hq_next": 7,
+     "hq_now": 20,
+     "hq_next": 6,
      "os_now": 2
     },
     "JIND-HMH": {
@@ -913,8 +913,8 @@
      "hq_next": 2
     },
     "ROK-JIND": {
-     "hq_now": 19,
-     "hq_next": 7
+     "hq_now": 20,
+     "hq_next": 6
     },
     "HMH-JHL": {
      "hq_now": 15,
@@ -923,16 +923,16 @@
    },
    "beats": {
     "Route 15066": {
-     "hq_now": 22,
-     "hq_next": 7
+     "hq_now": 23,
+     "hq_next": 6
     },
     "Route 15082": {
-     "hq_now": 22,
-     "hq_next": 7
+     "hq_now": 23,
+     "hq_next": 6
     },
     "Route 15085": {
-     "hq_now": 12,
-     "hq_next": 3
+     "hq_now": 13,
+     "hq_next": 2
     },
     "Route 15171": {
      "hq_now": 10,
@@ -947,8 +947,8 @@
      "hq_next": 3
     },
     "Route 22933": {
-     "hq_now": 19,
-     "hq_next": 7
+     "hq_now": 20,
+     "hq_next": 6
     },
     "Route 15060": {
      "hq_now": 15,
@@ -1028,40 +1028,40 @@
   "KRJN": {
    "lr_date": "2026-12-23",
    "crew": {
-    "hq_now": 4,
+    "hq_now": 3,
     "hq_next": 4,
-    "os_now": 1,
-    "os_next": 4
+    "os_next": 4,
+    "os_now": 1
    },
    "os_from": {
-    "TKD": 2,
-    "MTC": 3
+    "MTC": 4,
+    "TKD": 1
    },
    "lr_unknown": 0,
    "stale": 0,
    "sections": {
     "SRE-PKYN": {},
     "PKYN-KRJN": {
-     "hq_now": 4,
+     "hq_now": 3,
      "hq_next": 4,
-     "os_next": 3
+     "os_next": 4
     },
     "KRJN-PKYN": {
-     "hq_now": 4,
+     "hq_now": 3,
      "hq_next": 4,
-     "os_next": 3
+     "os_next": 4
     },
     "PKYN-SRE": {},
     "BNW-JRL": {},
     "KRJN-BNW": {
-     "hq_now": 4
+     "hq_now": 3
     },
     "REJN-AELN": {
      "hq_now": 3,
      "hq_next": 3
     },
     "KRJN-REJN": {
-     "hq_now": 4,
+     "hq_now": 3,
      "hq_next": 4
     },
     "AELN-REJN": {
@@ -1069,64 +1069,62 @@
      "hq_next": 3
     },
     "REJN-KRJN": {
-     "hq_now": 4,
+     "hq_now": 3,
      "hq_next": 4
     },
     "JRL-KRJN": {
-     "hq_now": 4,
+     "hq_now": 3,
      "hq_next": 4
     }
    },
    "beats": {
     "Route 26680": {
-     "hq_now": 4,
+     "hq_now": 3,
      "hq_next": 4
     },
     "Route 28498": {
-     "hq_now": 4,
+     "hq_now": 3,
      "hq_next": 4
     },
     "Route 28500": {
-     "hq_now": 4,
+     "hq_now": 3,
      "hq_next": 4
     },
     "Route 28532": {
-     "hq_now": 4,
+     "hq_now": 3,
      "hq_next": 4
     },
     "Route 28911": {
-     "hq_now": 4,
+     "hq_now": 3,
      "hq_next": 4
     },
     "Route 29012": {
-     "hq_now": 4,
+     "hq_now": 3,
      "hq_next": 4
-    },
-    "Route 29312": {
-     "hq_now": 4
     },
     "Route 29306": {
      "hq_now": 3,
      "hq_next": 3
+    },
+    "Route 29312": {
+     "hq_now": 3
     }
    }
   },
   "GHH": {
    "lr_date": "2026-12-23",
    "crew": {
-    "os_now": 1,
     "hq_now": 10,
     "os_next": 1,
     "hq_next": 3
    },
    "os_from": {
-    "DEE": 2
+    "DEE": 1
    },
    "lr_unknown": 0,
    "stale": 0,
    "sections": {
     "RE-GHH": {
-     "os_now": 1,
      "hq_now": 10,
      "os_next": 1,
      "hq_next": 3
