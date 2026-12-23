@@ -11,7 +11,7 @@
   {
    "route": "28597",
    "route_name": "GHH-AELN-RE(28597)",
-   "printed": "22-12-2026 12:01",
+   "printed": "23-12-2026 11:24",
    "sections": [
     "GHH-IHP",
     "IHP-RE",
@@ -29,12 +29,14 @@
    },
    "can_stretch": 54,
    "can_stretch_by_status": {
-    "SIGNON": 13,
-    "REST": 31,
-    "NONRUN": 4,
-    "ABSEN": 1,
-    "LEAVE": 4,
-    "SGNOFF": 1
+    "REST": 28,
+    "BOOKED": 1,
+    "NONRUN": 3,
+    "ABSEN": 2,
+    "SIGNON": 11,
+    "LEAVE": 5,
+    "SGNOFF": 2,
+    "CALLED": 2
    },
    "own_bookings": 310,
    "own_lpgs": 53,
@@ -49,12 +51,14 @@
      "dest_on_route": false,
      "can": 54,
      "can_by_status": {
-      "SIGNON": 13,
-      "REST": 31,
-      "NONRUN": 4,
-      "ABSEN": 1,
-      "LEAVE": 4,
-      "SGNOFF": 1
+      "REST": 28,
+      "BOOKED": 1,
+      "NONRUN": 3,
+      "ABSEN": 2,
+      "SIGNON": 11,
+      "LEAVE": 5,
+      "SGNOFF": 2,
+      "CALLED": 2
      }
     },
     {
@@ -67,12 +71,14 @@
      "dest_on_route": true,
      "can": 54,
      "can_by_status": {
-      "SIGNON": 13,
-      "REST": 31,
-      "NONRUN": 4,
-      "ABSEN": 1,
-      "LEAVE": 4,
-      "SGNOFF": 1
+      "REST": 28,
+      "BOOKED": 1,
+      "NONRUN": 3,
+      "ABSEN": 2,
+      "SIGNON": 11,
+      "LEAVE": 5,
+      "SGNOFF": 2,
+      "CALLED": 2
      }
     },
     {
@@ -84,12 +90,14 @@
      "dest_on_route": true,
      "can": 54,
      "can_by_status": {
-      "SIGNON": 13,
-      "REST": 31,
-      "NONRUN": 4,
-      "ABSEN": 1,
-      "LEAVE": 4,
-      "SGNOFF": 1
+      "REST": 28,
+      "BOOKED": 1,
+      "NONRUN": 3,
+      "ABSEN": 2,
+      "SIGNON": 11,
+      "LEAVE": 5,
+      "SGNOFF": 2,
+      "CALLED": 2
      }
     },
     {
@@ -101,12 +109,14 @@
      "dest_on_route": false,
      "can": 54,
      "can_by_status": {
-      "SIGNON": 13,
-      "REST": 31,
-      "NONRUN": 4,
-      "ABSEN": 1,
-      "LEAVE": 4,
-      "SGNOFF": 1
+      "REST": 28,
+      "BOOKED": 1,
+      "NONRUN": 3,
+      "ABSEN": 2,
+      "SIGNON": 11,
+      "LEAVE": 5,
+      "SGNOFF": 2,
+      "CALLED": 2
      }
     },
     {
@@ -118,12 +128,14 @@
      "dest_on_route": false,
      "can": 54,
      "can_by_status": {
-      "SIGNON": 13,
-      "REST": 31,
-      "NONRUN": 4,
-      "ABSEN": 1,
-      "LEAVE": 4,
-      "SGNOFF": 1
+      "REST": 28,
+      "BOOKED": 1,
+      "NONRUN": 3,
+      "ABSEN": 2,
+      "SIGNON": 11,
+      "LEAVE": 5,
+      "SGNOFF": 2,
+      "CALLED": 2
      }
     },
     {
@@ -135,12 +147,14 @@
      "dest_on_route": false,
      "can": 54,
      "can_by_status": {
-      "SIGNON": 13,
-      "REST": 31,
-      "NONRUN": 4,
-      "ABSEN": 1,
-      "LEAVE": 4,
-      "SGNOFF": 1
+      "REST": 28,
+      "BOOKED": 1,
+      "NONRUN": 3,
+      "ABSEN": 2,
+      "SIGNON": 11,
+      "LEAVE": 5,
+      "SGNOFF": 2,
+      "CALLED": 2
      }
     }
    ]
@@ -148,13 +162,13 @@
   {
    "route": "28599",
    "route_name": "GHH-SSB-PTNR(28599)",
-   "printed": "22-12-2026 12:01",
+   "printed": "23-12-2026 11:24",
    "sections": [
     "GHH-DEC",
     "DEC-SSB"
    ],
    "crew_total": 54,
-   "can_route": 37,
+   "can_route": 36,
    "problems": {},
    "stretch": [
     "GHH-DEC"
@@ -164,12 +178,14 @@
    },
    "can_stretch": 54,
    "can_stretch_by_status": {
-    "SIGNON": 13,
-    "REST": 31,
-    "NONRUN": 4,
-    "ABSEN": 1,
-    "LEAVE": 4,
-    "SGNOFF": 1
+    "REST": 28,
+    "BOOKED": 1,
+    "NONRUN": 3,
+    "ABSEN": 2,
+    "SIGNON": 11,
+    "LEAVE": 5,
+    "SGNOFF": 2,
+    "CALLED": 2
    },
    "own_bookings": 93,
    "own_lpgs": 39,
@@ -184,12 +200,14 @@
      "dest_on_route": false,
      "can": 54,
      "can_by_status": {
-      "SIGNON": 13,
-      "REST": 31,
-      "NONRUN": 4,
-      "ABSEN": 1,
-      "LEAVE": 4,
-      "SGNOFF": 1
+      "REST": 28,
+      "BOOKED": 1,
+      "NONRUN": 3,
+      "ABSEN": 2,
+      "SIGNON": 11,
+      "LEAVE": 5,
+      "SGNOFF": 2,
+      "CALLED": 2
      }
     },
     {
@@ -201,12 +219,14 @@
      "dest_on_route": true,
      "can": 54,
      "can_by_status": {
-      "SIGNON": 13,
-      "REST": 31,
-      "NONRUN": 4,
-      "ABSEN": 1,
-      "LEAVE": 4,
-      "SGNOFF": 1
+      "REST": 28,
+      "BOOKED": 1,
+      "NONRUN": 3,
+      "ABSEN": 2,
+      "SIGNON": 11,
+      "LEAVE": 5,
+      "SGNOFF": 2,
+      "CALLED": 2
      }
     },
     {
@@ -218,12 +238,14 @@
      "dest_on_route": false,
      "can": 54,
      "can_by_status": {
-      "SIGNON": 13,
-      "REST": 31,
-      "NONRUN": 4,
-      "ABSEN": 1,
-      "LEAVE": 4,
-      "SGNOFF": 1
+      "REST": 28,
+      "BOOKED": 1,
+      "NONRUN": 3,
+      "ABSEN": 2,
+      "SIGNON": 11,
+      "LEAVE": 5,
+      "SGNOFF": 2,
+      "CALLED": 2
      }
     },
     {
@@ -235,12 +257,14 @@
      "dest_on_route": false,
      "can": 54,
      "can_by_status": {
-      "SIGNON": 13,
-      "REST": 31,
-      "NONRUN": 4,
-      "ABSEN": 1,
-      "LEAVE": 4,
-      "SGNOFF": 1
+      "REST": 28,
+      "BOOKED": 1,
+      "NONRUN": 3,
+      "ABSEN": 2,
+      "SIGNON": 11,
+      "LEAVE": 5,
+      "SGNOFF": 2,
+      "CALLED": 2
      }
     },
     {
@@ -251,14 +275,16 @@
       "DEC-SSB"
      ],
      "dest_on_route": true,
-     "can": 37,
+     "can": 36,
      "can_by_status": {
-      "REST": 22,
-      "NONRUN": 4,
-      "SIGNON": 6,
+      "BOOKED": 1,
+      "NONRUN": 2,
+      "SIGNON": 7,
       "ABSEN": 1,
-      "LEAVE": 3,
-      "SGNOFF": 1
+      "REST": 17,
+      "LEAVE": 5,
+      "SGNOFF": 1,
+      "CALLED": 2
      }
     },
     {
@@ -270,12 +296,14 @@
      "dest_on_route": false,
      "can": 54,
      "can_by_status": {
-      "SIGNON": 13,
-      "REST": 31,
-      "NONRUN": 4,
-      "ABSEN": 1,
-      "LEAVE": 4,
-      "SGNOFF": 1
+      "REST": 28,
+      "BOOKED": 1,
+      "NONRUN": 3,
+      "ABSEN": 2,
+      "SIGNON": 11,
+      "LEAVE": 5,
+      "SGNOFF": 2,
+      "CALLED": 2
      }
     }
    ]
@@ -283,7 +311,7 @@
   {
    "route": "30540",
    "route_name": "GHH-MSGM-PT-MNAR-(30540)",
-   "printed": "22-12-2026 12:02",
+   "printed": "23-12-2026 11:25",
    "sections": [
     "GHH-MSGM"
    ],
@@ -298,12 +326,14 @@
    },
    "can_stretch": 54,
    "can_stretch_by_status": {
-    "SIGNON": 13,
-    "REST": 31,
-    "NONRUN": 4,
-    "ABSEN": 1,
-    "LEAVE": 4,
-    "SGNOFF": 1
+    "REST": 28,
+    "BOOKED": 1,
+    "NONRUN": 3,
+    "ABSEN": 2,
+    "SIGNON": 11,
+    "LEAVE": 5,
+    "SGNOFF": 2,
+    "CALLED": 2
    },
    "own_bookings": 69,
    "own_lpgs": 38,
@@ -318,12 +348,14 @@
      "dest_on_route": true,
      "can": 54,
      "can_by_status": {
-      "SIGNON": 13,
-      "REST": 31,
-      "NONRUN": 4,
-      "ABSEN": 1,
-      "LEAVE": 4,
-      "SGNOFF": 1
+      "REST": 28,
+      "BOOKED": 1,
+      "NONRUN": 3,
+      "ABSEN": 2,
+      "SIGNON": 11,
+      "LEAVE": 5,
+      "SGNOFF": 2,
+      "CALLED": 2
      }
     },
     {
@@ -335,12 +367,14 @@
      "dest_on_route": false,
      "can": 54,
      "can_by_status": {
-      "SIGNON": 13,
-      "REST": 31,
-      "NONRUN": 4,
-      "ABSEN": 1,
-      "LEAVE": 4,
-      "SGNOFF": 1
+      "REST": 28,
+      "BOOKED": 1,
+      "NONRUN": 3,
+      "ABSEN": 2,
+      "SIGNON": 11,
+      "LEAVE": 5,
+      "SGNOFF": 2,
+      "CALLED": 2
      }
     }
    ]
@@ -348,29 +382,31 @@
   {
    "route": "28593",
    "route_name": "GHH-FN-(28593)",
-   "printed": "22-12-2026 12:02",
+   "printed": "23-12-2026 11:25",
    "sections": [
     "GHH-FN"
    ],
    "crew_total": 54,
-   "can_route": 52,
+   "can_route": 51,
    "problems": {},
    "stretch": [
     "GHH-FN"
    ],
    "codes": {
     "Y": 49,
-    "Y#": 3,
-    "Y*": 2
+    "Y#": 2,
+    "Y*": 3
    },
-   "can_stretch": 52,
+   "can_stretch": 51,
    "can_stretch_by_status": {
-    "SIGNON": 13,
-    "REST": 29,
-    "NONRUN": 4,
-    "ABSEN": 1,
-    "LEAVE": 4,
-    "SGNOFF": 1
+    "REST": 27,
+    "BOOKED": 1,
+    "NONRUN": 3,
+    "ABSEN": 2,
+    "SIGNON": 9,
+    "LEAVE": 5,
+    "SGNOFF": 2,
+    "CALLED": 2
    },
    "own_bookings": 56,
    "own_lpgs": 36,
@@ -383,14 +419,16 @@
       "GHH-FN"
      ],
      "dest_on_route": true,
-     "can": 52,
+     "can": 51,
      "can_by_status": {
-      "SIGNON": 13,
-      "REST": 29,
-      "NONRUN": 4,
-      "ABSEN": 1,
-      "LEAVE": 4,
-      "SGNOFF": 1
+      "REST": 27,
+      "BOOKED": 1,
+      "NONRUN": 3,
+      "ABSEN": 2,
+      "SIGNON": 9,
+      "LEAVE": 5,
+      "SGNOFF": 2,
+      "CALLED": 2
      }
     }
    ]
@@ -398,7 +436,7 @@
   {
    "route": "28595",
    "route_name": "GHH-TKD-DEC-PTNR-DSJ(28595)",
-   "printed": "22-12-2026 12:03",
+   "printed": "23-12-2026 11:25",
    "sections": [
     "GHH-DEC",
     "DEC-TKD"
@@ -414,12 +452,14 @@
    },
    "can_stretch": 54,
    "can_stretch_by_status": {
-    "SIGNON": 13,
-    "REST": 31,
-    "NONRUN": 4,
-    "ABSEN": 1,
-    "LEAVE": 4,
-    "SGNOFF": 1
+    "REST": 28,
+    "BOOKED": 1,
+    "NONRUN": 3,
+    "ABSEN": 2,
+    "SIGNON": 11,
+    "LEAVE": 5,
+    "SGNOFF": 2,
+    "CALLED": 2
    },
    "own_bookings": 19,
    "own_lpgs": 17,
@@ -434,12 +474,14 @@
      "dest_on_route": true,
      "can": 54,
      "can_by_status": {
-      "SIGNON": 13,
-      "REST": 31,
-      "NONRUN": 4,
-      "ABSEN": 1,
-      "LEAVE": 4,
-      "SGNOFF": 1
+      "REST": 28,
+      "BOOKED": 1,
+      "NONRUN": 3,
+      "ABSEN": 2,
+      "SIGNON": 11,
+      "LEAVE": 5,
+      "SGNOFF": 2,
+      "CALLED": 2
      }
     },
     {
@@ -451,12 +493,14 @@
      "dest_on_route": false,
      "can": 54,
      "can_by_status": {
-      "SIGNON": 13,
-      "REST": 31,
-      "NONRUN": 4,
-      "ABSEN": 1,
-      "LEAVE": 4,
-      "SGNOFF": 1
+      "REST": 28,
+      "BOOKED": 1,
+      "NONRUN": 3,
+      "ABSEN": 2,
+      "SIGNON": 11,
+      "LEAVE": 5,
+      "SGNOFF": 2,
+      "CALLED": 2
      }
     },
     {
@@ -468,12 +512,14 @@
      "dest_on_route": false,
      "can": 54,
      "can_by_status": {
-      "SIGNON": 13,
-      "REST": 31,
-      "NONRUN": 4,
-      "ABSEN": 1,
-      "LEAVE": 4,
-      "SGNOFF": 1
+      "REST": 28,
+      "BOOKED": 1,
+      "NONRUN": 3,
+      "ABSEN": 2,
+      "SIGNON": 11,
+      "LEAVE": 5,
+      "SGNOFF": 2,
+      "CALLED": 2
      }
     }
    ]
@@ -481,7 +527,7 @@
   {
    "route": "29309",
    "route_name": "GHH-FLN-RE-KORI-AELN(29309)",
-   "printed": "22-12-2026 12:03",
+   "printed": "23-12-2026 11:26",
    "sections": [
     "GHH-IHP",
     "IHP-RE",
@@ -500,12 +546,14 @@
    },
    "can_stretch": 54,
    "can_stretch_by_status": {
-    "SIGNON": 13,
-    "REST": 31,
-    "NONRUN": 4,
-    "ABSEN": 1,
-    "LEAVE": 4,
-    "SGNOFF": 1
+    "REST": 28,
+    "BOOKED": 1,
+    "NONRUN": 3,
+    "ABSEN": 2,
+    "SIGNON": 11,
+    "LEAVE": 5,
+    "SGNOFF": 2,
+    "CALLED": 2
    },
    "own_bookings": 17,
    "own_lpgs": 14,
@@ -521,12 +569,14 @@
      "dest_on_route": true,
      "can": 54,
      "can_by_status": {
-      "SIGNON": 13,
-      "REST": 31,
-      "NONRUN": 4,
-      "ABSEN": 1,
-      "LEAVE": 4,
-      "SGNOFF": 1
+      "REST": 28,
+      "BOOKED": 1,
+      "NONRUN": 3,
+      "ABSEN": 2,
+      "SIGNON": 11,
+      "LEAVE": 5,
+      "SGNOFF": 2,
+      "CALLED": 2
      }
     },
     {
@@ -541,11 +591,12 @@
      "dest_on_route": true,
      "can": 34,
      "can_by_status": {
-      "SIGNON": 10,
       "REST": 17,
-      "ABSEN": 1,
-      "LEAVE": 3,
-      "NONRUN": 3
+      "ABSEN": 2,
+      "SIGNON": 8,
+      "LEAVE": 4,
+      "SGNOFF": 1,
+      "NONRUN": 2
      }
     },
     {
@@ -557,12 +608,14 @@
      "dest_on_route": false,
      "can": 54,
      "can_by_status": {
-      "SIGNON": 13,
-      "REST": 31,
-      "NONRUN": 4,
-      "ABSEN": 1,
-      "LEAVE": 4,
-      "SGNOFF": 1
+      "REST": 28,
+      "BOOKED": 1,
+      "NONRUN": 3,
+      "ABSEN": 2,
+      "SIGNON": 11,
+      "LEAVE": 5,
+      "SGNOFF": 2,
+      "CALLED": 2
      }
     },
     {
@@ -574,12 +627,14 @@
      "dest_on_route": false,
      "can": 54,
      "can_by_status": {
-      "SIGNON": 13,
-      "REST": 31,
-      "NONRUN": 4,
-      "ABSEN": 1,
-      "LEAVE": 4,
-      "SGNOFF": 1
+      "REST": 28,
+      "BOOKED": 1,
+      "NONRUN": 3,
+      "ABSEN": 2,
+      "SIGNON": 11,
+      "LEAVE": 5,
+      "SGNOFF": 2,
+      "CALLED": 2
      }
     }
    ]

@@ -11,7 +11,7 @@
   {
    "route": "28500",
    "route_name": "KRJN-MIGK-PRLN-REJN-(28500)",
-   "printed": "22-12-2026 12:11",
+   "printed": "23-12-2026 11:34",
    "sections": [
     "KRJN-REJN",
     "REJN-MIGK"
@@ -28,13 +28,12 @@
    },
    "can_stretch": 53,
    "can_stretch_by_status": {
-    "CALLED": 1,
-    "SIGNON": 14,
-    "REST": 28,
-    "ABSEN": 4,
-    "BOOKED": 2,
-    "LEAVE": 3,
-    "SGNOFF": 1
+    "REST": 23,
+    "SIGNON": 17,
+    "ABSEN": 5,
+    "LEAVE": 5,
+    "CALLED": 2,
+    "BOOKED": 1
    },
    "own_bookings": 120,
    "own_lpgs": 49,
@@ -50,13 +49,12 @@
      "dest_on_route": true,
      "can": 53,
      "can_by_status": {
-      "CALLED": 1,
-      "SIGNON": 14,
-      "REST": 28,
-      "ABSEN": 4,
-      "BOOKED": 2,
-      "LEAVE": 3,
-      "SGNOFF": 1
+      "REST": 23,
+      "SIGNON": 17,
+      "ABSEN": 5,
+      "LEAVE": 5,
+      "CALLED": 2,
+      "BOOKED": 1
      }
     }
    ]
@@ -64,7 +62,7 @@
   {
    "route": "28911",
    "route_name": "KRJN-PKYN-KATN-MOZN-(28911)",
-   "printed": "22-12-2026 12:12",
+   "printed": "23-12-2026 11:34",
    "sections": [
     "KRJN-PKYN"
    ],
@@ -75,18 +73,17 @@
     "KRJN-PKYN"
    ],
    "codes": {
-    "Y": 52,
-    "Y#": 1
+    "Y": 51,
+    "Y#": 2
    },
    "can_stretch": 53,
    "can_stretch_by_status": {
-    "CALLED": 1,
-    "SIGNON": 14,
-    "REST": 28,
-    "ABSEN": 4,
-    "BOOKED": 2,
-    "LEAVE": 3,
-    "SGNOFF": 1
+    "REST": 23,
+    "SIGNON": 17,
+    "ABSEN": 5,
+    "LEAVE": 5,
+    "CALLED": 2,
+    "BOOKED": 1
    },
    "own_bookings": 116,
    "own_lpgs": 50,
@@ -101,13 +98,12 @@
      "dest_on_route": true,
      "can": 53,
      "can_by_status": {
-      "CALLED": 1,
-      "SIGNON": 14,
-      "REST": 28,
-      "ABSEN": 4,
-      "BOOKED": 2,
-      "LEAVE": 3,
-      "SGNOFF": 1
+      "REST": 23,
+      "SIGNON": 17,
+      "ABSEN": 5,
+      "LEAVE": 5,
+      "CALLED": 2,
+      "BOOKED": 1
      }
     },
     {
@@ -119,13 +115,12 @@
      "dest_on_route": false,
      "can": 53,
      "can_by_status": {
-      "CALLED": 1,
-      "SIGNON": 14,
-      "REST": 28,
-      "ABSEN": 4,
-      "BOOKED": 2,
-      "LEAVE": 3,
-      "SGNOFF": 1
+      "REST": 23,
+      "SIGNON": 17,
+      "ABSEN": 5,
+      "LEAVE": 5,
+      "CALLED": 2,
+      "BOOKED": 1
      }
     },
     {
@@ -137,13 +132,12 @@
      "dest_on_route": false,
      "can": 53,
      "can_by_status": {
-      "CALLED": 1,
-      "SIGNON": 14,
-      "REST": 28,
-      "ABSEN": 4,
-      "BOOKED": 2,
-      "LEAVE": 3,
-      "SGNOFF": 1
+      "REST": 23,
+      "SIGNON": 17,
+      "ABSEN": 5,
+      "LEAVE": 5,
+      "CALLED": 2,
+      "BOOKED": 1
      }
     },
     {
@@ -155,13 +149,12 @@
      "dest_on_route": false,
      "can": 53,
      "can_by_status": {
-      "CALLED": 1,
-      "SIGNON": 14,
-      "REST": 28,
-      "ABSEN": 4,
-      "BOOKED": 2,
-      "LEAVE": 3,
-      "SGNOFF": 1
+      "REST": 23,
+      "SIGNON": 17,
+      "ABSEN": 5,
+      "LEAVE": 5,
+      "CALLED": 2,
+      "BOOKED": 1
      }
     },
     {
@@ -173,13 +166,12 @@
      "dest_on_route": false,
      "can": 53,
      "can_by_status": {
-      "CALLED": 1,
-      "SIGNON": 14,
-      "REST": 28,
-      "ABSEN": 4,
-      "BOOKED": 2,
-      "LEAVE": 3,
-      "SGNOFF": 1
+      "REST": 23,
+      "SIGNON": 17,
+      "ABSEN": 5,
+      "LEAVE": 5,
+      "CALLED": 2,
+      "BOOKED": 1
      }
     },
     {
@@ -191,13 +183,12 @@
      "dest_on_route": false,
      "can": 53,
      "can_by_status": {
-      "CALLED": 1,
-      "SIGNON": 14,
-      "REST": 28,
-      "ABSEN": 4,
-      "BOOKED": 2,
-      "LEAVE": 3,
-      "SGNOFF": 1
+      "REST": 23,
+      "SIGNON": 17,
+      "ABSEN": 5,
+      "LEAVE": 5,
+      "CALLED": 2,
+      "BOOKED": 1
      }
     },
     {
@@ -209,13 +200,12 @@
      "dest_on_route": false,
      "can": 53,
      "can_by_status": {
-      "CALLED": 1,
-      "SIGNON": 14,
-      "REST": 28,
-      "ABSEN": 4,
-      "BOOKED": 2,
-      "LEAVE": 3,
-      "SGNOFF": 1
+      "REST": 23,
+      "SIGNON": 17,
+      "ABSEN": 5,
+      "LEAVE": 5,
+      "CALLED": 2,
+      "BOOKED": 1
      }
     }
    ]
@@ -223,7 +213,7 @@
   {
    "route": "28498",
    "route_name": "KRJN-MJPJ-PRLN-REJN-(28498)",
-   "printed": "22-12-2026 12:12",
+   "printed": "23-12-2026 11:35",
    "sections": [
     "KRJN-REJN",
     "REJN-JRL",
@@ -242,13 +232,12 @@
    },
    "can_stretch": 53,
    "can_stretch_by_status": {
+    "REST": 23,
+    "SIGNON": 17,
+    "ABSEN": 5,
+    "LEAVE": 5,
     "CALLED": 1,
-    "SIGNON": 14,
-    "REST": 28,
-    "ABSEN": 4,
-    "BOOKED": 2,
-    "LEAVE": 3,
-    "SGNOFF": 1
+    "BOOKED": 2
    },
    "own_bookings": 102,
    "own_lpgs": 46,
@@ -265,13 +254,12 @@
      "dest_on_route": true,
      "can": 53,
      "can_by_status": {
+      "REST": 23,
+      "SIGNON": 17,
+      "ABSEN": 5,
+      "LEAVE": 5,
       "CALLED": 1,
-      "SIGNON": 14,
-      "REST": 28,
-      "ABSEN": 4,
-      "BOOKED": 2,
-      "LEAVE": 3,
-      "SGNOFF": 1
+      "BOOKED": 2
      }
     },
     {
@@ -283,13 +271,12 @@
      "dest_on_route": false,
      "can": 53,
      "can_by_status": {
+      "REST": 23,
+      "SIGNON": 17,
+      "ABSEN": 5,
+      "LEAVE": 5,
       "CALLED": 1,
-      "SIGNON": 14,
-      "REST": 28,
-      "ABSEN": 4,
-      "BOOKED": 2,
-      "LEAVE": 3,
-      "SGNOFF": 1
+      "BOOKED": 2
      }
     },
     {
@@ -302,13 +289,12 @@
      "dest_on_route": true,
      "can": 53,
      "can_by_status": {
+      "REST": 23,
+      "SIGNON": 17,
+      "ABSEN": 5,
+      "LEAVE": 5,
       "CALLED": 1,
-      "SIGNON": 14,
-      "REST": 28,
-      "ABSEN": 4,
-      "BOOKED": 2,
-      "LEAVE": 3,
-      "SGNOFF": 1
+      "BOOKED": 2
      }
     },
     {
@@ -320,13 +306,12 @@
      "dest_on_route": false,
      "can": 53,
      "can_by_status": {
+      "REST": 23,
+      "SIGNON": 17,
+      "ABSEN": 5,
+      "LEAVE": 5,
       "CALLED": 1,
-      "SIGNON": 14,
-      "REST": 28,
-      "ABSEN": 4,
-      "BOOKED": 2,
-      "LEAVE": 3,
-      "SGNOFF": 1
+      "BOOKED": 2
      }
     }
    ]
@@ -334,7 +319,7 @@
   {
    "route": "29312",
    "route_name": "KRJN-BNW-BRKN-REJN-MHBD-JRL-(29312)",
-   "printed": "22-12-2026 12:12",
+   "printed": "23-12-2026 11:35",
    "sections": [
     "KRJN-REJN",
     "REJN-JRL",
@@ -356,10 +341,11 @@
    "can_stretch": 33,
    "can_stretch_by_status": {
     "ABSEN": 3,
-    "SIGNON": 9,
-    "REST": 17,
+    "REST": 14,
+    "SIGNON": 10,
     "LEAVE": 3,
-    "SGNOFF": 1
+    "CALLED": 1,
+    "BOOKED": 2
    },
    "own_bookings": 57,
    "own_lpgs": 36,
@@ -377,10 +363,11 @@
      "can": 33,
      "can_by_status": {
       "ABSEN": 3,
-      "SIGNON": 9,
-      "REST": 17,
+      "REST": 14,
+      "SIGNON": 10,
       "LEAVE": 3,
-      "SGNOFF": 1
+      "CALLED": 1,
+      "BOOKED": 2
      }
     },
     {
@@ -393,13 +380,12 @@
      "dest_on_route": true,
      "can": 53,
      "can_by_status": {
+      "REST": 23,
+      "SIGNON": 17,
+      "ABSEN": 5,
+      "LEAVE": 5,
       "CALLED": 1,
-      "SIGNON": 14,
-      "REST": 28,
-      "ABSEN": 4,
-      "BOOKED": 2,
-      "LEAVE": 3,
-      "SGNOFF": 1
+      "BOOKED": 2
      }
     },
     {
@@ -411,13 +397,12 @@
      "dest_on_route": false,
      "can": 53,
      "can_by_status": {
+      "REST": 23,
+      "SIGNON": 17,
+      "ABSEN": 5,
+      "LEAVE": 5,
       "CALLED": 1,
-      "SIGNON": 14,
-      "REST": 28,
-      "ABSEN": 4,
-      "BOOKED": 2,
-      "LEAVE": 3,
-      "SGNOFF": 1
+      "BOOKED": 2
      }
     }
    ]
@@ -425,7 +410,7 @@
   {
    "route": "28532",
    "route_name": "KRJN-MJPJ-PRLN(28532)",
-   "printed": "22-12-2026 12:13",
+   "printed": "23-12-2026 11:36",
    "sections": [
     "KRJN-REJN",
     "REJN-JRL",
@@ -444,13 +429,12 @@
    },
    "can_stretch": 53,
    "can_stretch_by_status": {
+    "REST": 23,
+    "SIGNON": 17,
+    "ABSEN": 5,
+    "LEAVE": 5,
     "CALLED": 1,
-    "SIGNON": 14,
-    "REST": 28,
-    "ABSEN": 4,
-    "BOOKED": 2,
-    "LEAVE": 3,
-    "SGNOFF": 1
+    "BOOKED": 2
    },
    "own_bookings": 33,
    "own_lpgs": 23,
@@ -467,13 +451,12 @@
      "dest_on_route": true,
      "can": 53,
      "can_by_status": {
+      "REST": 23,
+      "SIGNON": 17,
+      "ABSEN": 5,
+      "LEAVE": 5,
       "CALLED": 1,
-      "SIGNON": 14,
-      "REST": 28,
-      "ABSEN": 4,
-      "BOOKED": 2,
-      "LEAVE": 3,
-      "SGNOFF": 1
+      "BOOKED": 2
      }
     }
    ]
@@ -481,7 +464,7 @@
   {
    "route": "29012",
    "route_name": "KRJN-SRE-KATN-MOZN-(29012)",
-   "printed": "22-12-2026 12:13",
+   "printed": "23-12-2026 11:36",
    "sections": [
     "KRJN-PKYN",
     "PKYN-SRE"
@@ -493,18 +476,17 @@
     "KRJN-PKYN"
    ],
    "codes": {
-    "Y": 52,
-    "Y#": 1
+    "Y": 51,
+    "Y#": 2
    },
    "can_stretch": 53,
    "can_stretch_by_status": {
+    "REST": 23,
+    "SIGNON": 17,
+    "ABSEN": 5,
+    "LEAVE": 5,
     "CALLED": 1,
-    "SIGNON": 14,
-    "REST": 28,
-    "ABSEN": 4,
-    "BOOKED": 2,
-    "LEAVE": 3,
-    "SGNOFF": 1
+    "BOOKED": 2
    },
    "own_bookings": 29,
    "own_lpgs": 24,
@@ -519,13 +501,12 @@
      "dest_on_route": true,
      "can": 53,
      "can_by_status": {
+      "REST": 23,
+      "SIGNON": 17,
+      "ABSEN": 5,
+      "LEAVE": 5,
       "CALLED": 1,
-      "SIGNON": 14,
-      "REST": 28,
-      "ABSEN": 4,
-      "BOOKED": 2,
-      "LEAVE": 3,
-      "SGNOFF": 1
+      "BOOKED": 2
      }
     },
     {
@@ -538,7 +519,8 @@
      "dest_on_route": true,
      "can": 3,
      "can_by_status": {
-      "REST": 2,
+      "CALLED": 1,
+      "REST": 1,
       "LEAVE": 1
      }
     },
@@ -551,13 +533,12 @@
      "dest_on_route": false,
      "can": 53,
      "can_by_status": {
+      "REST": 23,
+      "SIGNON": 17,
+      "ABSEN": 5,
+      "LEAVE": 5,
       "CALLED": 1,
-      "SIGNON": 14,
-      "REST": 28,
-      "ABSEN": 4,
-      "BOOKED": 2,
-      "LEAVE": 3,
-      "SGNOFF": 1
+      "BOOKED": 2
      }
     }
    ]
@@ -565,7 +546,7 @@
   {
    "route": "29306",
    "route_name": "KRJN-FLN-REJN-AELN-(29306)",
-   "printed": "22-12-2026 12:14",
+   "printed": "23-12-2026 11:36",
    "sections": [
     "KRJN-REJN",
     "REJN-AELN",
@@ -586,12 +567,11 @@
    },
    "can_stretch": 22,
    "can_stretch_by_status": {
-    "CALLED": 1,
-    "SIGNON": 3,
-    "REST": 15,
-    "ABSEN": 1,
-    "LEAVE": 1,
-    "BOOKED": 1
+    "REST": 11,
+    "SIGNON": 5,
+    "CALLED": 2,
+    "ABSEN": 2,
+    "LEAVE": 2
    },
    "own_bookings": 26,
    "own_lpgs": 17,
@@ -607,12 +587,11 @@
      "dest_on_route": true,
      "can": 22,
      "can_by_status": {
-      "CALLED": 1,
-      "SIGNON": 3,
-      "REST": 15,
-      "ABSEN": 1,
-      "LEAVE": 1,
-      "BOOKED": 1
+      "REST": 11,
+      "SIGNON": 5,
+      "CALLED": 2,
+      "ABSEN": 2,
+      "LEAVE": 2
      }
     },
     {
@@ -624,13 +603,12 @@
      "dest_on_route": true,
      "can": 53,
      "can_by_status": {
-      "CALLED": 1,
-      "SIGNON": 14,
-      "REST": 28,
-      "ABSEN": 4,
-      "BOOKED": 2,
-      "LEAVE": 3,
-      "SGNOFF": 1
+      "REST": 22,
+      "SIGNON": 17,
+      "ABSEN": 5,
+      "CALLED": 2,
+      "LEAVE": 5,
+      "BOOKED": 2
      }
     },
     {
@@ -642,13 +620,12 @@
      "dest_on_route": false,
      "can": 53,
      "can_by_status": {
-      "CALLED": 1,
-      "SIGNON": 14,
-      "REST": 28,
-      "ABSEN": 4,
-      "BOOKED": 2,
-      "LEAVE": 3,
-      "SGNOFF": 1
+      "REST": 22,
+      "SIGNON": 17,
+      "ABSEN": 5,
+      "CALLED": 2,
+      "LEAVE": 5,
+      "BOOKED": 2
      }
     },
     {
@@ -660,13 +637,12 @@
      "dest_on_route": false,
      "can": 53,
      "can_by_status": {
-      "CALLED": 1,
-      "SIGNON": 14,
-      "REST": 28,
-      "ABSEN": 4,
-      "BOOKED": 2,
-      "LEAVE": 3,
-      "SGNOFF": 1
+      "REST": 22,
+      "SIGNON": 17,
+      "ABSEN": 5,
+      "CALLED": 2,
+      "LEAVE": 5,
+      "BOOKED": 2
      }
     }
    ]
@@ -674,7 +650,7 @@
   {
    "route": "26680",
    "route_name": "KRJN-KATN-(26680)",
-   "printed": "22-12-2026 12:14",
+   "printed": "23-12-2026 11:37",
    "sections": [
     "KRJN-KATN"
    ],
@@ -689,13 +665,12 @@
    },
    "can_stretch": 53,
    "can_stretch_by_status": {
-    "CALLED": 1,
-    "SIGNON": 14,
-    "REST": 28,
-    "ABSEN": 4,
-    "BOOKED": 2,
-    "LEAVE": 3,
-    "SGNOFF": 1
+    "REST": 22,
+    "SIGNON": 17,
+    "ABSEN": 5,
+    "CALLED": 2,
+    "LEAVE": 5,
+    "BOOKED": 2
    },
    "own_bookings": 7,
    "own_lpgs": 7,
@@ -710,13 +685,12 @@
      "dest_on_route": true,
      "can": 53,
      "can_by_status": {
-      "CALLED": 1,
-      "SIGNON": 14,
-      "REST": 28,
-      "ABSEN": 4,
-      "BOOKED": 2,
-      "LEAVE": 3,
-      "SGNOFF": 1
+      "REST": 22,
+      "SIGNON": 17,
+      "ABSEN": 5,
+      "CALLED": 2,
+      "LEAVE": 5,
+      "BOOKED": 2
      }
     },
     {
@@ -728,13 +702,12 @@
      "dest_on_route": false,
      "can": 53,
      "can_by_status": {
-      "CALLED": 1,
-      "SIGNON": 14,
-      "REST": 28,
-      "ABSEN": 4,
-      "BOOKED": 2,
-      "LEAVE": 3,
-      "SGNOFF": 1
+      "REST": 22,
+      "SIGNON": 17,
+      "ABSEN": 5,
+      "CALLED": 2,
+      "LEAVE": 5,
+      "BOOKED": 2
      }
     },
     {
@@ -746,13 +719,12 @@
      "dest_on_route": false,
      "can": 53,
      "can_by_status": {
-      "CALLED": 1,
-      "SIGNON": 14,
-      "REST": 28,
-      "ABSEN": 4,
-      "BOOKED": 2,
-      "LEAVE": 3,
-      "SGNOFF": 1
+      "REST": 22,
+      "SIGNON": 17,
+      "ABSEN": 5,
+      "CALLED": 2,
+      "LEAVE": 5,
+      "BOOKED": 2
      }
     },
     {
@@ -764,13 +736,12 @@
      "dest_on_route": false,
      "can": 53,
      "can_by_status": {
-      "CALLED": 1,
-      "SIGNON": 14,
-      "REST": 28,
-      "ABSEN": 4,
-      "BOOKED": 2,
-      "LEAVE": 3,
-      "SGNOFF": 1
+      "REST": 22,
+      "SIGNON": 17,
+      "ABSEN": 5,
+      "CALLED": 2,
+      "LEAVE": 5,
+      "BOOKED": 2
      }
     },
     {
@@ -782,13 +753,12 @@
      "dest_on_route": false,
      "can": 53,
      "can_by_status": {
-      "CALLED": 1,
-      "SIGNON": 14,
-      "REST": 28,
-      "ABSEN": 4,
-      "BOOKED": 2,
-      "LEAVE": 3,
-      "SGNOFF": 1
+      "REST": 22,
+      "SIGNON": 17,
+      "ABSEN": 5,
+      "CALLED": 2,
+      "LEAVE": 5,
+      "BOOKED": 2
      }
     }
    ]
@@ -796,7 +766,7 @@
   {
    "route": "29096",
    "route_name": "KRJN-TKD-BRKN-DERN-FDBN-PRLN-(29096)",
-   "printed": "22-12-2026 12:14",
+   "printed": "23-12-2026 11:37",
    "sections": [
     "KRJN-TKD"
    ],
@@ -813,8 +783,7 @@
    },
    "can_stretch": 2,
    "can_stretch_by_status": {
-    "SGNOFF": 1,
-    "SIGNON": 1
+    "SIGNON": 2
    },
    "own_bookings": 7,
    "own_lpgs": 4,
@@ -829,8 +798,7 @@
      "dest_on_route": true,
      "can": 2,
      "can_by_status": {
-      "SGNOFF": 1,
-      "SIGNON": 1
+      "SIGNON": 2
      }
     },
     {
@@ -842,8 +810,7 @@
      "dest_on_route": false,
      "can": 2,
      "can_by_status": {
-      "SGNOFF": 1,
-      "SIGNON": 1
+      "SIGNON": 2
      }
     },
     {
@@ -855,8 +822,7 @@
      "dest_on_route": false,
      "can": 2,
      "can_by_status": {
-      "SGNOFF": 1,
-      "SIGNON": 1
+      "SIGNON": 2
      }
     }
    ]

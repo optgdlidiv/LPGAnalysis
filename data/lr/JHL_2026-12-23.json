@@ -1,0 +1,237 @@
+{
+ "report": "LR",
+ "lobby": "JHL",
+ "printed": "23-12-2026 11:19",
+ "fetched": "23-12-2026 11:19",
+ "crew_total": 10,
+ "desig": {
+  "LPG": 10
+ },
+ "status": {
+  "NONRUN": 1,
+  "REST": 6,
+  "SIGNON": 3
+ },
+ "sections": {
+  "JHL-HMH": {
+   "Y": 10
+  },
+  "HMH-SOG": {
+   "Y": 6,
+   "Y#": 4
+  },
+  "JHL-JIND": {
+   "Y": 10
+  },
+  "SOG-HMH": {
+   "Y": 10
+  },
+  "JIND-SSB": {
+   "Y": 10
+  },
+  "HMH-JIND": {
+   "Y": 10
+  },
+  "DUI-JHL": {
+   "Y*": 4,
+   "N": 5,
+   "Y": 1
+  },
+  "ROK-JHL": {
+   "Y": 9,
+   "Y#": 1
+  },
+  "SSB-JHL": {
+   "Y": 9,
+   "Y#": 1
+  },
+  "SSB-JIND": {
+   "Y": 9,
+   "Y#": 1
+  },
+  "SSB-ROK": {
+   "Y": 9,
+   "Y#": 1
+  },
+  "JIND-JHL": {
+   "Y": 10
+  },
+  "HSR-JHL": {
+   "Y": 2,
+   "Y*": 2,
+   "N": 6
+  },
+  "HMH-BTI": {
+   "Y": 10
+  }
+ },
+ "sections_by_status": {
+  "JHL-HMH": {
+   "NONRUN": {
+    "Y": 1
+   },
+   "REST": {
+    "Y": 6
+   },
+   "SIGNON": {
+    "Y": 3
+   }
+  },
+  "HMH-SOG": {
+   "NONRUN": {
+    "Y": 1
+   },
+   "REST": {
+    "Y": 4,
+    "Y#": 2
+   },
+   "SIGNON": {
+    "Y#": 2,
+    "Y": 1
+   }
+  },
+  "JHL-JIND": {
+   "NONRUN": {
+    "Y": 1
+   },
+   "REST": {
+    "Y": 6
+   },
+   "SIGNON": {
+    "Y": 3
+   }
+  },
+  "SOG-HMH": {
+   "NONRUN": {
+    "Y": 1
+   },
+   "REST": {
+    "Y": 6
+   },
+   "SIGNON": {
+    "Y": 3
+   }
+  },
+  "JIND-SSB": {
+   "NONRUN": {
+    "Y": 1
+   },
+   "REST": {
+    "Y": 6
+   },
+   "SIGNON": {
+    "Y": 3
+   }
+  },
+  "HMH-JIND": {
+   "NONRUN": {
+    "Y": 1
+   },
+   "REST": {
+    "Y": 6
+   },
+   "SIGNON": {
+    "Y": 3
+   }
+  },
+  "DUI-JHL": {
+   "NONRUN": {
+    "Y*": 1
+   },
+   "REST": {
+    "N": 3,
+    "Y*": 2,
+    "Y": 1
+   },
+   "SIGNON": {
+    "Y*": 1,
+    "N": 2
+   }
+  },
+  "ROK-JHL": {
+   "NONRUN": {
+    "Y": 1
+   },
+   "REST": {
+    "Y": 6
+   },
+   "SIGNON": {
+    "Y#": 1,
+    "Y": 2
+   }
+  },
+  "SSB-JHL": {
+   "NONRUN": {
+    "Y": 1
+   },
+   "REST": {
+    "Y": 6
+   },
+   "SIGNON": {
+    "Y#": 1,
+    "Y": 2
+   }
+  },
+  "SSB-JIND": {
+   "NONRUN": {
+    "Y": 1
+   },
+   "REST": {
+    "Y": 6
+   },
+   "SIGNON": {
+    "Y#": 1,
+    "Y": 2
+   }
+  },
+  "SSB-ROK": {
+   "NONRUN": {
+    "Y": 1
+   },
+   "REST": {
+    "Y": 6
+   },
+   "SIGNON": {
+    "Y#": 1,
+    "Y": 2
+   }
+  },
+  "JIND-JHL": {
+   "NONRUN": {
+    "Y": 1
+   },
+   "REST": {
+    "Y": 6
+   },
+   "SIGNON": {
+    "Y": 3
+   }
+  },
+  "HSR-JHL": {
+   "NONRUN": {
+    "Y": 1
+   },
+   "REST": {
+    "Y*": 2,
+    "N": 3,
+    "Y": 1
+   },
+   "SIGNON": {
+    "N": 3
+   }
+  },
+  "HMH-BTI": {
+   "NONRUN": {
+    "Y": 1
+   },
+   "REST": {
+    "Y": 6
+   },
+   "SIGNON": {
+    "Y": 3
+   }
+  }
+ },
+ "split_by_train": [],
+ "problems": {}
+}

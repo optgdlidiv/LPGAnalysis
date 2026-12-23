@@ -1,0 +1,378 @@
+{
+ "report": "LR",
+ "lobby": "GHH",
+ "printed": "23-12-2026 11:19",
+ "fetched": "23-12-2026 11:20",
+ "crew_total": 54,
+ "desig": {
+  "LPG": 54
+ },
+ "status": {
+  "REST": 29,
+  "NONRUN": 3,
+  "ABSEN": 2,
+  "SIGNON": 12,
+  "LEAVE": 5,
+  "SGNOFF": 1,
+  "CALLED": 2
+ },
+ "sections": {
+  "RE-GHH": {
+   "Y": 54
+  },
+  "GHH-MSGM": {
+   "Y": 54
+  },
+  "MSGM-GHH": {
+   "Y": 53,
+   "Y*": 1
+  },
+  "IHP-GHH": {
+   "Y": 54
+  },
+  "GHH-RE": {
+   "Y": 54
+  },
+  "RE-IHP": {
+   "Y": 54
+  },
+  "GHH-DEC": {
+   "Y": 54
+  },
+  "DEC-GHH": {
+   "Y": 42,
+   "Y*": 11,
+   "Y#": 1
+  },
+  "GHH-IHP": {
+   "Y": 54
+  },
+  "FLN-RE": {
+   "Y": 31,
+   "Y*": 9,
+   "Y#": 4,
+   "N": 10
+  },
+  "GHH-FLN": {
+   "Y": 31,
+   "Y*": 10,
+   "Y#": 3,
+   "Y$": 10
+  },
+  "SSB-GHH": {
+   "Y*": 25,
+   "Y": 26,
+   "Y#": 3
+  }
+ },
+ "sections_by_status": {
+  "RE-GHH": {
+   "REST": {
+    "Y": 29
+   },
+   "NONRUN": {
+    "Y": 3
+   },
+   "ABSEN": {
+    "Y": 2
+   },
+   "SIGNON": {
+    "Y": 12
+   },
+   "LEAVE": {
+    "Y": 5
+   },
+   "SGNOFF": {
+    "Y": 1
+   },
+   "CALLED": {
+    "Y": 2
+   }
+  },
+  "GHH-MSGM": {
+   "REST": {
+    "Y": 29
+   },
+   "NONRUN": {
+    "Y": 3
+   },
+   "ABSEN": {
+    "Y": 2
+   },
+   "SIGNON": {
+    "Y": 12
+   },
+   "LEAVE": {
+    "Y": 5
+   },
+   "SGNOFF": {
+    "Y": 1
+   },
+   "CALLED": {
+    "Y": 2
+   }
+  },
+  "MSGM-GHH": {
+   "REST": {
+    "Y": 29
+   },
+   "NONRUN": {
+    "Y": 3
+   },
+   "ABSEN": {
+    "Y": 2
+   },
+   "SIGNON": {
+    "Y": 12
+   },
+   "LEAVE": {
+    "Y": 4,
+    "Y*": 1
+   },
+   "SGNOFF": {
+    "Y": 1
+   },
+   "CALLED": {
+    "Y": 2
+   }
+  },
+  "IHP-GHH": {
+   "REST": {
+    "Y": 29
+   },
+   "NONRUN": {
+    "Y": 3
+   },
+   "ABSEN": {
+    "Y": 2
+   },
+   "SIGNON": {
+    "Y": 12
+   },
+   "LEAVE": {
+    "Y": 5
+   },
+   "SGNOFF": {
+    "Y": 1
+   },
+   "CALLED": {
+    "Y": 2
+   }
+  },
+  "GHH-RE": {
+   "REST": {
+    "Y": 29
+   },
+   "NONRUN": {
+    "Y": 3
+   },
+   "ABSEN": {
+    "Y": 2
+   },
+   "SIGNON": {
+    "Y": 12
+   },
+   "LEAVE": {
+    "Y": 5
+   },
+   "SGNOFF": {
+    "Y": 1
+   },
+   "CALLED": {
+    "Y": 2
+   }
+  },
+  "RE-IHP": {
+   "REST": {
+    "Y": 29
+   },
+   "NONRUN": {
+    "Y": 3
+   },
+   "ABSEN": {
+    "Y": 2
+   },
+   "SIGNON": {
+    "Y": 12
+   },
+   "LEAVE": {
+    "Y": 5
+   },
+   "SGNOFF": {
+    "Y": 1
+   },
+   "CALLED": {
+    "Y": 2
+   }
+  },
+  "GHH-DEC": {
+   "REST": {
+    "Y": 29
+   },
+   "NONRUN": {
+    "Y": 3
+   },
+   "ABSEN": {
+    "Y": 2
+   },
+   "SIGNON": {
+    "Y": 12
+   },
+   "LEAVE": {
+    "Y": 5
+   },
+   "SGNOFF": {
+    "Y": 1
+   },
+   "CALLED": {
+    "Y": 2
+   }
+  },
+  "DEC-GHH": {
+   "REST": {
+    "Y": 24,
+    "Y*": 5
+   },
+   "NONRUN": {
+    "Y": 2,
+    "Y*": 1
+   },
+   "ABSEN": {
+    "Y": 2
+   },
+   "SIGNON": {
+    "Y*": 4,
+    "Y": 7,
+    "Y#": 1
+   },
+   "LEAVE": {
+    "Y": 4,
+    "Y*": 1
+   },
+   "SGNOFF": {
+    "Y": 1
+   },
+   "CALLED": {
+    "Y": 2
+   }
+  },
+  "GHH-IHP": {
+   "REST": {
+    "Y": 29
+   },
+   "NONRUN": {
+    "Y": 3
+   },
+   "ABSEN": {
+    "Y": 2
+   },
+   "SIGNON": {
+    "Y": 12
+   },
+   "LEAVE": {
+    "Y": 5
+   },
+   "SGNOFF": {
+    "Y": 1
+   },
+   "CALLED": {
+    "Y": 2
+   }
+  },
+  "FLN-RE": {
+   "REST": {
+    "Y": 16,
+    "Y*": 4,
+    "Y#": 2,
+    "N": 7
+   },
+   "NONRUN": {
+    "Y*": 1,
+    "Y": 1,
+    "Y#": 1
+   },
+   "ABSEN": {
+    "Y": 2
+   },
+   "SIGNON": {
+    "Y": 8,
+    "Y*": 3,
+    "N": 1
+   },
+   "LEAVE": {
+    "Y": 3,
+    "Y#": 1,
+    "Y*": 1
+   },
+   "SGNOFF": {
+    "Y": 1
+   },
+   "CALLED": {
+    "N": 2
+   }
+  },
+  "GHH-FLN": {
+   "REST": {
+    "Y": 16,
+    "Y*": 5,
+    "Y#": 1,
+    "Y$": 7
+   },
+   "NONRUN": {
+    "Y*": 1,
+    "Y": 1,
+    "Y#": 1
+   },
+   "ABSEN": {
+    "Y": 2
+   },
+   "SIGNON": {
+    "Y": 8,
+    "Y*": 3,
+    "Y$": 1
+   },
+   "LEAVE": {
+    "Y": 3,
+    "Y#": 1,
+    "Y*": 1
+   },
+   "SGNOFF": {
+    "Y": 1
+   },
+   "CALLED": {
+    "Y$": 2
+   }
+  },
+  "SSB-GHH": {
+   "REST": {
+    "Y*": 13,
+    "Y": 14,
+    "Y#": 2
+   },
+   "NONRUN": {
+    "Y": 2,
+    "Y*": 1
+   },
+   "ABSEN": {
+    "Y*": 2
+   },
+   "SIGNON": {
+    "Y*": 7,
+    "Y#": 1,
+    "Y": 4
+   },
+   "LEAVE": {
+    "Y*": 2,
+    "Y": 3
+   },
+   "SGNOFF": {
+    "Y": 1
+   },
+   "CALLED": {
+    "Y": 2
+   }
+  }
+ },
+ "split_by_train": [],
+ "problems": {}
+}

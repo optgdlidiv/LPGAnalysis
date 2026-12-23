@@ -1,0 +1,473 @@
+{
+ "report": "LR",
+ "lobby": "DLI",
+ "printed": "23-12-2026 11:15",
+ "fetched": "23-12-2026 11:15",
+ "crew_total": 43,
+ "desig": {
+  "LPG": 43
+ },
+ "status": {
+  "NONRUN": 4,
+  "REST": 11,
+  "LEAVE": 8,
+  "SIGNON": 9,
+  "CALLED": 7,
+  "SGNOFF": 2,
+  "ABSEN": 1,
+  "BOOKED": 1
+ },
+ "sections": {
+  "NDLS-DLI": {
+   "Y": 39,
+   "Y*": 4
+  },
+  "DLI-NDLS": {
+   "Y*": 5,
+   "Y": 36,
+   "Y#": 2
+  },
+  "SSB-NDLS": {
+   "Y*": 11,
+   "Y": 31,
+   "Y#": 1
+  },
+  "DLI-SSB": {
+   "Y*": 27,
+   "Y": 16
+  },
+  "SSB-DLI": {
+   "Y*": 33,
+   "Y": 10
+  },
+  "NDLS-SSB": {
+   "Y*": 8,
+   "Y": 33,
+   "Y#": 2
+  },
+  "NDLS-TKD": {
+   "Y*": 37,
+   "Y": 6
+  },
+  "TKD-NDLS 14930": {
+   "Y*": 39,
+   "Y": 4
+  },
+  "NDLS-PNP": {
+   "Y*": 40,
+   "Y#": 1,
+   "Y": 2
+  },
+  "PNP-DLI": {
+   "Y*": 36,
+   "Y#": 2,
+   "Y": 5
+  },
+  "TKD-DLI": {
+   "Y*": 42,
+   "Y": 1
+  },
+  "TKD-NDLS 15031": {
+   "Y*": 42,
+   "Y": 1
+  },
+  "NDLS-GZB": {
+   "Y*": 34,
+   "Y": 9
+  }
+ },
+ "sections_by_status": {
+  "NDLS-DLI": {
+   "NONRUN": {
+    "Y": 3,
+    "Y*": 1
+   },
+   "REST": {
+    "Y": 9,
+    "Y*": 2
+   },
+   "LEAVE": {
+    "Y": 8
+   },
+   "SIGNON": {
+    "Y": 8,
+    "Y*": 1
+   },
+   "CALLED": {
+    "Y": 7
+   },
+   "SGNOFF": {
+    "Y": 2
+   },
+   "ABSEN": {
+    "Y": 1
+   },
+   "BOOKED": {
+    "Y": 1
+   }
+  },
+  "DLI-NDLS": {
+   "NONRUN": {
+    "Y*": 2,
+    "Y": 2
+   },
+   "REST": {
+    "Y": 9,
+    "Y*": 1,
+    "Y#": 1
+   },
+   "LEAVE": {
+    "Y": 7,
+    "Y*": 1
+   },
+   "SIGNON": {
+    "Y": 8,
+    "Y*": 1
+   },
+   "CALLED": {
+    "Y": 7
+   },
+   "SGNOFF": {
+    "Y": 1,
+    "Y#": 1
+   },
+   "ABSEN": {
+    "Y": 1
+   },
+   "BOOKED": {
+    "Y": 1
+   }
+  },
+  "SSB-NDLS": {
+   "NONRUN": {
+    "Y*": 2,
+    "Y": 2
+   },
+   "REST": {
+    "Y": 9,
+    "Y*": 2
+   },
+   "LEAVE": {
+    "Y*": 4,
+    "Y": 4
+   },
+   "SIGNON": {
+    "Y": 6,
+    "Y*": 2,
+    "Y#": 1
+   },
+   "CALLED": {
+    "Y": 7
+   },
+   "SGNOFF": {
+    "Y": 2
+   },
+   "ABSEN": {
+    "Y*": 1
+   },
+   "BOOKED": {
+    "Y": 1
+   }
+  },
+  "DLI-SSB": {
+   "NONRUN": {
+    "Y*": 2,
+    "Y": 2
+   },
+   "REST": {
+    "Y": 4,
+    "Y*": 7
+   },
+   "LEAVE": {
+    "Y": 3,
+    "Y*": 5
+   },
+   "SIGNON": {
+    "Y*": 7,
+    "Y": 2
+   },
+   "CALLED": {
+    "Y": 4,
+    "Y*": 3
+   },
+   "SGNOFF": {
+    "Y*": 1,
+    "Y": 1
+   },
+   "ABSEN": {
+    "Y*": 1
+   },
+   "BOOKED": {
+    "Y*": 1
+   }
+  },
+  "SSB-DLI": {
+   "NONRUN": {
+    "Y*": 4
+   },
+   "REST": {
+    "Y": 3,
+    "Y*": 8
+   },
+   "LEAVE": {
+    "Y": 1,
+    "Y*": 7
+   },
+   "SIGNON": {
+    "Y*": 7,
+    "Y": 2
+   },
+   "CALLED": {
+    "Y": 3,
+    "Y*": 4
+   },
+   "SGNOFF": {
+    "Y*": 1,
+    "Y": 1
+   },
+   "ABSEN": {
+    "Y*": 1
+   },
+   "BOOKED": {
+    "Y*": 1
+   }
+  },
+  "NDLS-SSB": {
+   "NONRUN": {
+    "Y*": 2,
+    "Y": 2
+   },
+   "REST": {
+    "Y": 11
+   },
+   "LEAVE": {
+    "Y": 6,
+    "Y*": 1,
+    "Y#": 1
+   },
+   "SIGNON": {
+    "Y": 7,
+    "Y*": 2
+   },
+   "CALLED": {
+    "Y": 6,
+    "Y*": 1
+   },
+   "SGNOFF": {
+    "Y*": 1,
+    "Y#": 1
+   },
+   "ABSEN": {
+    "Y*": 1
+   },
+   "BOOKED": {
+    "Y": 1
+   }
+  },
+  "NDLS-TKD": {
+   "NONRUN": {
+    "Y*": 4
+   },
+   "REST": {
+    "Y": 2,
+    "Y*": 9
+   },
+   "LEAVE": {
+    "Y*": 7,
+    "Y": 1
+   },
+   "SIGNON": {
+    "Y*": 9
+   },
+   "CALLED": {
+    "Y*": 5,
+    "Y": 2
+   },
+   "SGNOFF": {
+    "Y*": 2
+   },
+   "ABSEN": {
+    "Y*": 1
+   },
+   "BOOKED": {
+    "Y": 1
+   }
+  },
+  "TKD-NDLS 14930": {
+   "NONRUN": {
+    "Y*": 4
+   },
+   "REST": {
+    "Y*": 10,
+    "Y": 1
+   },
+   "LEAVE": {
+    "Y*": 7,
+    "Y": 1
+   },
+   "SIGNON": {
+    "Y*": 9
+   },
+   "CALLED": {
+    "Y*": 6,
+    "Y": 1
+   },
+   "SGNOFF": {
+    "Y*": 2
+   },
+   "ABSEN": {
+    "Y*": 1
+   },
+   "BOOKED": {
+    "Y": 1
+   }
+  },
+  "NDLS-PNP": {
+   "NONRUN": {
+    "Y*": 3,
+    "Y": 1
+   },
+   "REST": {
+    "Y*": 10,
+    "Y#": 1
+   },
+   "LEAVE": {
+    "Y*": 8
+   },
+   "SIGNON": {
+    "Y*": 9
+   },
+   "CALLED": {
+    "Y*": 6,
+    "Y": 1
+   },
+   "SGNOFF": {
+    "Y*": 2
+   },
+   "ABSEN": {
+    "Y*": 1
+   },
+   "BOOKED": {
+    "Y*": 1
+   }
+  },
+  "PNP-DLI": {
+   "NONRUN": {
+    "Y*": 3,
+    "Y": 1
+   },
+   "REST": {
+    "Y#": 2,
+    "Y*": 9
+   },
+   "LEAVE": {
+    "Y*": 8
+   },
+   "SIGNON": {
+    "Y*": 7,
+    "Y": 2
+   },
+   "CALLED": {
+    "Y*": 6,
+    "Y": 1
+   },
+   "SGNOFF": {
+    "Y*": 2
+   },
+   "ABSEN": {
+    "Y": 1
+   },
+   "BOOKED": {
+    "Y*": 1
+   }
+  },
+  "TKD-DLI": {
+   "NONRUN": {
+    "Y*": 4
+   },
+   "REST": {
+    "Y*": 11
+   },
+   "LEAVE": {
+    "Y*": 8
+   },
+   "SIGNON": {
+    "Y*": 9
+   },
+   "CALLED": {
+    "Y*": 6,
+    "Y": 1
+   },
+   "SGNOFF": {
+    "Y*": 2
+   },
+   "ABSEN": {
+    "Y*": 1
+   },
+   "BOOKED": {
+    "Y*": 1
+   }
+  },
+  "TKD-NDLS 15031": {
+   "NONRUN": {
+    "Y*": 4
+   },
+   "REST": {
+    "Y*": 11
+   },
+   "LEAVE": {
+    "Y*": 8
+   },
+   "SIGNON": {
+    "Y*": 9
+   },
+   "CALLED": {
+    "Y*": 6,
+    "Y": 1
+   },
+   "SGNOFF": {
+    "Y*": 2
+   },
+   "ABSEN": {
+    "Y*": 1
+   },
+   "BOOKED": {
+    "Y*": 1
+   }
+  },
+  "NDLS-GZB": {
+   "NONRUN": {
+    "Y*": 4
+   },
+   "REST": {
+    "Y": 4,
+    "Y*": 7
+   },
+   "LEAVE": {
+    "Y*": 7,
+    "Y": 1
+   },
+   "SIGNON": {
+    "Y*": 7,
+    "Y": 2
+   },
+   "CALLED": {
+    "Y*": 6,
+    "Y": 1
+   },
+   "SGNOFF": {
+    "Y*": 2
+   },
+   "ABSEN": {
+    "Y": 1
+   },
+   "BOOKED": {
+    "Y*": 1
+   }
+  }
+ },
+ "split_by_train": [
+  "TKD-NDLS"
+ ],
+ "problems": {}
+}
