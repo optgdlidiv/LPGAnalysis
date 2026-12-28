@@ -11,13 +11,13 @@
   {
    "route": "15122",
    "route_name": "JHL-SOG-KZW(15122)",
-   "printed": "23-12-2026 11:30",
+   "printed": "28-12-2026 10:45",
    "sections": [
     "JHL-HMH",
     "HMH-SOG"
    ],
    "crew_total": 10,
-   "can_route": 10,
+   "can_route": 9,
    "problems": {},
    "stretch": [
     "JHL-HMH"
@@ -27,9 +27,8 @@
    },
    "can_stretch": 10,
    "can_stretch_by_status": {
-    "NONRUN": 1,
-    "REST": 6,
-    "SIGNON": 3
+    "REST": 9,
+    "SIGNON": 1
    },
    "own_bookings": 15,
    "own_lpgs": 7,
@@ -44,9 +43,8 @@
      "dest_on_route": true,
      "can": 10,
      "can_by_status": {
-      "NONRUN": 1,
-      "REST": 6,
-      "SIGNON": 3
+      "REST": 9,
+      "SIGNON": 1
      }
     },
     {
@@ -57,11 +55,10 @@
       "HMH-SOG"
      ],
      "dest_on_route": true,
-     "can": 10,
+     "can": 9,
      "can_by_status": {
-      "NONRUN": 1,
-      "REST": 6,
-      "SIGNON": 3
+      "REST": 8,
+      "SIGNON": 1
      }
     },
     {
@@ -73,9 +70,8 @@
      "dest_on_route": false,
      "can": 10,
      "can_by_status": {
-      "NONRUN": 1,
-      "REST": 6,
-      "SIGNON": 3
+      "REST": 9,
+      "SIGNON": 1
      }
     }
    ]
@@ -83,7 +79,7 @@
   {
    "route": "15187",
    "route_name": "JHL-DLI-JIND-ROK-(15187)",
-   "printed": "23-12-2026 11:30",
+   "printed": "28-12-2026 10:45",
    "sections": [
     "JHL-JIND",
     "JIND-ROK",
@@ -103,9 +99,8 @@
    },
    "can_stretch": 10,
    "can_stretch_by_status": {
-    "NONRUN": 1,
-    "REST": 6,
-    "SIGNON": 3
+    "REST": 9,
+    "SIGNON": 1
    },
    "own_bookings": 7,
    "own_lpgs": 4,
@@ -122,9 +117,8 @@
      "dest_on_route": true,
      "can": 10,
      "can_by_status": {
-      "NONRUN": 1,
-      "REST": 6,
-      "SIGNON": 3
+      "REST": 9,
+      "SIGNON": 1
      }
     },
     {
@@ -136,9 +130,8 @@
      "dest_on_route": true,
      "can": 10,
      "can_by_status": {
-      "NONRUN": 1,
-      "REST": 6,
-      "SIGNON": 3
+      "REST": 9,
+      "SIGNON": 1
      }
     },
     {
@@ -150,9 +143,8 @@
      "dest_on_route": false,
      "can": 10,
      "can_by_status": {
-      "NONRUN": 1,
-      "REST": 6,
-      "SIGNON": 3
+      "REST": 9,
+      "SIGNON": 1
      }
     }
    ]
