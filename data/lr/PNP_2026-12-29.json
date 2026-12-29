@@ -1,0 +1,424 @@
+{
+ "report": "LR",
+ "lobby": "PNP",
+ "printed": "29-12-2026 10:33",
+ "fetched": "29-12-2026 10:33",
+ "crew_total": 76,
+ "desig": {
+  "LPG": 76
+ },
+ "status": {
+  "REST": 37,
+  "SIGNON": 17,
+  "BOOKED": 2,
+  "LEAVE": 7,
+  "NONRUN": 5,
+  "SGNOFF": 6,
+  "ABSEN": 2
+ },
+ "sections": {
+  "PNP-KKDE": {
+   "Y": 75,
+   "Y*": 1
+  },
+  "ROK-PNP": {
+   "Y": 72,
+   "Y*": 2,
+   "Y#": 2
+  },
+  "UMB-PNP": {
+   "Y": 75,
+   "Y*": 1
+  },
+  "PNP-ROK": {
+   "Y": 76
+  },
+  "KKDE-PNP": {
+   "Y": 76
+  },
+  "PNP-UMB": {
+   "Y": 75,
+   "Y*": 1
+  },
+  "KKDE-UMB": {
+   "Y": 75,
+   "Y*": 1
+  },
+  "JIND-PNP": {
+   "Y": 62,
+   "Y*": 8,
+   "Y#": 6
+  },
+  "PNP-JIND": {
+   "Y": 66,
+   "Y*": 5,
+   "Y#": 5
+  },
+  "UMB-ROK": {
+   "Y": 75,
+   "Y*": 1
+  },
+  "UMB-KKDE": {
+   "Y": 75,
+   "Y*": 1
+  },
+  "JIND-ROK": {
+   "Y": 62,
+   "Y*": 8,
+   "Y#": 6
+  },
+  "DLI-PNP": {
+   "Y*": 68,
+   "Y": 3,
+   "Y$": 4,
+   "Y#": 1
+  }
+ },
+ "sections_by_status": {
+  "PNP-KKDE": {
+   "REST": {
+    "Y": 37
+   },
+   "SIGNON": {
+    "Y": 17
+   },
+   "BOOKED": {
+    "Y": 2
+   },
+   "LEAVE": {
+    "Y": 7
+   },
+   "NONRUN": {
+    "Y": 4,
+    "Y*": 1
+   },
+   "SGNOFF": {
+    "Y": 6
+   },
+   "ABSEN": {
+    "Y": 2
+   }
+  },
+  "ROK-PNP": {
+   "REST": {
+    "Y": 35,
+    "Y*": 1,
+    "Y#": 1
+   },
+   "SIGNON": {
+    "Y": 17
+   },
+   "BOOKED": {
+    "Y": 2
+   },
+   "LEAVE": {
+    "Y": 6,
+    "Y#": 1
+   },
+   "NONRUN": {
+    "Y": 5
+   },
+   "SGNOFF": {
+    "Y": 6
+   },
+   "ABSEN": {
+    "Y*": 1,
+    "Y": 1
+   }
+  },
+  "UMB-PNP": {
+   "REST": {
+    "Y": 36,
+    "Y*": 1
+   },
+   "SIGNON": {
+    "Y": 17
+   },
+   "BOOKED": {
+    "Y": 2
+   },
+   "LEAVE": {
+    "Y": 7
+   },
+   "NONRUN": {
+    "Y": 5
+   },
+   "SGNOFF": {
+    "Y": 6
+   },
+   "ABSEN": {
+    "Y": 2
+   }
+  },
+  "PNP-ROK": {
+   "REST": {
+    "Y": 37
+   },
+   "SIGNON": {
+    "Y": 17
+   },
+   "BOOKED": {
+    "Y": 2
+   },
+   "LEAVE": {
+    "Y": 7
+   },
+   "NONRUN": {
+    "Y": 5
+   },
+   "SGNOFF": {
+    "Y": 6
+   },
+   "ABSEN": {
+    "Y": 2
+   }
+  },
+  "KKDE-PNP": {
+   "REST": {
+    "Y": 37
+   },
+   "SIGNON": {
+    "Y": 17
+   },
+   "BOOKED": {
+    "Y": 2
+   },
+   "LEAVE": {
+    "Y": 7
+   },
+   "NONRUN": {
+    "Y": 5
+   },
+   "SGNOFF": {
+    "Y": 6
+   },
+   "ABSEN": {
+    "Y": 2
+   }
+  },
+  "PNP-UMB": {
+   "REST": {
+    "Y": 37
+   },
+   "SIGNON": {
+    "Y": 17
+   },
+   "BOOKED": {
+    "Y": 2
+   },
+   "LEAVE": {
+    "Y": 7
+   },
+   "NONRUN": {
+    "Y": 4,
+    "Y*": 1
+   },
+   "SGNOFF": {
+    "Y": 6
+   },
+   "ABSEN": {
+    "Y": 2
+   }
+  },
+  "KKDE-UMB": {
+   "REST": {
+    "Y": 37
+   },
+   "SIGNON": {
+    "Y": 17
+   },
+   "BOOKED": {
+    "Y": 2
+   },
+   "LEAVE": {
+    "Y": 7
+   },
+   "NONRUN": {
+    "Y": 4,
+    "Y*": 1
+   },
+   "SGNOFF": {
+    "Y": 6
+   },
+   "ABSEN": {
+    "Y": 2
+   }
+  },
+  "JIND-PNP": {
+   "REST": {
+    "Y": 33,
+    "Y#": 1,
+    "Y*": 3
+   },
+   "SIGNON": {
+    "Y": 15,
+    "Y*": 1,
+    "Y#": 1
+   },
+   "BOOKED": {
+    "Y": 2
+   },
+   "LEAVE": {
+    "Y": 6,
+    "Y#": 1
+   },
+   "NONRUN": {
+    "Y*": 2,
+    "Y": 1,
+    "Y#": 2
+   },
+   "SGNOFF": {
+    "Y": 4,
+    "Y*": 1,
+    "Y#": 1
+   },
+   "ABSEN": {
+    "Y*": 1,
+    "Y": 1
+   }
+  },
+  "PNP-JIND": {
+   "REST": {
+    "Y": 34,
+    "Y*": 2,
+    "Y#": 1
+   },
+   "SIGNON": {
+    "Y": 17
+   },
+   "BOOKED": {
+    "Y": 2
+   },
+   "LEAVE": {
+    "Y": 6,
+    "Y#": 1
+   },
+   "NONRUN": {
+    "Y": 2,
+    "Y#": 2,
+    "Y*": 1
+   },
+   "SGNOFF": {
+    "Y": 4,
+    "Y*": 1,
+    "Y#": 1
+   },
+   "ABSEN": {
+    "Y*": 1,
+    "Y": 1
+   }
+  },
+  "UMB-ROK": {
+   "REST": {
+    "Y": 36,
+    "Y*": 1
+   },
+   "SIGNON": {
+    "Y": 17
+   },
+   "BOOKED": {
+    "Y": 2
+   },
+   "LEAVE": {
+    "Y": 7
+   },
+   "NONRUN": {
+    "Y": 5
+   },
+   "SGNOFF": {
+    "Y": 6
+   },
+   "ABSEN": {
+    "Y": 2
+   }
+  },
+  "UMB-KKDE": {
+   "REST": {
+    "Y": 36,
+    "Y*": 1
+   },
+   "SIGNON": {
+    "Y": 17
+   },
+   "BOOKED": {
+    "Y": 2
+   },
+   "LEAVE": {
+    "Y": 7
+   },
+   "NONRUN": {
+    "Y": 5
+   },
+   "SGNOFF": {
+    "Y": 6
+   },
+   "ABSEN": {
+    "Y": 2
+   }
+  },
+  "JIND-ROK": {
+   "REST": {
+    "Y": 33,
+    "Y#": 1,
+    "Y*": 3
+   },
+   "SIGNON": {
+    "Y": 15,
+    "Y*": 1,
+    "Y#": 1
+   },
+   "BOOKED": {
+    "Y": 2
+   },
+   "LEAVE": {
+    "Y": 6,
+    "Y#": 1
+   },
+   "NONRUN": {
+    "Y*": 2,
+    "Y": 1,
+    "Y#": 2
+   },
+   "SGNOFF": {
+    "Y": 4,
+    "Y*": 1,
+    "Y#": 1
+   },
+   "ABSEN": {
+    "Y*": 1,
+    "Y": 1
+   }
+  },
+  "DLI-PNP": {
+   "REST": {
+    "Y*": 33,
+    "Y": 3,
+    "Y$": 1
+   },
+   "SIGNON": {
+    "Y*": 16,
+    "Y$": 1
+   },
+   "BOOKED": {
+    "Y*": 2
+   },
+   "LEAVE": {
+    "Y*": 6,
+    "Y$": 1
+   },
+   "NONRUN": {
+    "Y*": 4,
+    "Y#": 1
+   },
+   "SGNOFF": {
+    "Y*": 6
+   },
+   "ABSEN": {
+    "Y*": 1,
+    "Y$": 1
+   }
+  }
+ },
+ "split_by_train": [],
+ "problems": {}
+}
