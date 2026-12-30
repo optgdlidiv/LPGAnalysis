@@ -11,7 +11,7 @@
   {
    "route": "26881",
    "route_name": "PNP-JUC-UMB-LDH-(26881)",
-   "printed": "29-12-2026 11:03",
+   "printed": "30-12-2026 11:13",
    "sections": [
     "PNP-KKDE",
     "KKDE-UMB",
@@ -26,19 +26,19 @@
     "KKDE-UMB"
    ],
    "codes": {
-    "Y": 75,
+    "Y": 74,
+    "Y#": 1,
     "Y*": 1
    },
    "can_stretch": 75,
    "can_stretch_by_status": {
-    "REST": 37,
-    "SIGNON": 18,
+    "SGNOFF": 2,
+    "REST": 47,
+    "SIGNON": 11,
+    "LEAVE": 6,
     "BOOKED": 1,
-    "LEAVE": 7,
     "NONRUN": 4,
-    "SGNOFF": 5,
-    "CALLED": 1,
-    "ABSEN": 2
+    "ABSEN": 4
    },
    "own_bookings": 276,
    "own_lpgs": 68,
@@ -54,14 +54,13 @@
      "dest_on_route": true,
      "can": 75,
      "can_by_status": {
-      "REST": 37,
-      "SIGNON": 18,
+      "SGNOFF": 2,
+      "REST": 47,
+      "SIGNON": 11,
+      "LEAVE": 6,
       "BOOKED": 1,
-      "LEAVE": 7,
       "NONRUN": 4,
-      "SGNOFF": 5,
-      "CALLED": 1,
-      "ABSEN": 2
+      "ABSEN": 4
      }
     },
     {
@@ -73,14 +72,13 @@
      "dest_on_route": true,
      "can": 75,
      "can_by_status": {
-      "REST": 37,
-      "SIGNON": 18,
+      "SGNOFF": 2,
+      "REST": 47,
+      "SIGNON": 11,
+      "LEAVE": 6,
       "BOOKED": 1,
-      "LEAVE": 7,
       "NONRUN": 4,
-      "SGNOFF": 5,
-      "CALLED": 1,
-      "ABSEN": 2
+      "ABSEN": 4
      }
     },
     {
@@ -92,14 +90,13 @@
      "dest_on_route": false,
      "can": 75,
      "can_by_status": {
-      "REST": 37,
-      "SIGNON": 18,
+      "SGNOFF": 2,
+      "REST": 47,
+      "SIGNON": 11,
+      "LEAVE": 6,
       "BOOKED": 1,
-      "LEAVE": 7,
       "NONRUN": 4,
-      "SGNOFF": 5,
-      "CALLED": 1,
-      "ABSEN": 2
+      "ABSEN": 4
      }
     },
     {
@@ -111,14 +108,13 @@
      "dest_on_route": false,
      "can": 75,
      "can_by_status": {
-      "REST": 37,
-      "SIGNON": 18,
+      "SGNOFF": 2,
+      "REST": 47,
+      "SIGNON": 11,
+      "LEAVE": 6,
       "BOOKED": 1,
-      "LEAVE": 7,
       "NONRUN": 4,
-      "SGNOFF": 5,
-      "CALLED": 1,
-      "ABSEN": 2
+      "ABSEN": 4
      }
     },
     {
@@ -130,14 +126,13 @@
      "dest_on_route": false,
      "can": 75,
      "can_by_status": {
-      "REST": 37,
-      "SIGNON": 18,
+      "SGNOFF": 2,
+      "REST": 47,
+      "SIGNON": 11,
+      "LEAVE": 6,
       "BOOKED": 1,
-      "LEAVE": 7,
       "NONRUN": 4,
-      "SGNOFF": 5,
-      "CALLED": 1,
-      "ABSEN": 2
+      "ABSEN": 4
      }
     },
     {
@@ -149,14 +144,13 @@
      "dest_on_route": false,
      "can": 75,
      "can_by_status": {
-      "REST": 37,
-      "SIGNON": 18,
+      "SGNOFF": 2,
+      "REST": 47,
+      "SIGNON": 11,
+      "LEAVE": 6,
       "BOOKED": 1,
-      "LEAVE": 7,
       "NONRUN": 4,
-      "SGNOFF": 5,
-      "CALLED": 1,
-      "ABSEN": 2
+      "ABSEN": 4
      }
     },
     {
@@ -168,14 +162,13 @@
      "dest_on_route": false,
      "can": 75,
      "can_by_status": {
-      "REST": 37,
-      "SIGNON": 18,
+      "SGNOFF": 2,
+      "REST": 47,
+      "SIGNON": 11,
+      "LEAVE": 6,
       "BOOKED": 1,
-      "LEAVE": 7,
       "NONRUN": 4,
-      "SGNOFF": 5,
-      "CALLED": 1,
-      "ABSEN": 2
+      "ABSEN": 4
      }
     },
     {
@@ -187,14 +180,13 @@
      "dest_on_route": false,
      "can": 75,
      "can_by_status": {
-      "REST": 37,
-      "SIGNON": 18,
+      "SGNOFF": 2,
+      "REST": 47,
+      "SIGNON": 11,
+      "LEAVE": 6,
       "BOOKED": 1,
-      "LEAVE": 7,
       "NONRUN": 4,
-      "SGNOFF": 5,
-      "CALLED": 1,
-      "ABSEN": 2
+      "ABSEN": 4
      }
     },
     {
@@ -206,14 +198,13 @@
      "dest_on_route": false,
      "can": 75,
      "can_by_status": {
-      "REST": 37,
-      "SIGNON": 18,
+      "SGNOFF": 2,
+      "REST": 47,
+      "SIGNON": 11,
+      "LEAVE": 6,
       "BOOKED": 1,
-      "LEAVE": 7,
       "NONRUN": 4,
-      "SGNOFF": 5,
-      "CALLED": 1,
-      "ABSEN": 2
+      "ABSEN": 4
      }
     },
     {
@@ -225,14 +216,13 @@
      "dest_on_route": false,
      "can": 75,
      "can_by_status": {
-      "REST": 37,
-      "SIGNON": 18,
+      "SGNOFF": 2,
+      "REST": 47,
+      "SIGNON": 11,
+      "LEAVE": 6,
       "BOOKED": 1,
-      "LEAVE": 7,
       "NONRUN": 4,
-      "SGNOFF": 5,
-      "CALLED": 1,
-      "ABSEN": 2
+      "ABSEN": 4
      }
     },
     {
@@ -244,14 +234,13 @@
      "dest_on_route": false,
      "can": 75,
      "can_by_status": {
-      "REST": 37,
-      "SIGNON": 18,
+      "SGNOFF": 2,
+      "REST": 47,
+      "SIGNON": 11,
+      "LEAVE": 6,
       "BOOKED": 1,
-      "LEAVE": 7,
       "NONRUN": 4,
-      "SGNOFF": 5,
-      "CALLED": 1,
-      "ABSEN": 2
+      "ABSEN": 4
      }
     },
     {
@@ -263,14 +252,13 @@
      "dest_on_route": false,
      "can": 75,
      "can_by_status": {
-      "REST": 37,
-      "SIGNON": 18,
+      "SGNOFF": 2,
+      "REST": 47,
+      "SIGNON": 11,
+      "LEAVE": 6,
       "BOOKED": 1,
-      "LEAVE": 7,
       "NONRUN": 4,
-      "SGNOFF": 5,
-      "CALLED": 1,
-      "ABSEN": 2
+      "ABSEN": 4
      }
     },
     {
@@ -282,14 +270,13 @@
      "dest_on_route": false,
      "can": 75,
      "can_by_status": {
-      "REST": 37,
-      "SIGNON": 18,
+      "SGNOFF": 2,
+      "REST": 47,
+      "SIGNON": 11,
+      "LEAVE": 6,
       "BOOKED": 1,
-      "LEAVE": 7,
       "NONRUN": 4,
-      "SGNOFF": 5,
-      "CALLED": 1,
-      "ABSEN": 2
+      "ABSEN": 4
      }
     },
     {
@@ -301,14 +288,13 @@
      "dest_on_route": false,
      "can": 75,
      "can_by_status": {
-      "REST": 37,
-      "SIGNON": 18,
+      "SGNOFF": 2,
+      "REST": 47,
+      "SIGNON": 11,
+      "LEAVE": 6,
       "BOOKED": 1,
-      "LEAVE": 7,
       "NONRUN": 4,
-      "SGNOFF": 5,
-      "CALLED": 1,
-      "ABSEN": 2
+      "ABSEN": 4
      }
     },
     {
@@ -320,14 +306,13 @@
      "dest_on_route": false,
      "can": 75,
      "can_by_status": {
-      "REST": 37,
-      "SIGNON": 18,
+      "SGNOFF": 2,
+      "REST": 47,
+      "SIGNON": 11,
+      "LEAVE": 6,
       "BOOKED": 1,
-      "LEAVE": 7,
       "NONRUN": 4,
-      "SGNOFF": 5,
-      "CALLED": 1,
-      "ABSEN": 2
+      "ABSEN": 4
      }
     }
    ]
@@ -335,7 +320,7 @@
   {
    "route": "15874",
    "route_name": "PNP-CYZ-DLI(15874)",
-   "printed": "29-12-2026 11:03",
+   "printed": "30-12-2026 11:14",
    "sections": [
     "PNP-DLI",
     "DLI-GZB",
@@ -348,13 +333,13 @@
     "PNP-DLI"
    ],
    "codes": {
-    "Y": 3,
+    "Y": 4,
     "Y$": 4,
-    "Y*": 69
+    "Y*": 68
    },
-   "can_stretch": 3,
+   "can_stretch": 4,
    "can_stretch_by_status": {
-    "REST": 3
+    "REST": 4
    },
    "own_bookings": 141,
    "own_lpgs": 57,
@@ -367,9 +352,9 @@
       "PNP-DLI"
      ],
      "dest_on_route": false,
-     "can": 3,
+     "can": 4,
      "can_by_status": {
-      "REST": 3
+      "REST": 4
      }
     },
     {
@@ -379,9 +364,9 @@
       "PNP-DLI"
      ],
      "dest_on_route": false,
-     "can": 3,
+     "can": 4,
      "can_by_status": {
-      "REST": 3
+      "REST": 4
      }
     },
     {
@@ -391,9 +376,9 @@
       "PNP-DLI"
      ],
      "dest_on_route": false,
-     "can": 3,
+     "can": 4,
      "can_by_status": {
-      "REST": 3
+      "REST": 4
      }
     },
     {
@@ -403,9 +388,9 @@
       "PNP-DLI"
      ],
      "dest_on_route": false,
-     "can": 3,
+     "can": 4,
      "can_by_status": {
-      "REST": 3
+      "REST": 4
      }
     },
     {
@@ -415,9 +400,9 @@
       "PNP-DLI"
      ],
      "dest_on_route": false,
-     "can": 3,
+     "can": 4,
      "can_by_status": {
-      "REST": 3
+      "REST": 4
      }
     },
     {
@@ -427,9 +412,9 @@
       "PNP-DLI"
      ],
      "dest_on_route": false,
-     "can": 3,
+     "can": 4,
      "can_by_status": {
-      "REST": 3
+      "REST": 4
      }
     },
     {
@@ -439,9 +424,9 @@
       "PNP-DLI"
      ],
      "dest_on_route": false,
-     "can": 3,
+     "can": 4,
      "can_by_status": {
-      "REST": 3
+      "REST": 4
      }
     },
     {
@@ -451,9 +436,9 @@
       "PNP-DLI"
      ],
      "dest_on_route": false,
-     "can": 3,
+     "can": 4,
      "can_by_status": {
-      "REST": 3
+      "REST": 4
      }
     },
     {
@@ -463,9 +448,9 @@
       "PNP-DLI"
      ],
      "dest_on_route": false,
-     "can": 3,
+     "can": 4,
      "can_by_status": {
-      "REST": 3
+      "REST": 4
      }
     },
     {
@@ -475,9 +460,9 @@
       "PNP-DLI"
      ],
      "dest_on_route": false,
-     "can": 3,
+     "can": 4,
      "can_by_status": {
-      "REST": 3
+      "REST": 4
      }
     },
     {
@@ -487,9 +472,9 @@
       "PNP-DLI"
      ],
      "dest_on_route": true,
-     "can": 3,
+     "can": 4,
      "can_by_status": {
-      "REST": 3
+      "REST": 4
      }
     }
    ]
@@ -497,7 +482,7 @@
   {
    "route": "14897",
    "route_name": "PNP-BNW-ROK(14897)",
-   "printed": "29-12-2026 11:03",
+   "printed": "30-12-2026 11:14",
    "sections": [
     "PNP-ROK",
     "ROK-BNW"
@@ -513,14 +498,13 @@
    },
    "can_stretch": 76,
    "can_stretch_by_status": {
-    "REST": 37,
-    "SIGNON": 18,
+    "SGNOFF": 2,
+    "REST": 47,
+    "SIGNON": 11,
+    "LEAVE": 6,
     "BOOKED": 1,
-    "LEAVE": 7,
     "NONRUN": 5,
-    "SGNOFF": 5,
-    "CALLED": 1,
-    "ABSEN": 2
+    "ABSEN": 4
    },
    "own_bookings": 135,
    "own_lpgs": 64,
@@ -535,14 +519,13 @@
      "dest_on_route": true,
      "can": 76,
      "can_by_status": {
-      "REST": 37,
-      "SIGNON": 18,
+      "SGNOFF": 2,
+      "REST": 47,
+      "SIGNON": 11,
+      "LEAVE": 6,
       "BOOKED": 1,
-      "LEAVE": 7,
       "NONRUN": 5,
-      "SGNOFF": 5,
-      "CALLED": 1,
-      "ABSEN": 2
+      "ABSEN": 4
      }
     },
     {
@@ -554,14 +537,13 @@
      "dest_on_route": false,
      "can": 76,
      "can_by_status": {
-      "REST": 37,
-      "SIGNON": 18,
+      "SGNOFF": 2,
+      "REST": 47,
+      "SIGNON": 11,
+      "LEAVE": 6,
       "BOOKED": 1,
-      "LEAVE": 7,
       "NONRUN": 5,
-      "SGNOFF": 5,
-      "CALLED": 1,
-      "ABSEN": 2
+      "ABSEN": 4
      }
     },
     {
@@ -573,14 +555,13 @@
      "dest_on_route": false,
      "can": 76,
      "can_by_status": {
-      "REST": 37,
-      "SIGNON": 18,
+      "SGNOFF": 2,
+      "REST": 47,
+      "SIGNON": 11,
+      "LEAVE": 6,
       "BOOKED": 1,
-      "LEAVE": 7,
       "NONRUN": 5,
-      "SGNOFF": 5,
-      "CALLED": 1,
-      "ABSEN": 2
+      "ABSEN": 4
      }
     }
    ]
@@ -588,7 +569,7 @@
   {
    "route": "26885",
    "route_name": "PNP-TKD-PTNR-DSJ-(26885)",
-   "printed": "29-12-2026 11:04",
+   "printed": "30-12-2026 11:14",
    "sections": [
     "PNP-TKD"
    ],
@@ -703,7 +684,7 @@
   {
    "route": "15172",
    "route_name": "PNP-JIND-KURN-SFDE-(15172)",
-   "printed": "29-12-2026 11:04",
+   "printed": "30-12-2026 11:15",
    "sections": [
     "PNP-JIND"
    ],
@@ -720,14 +701,13 @@
    },
    "can_stretch": 71,
    "can_stretch_by_status": {
-    "REST": 35,
-    "SIGNON": 18,
+    "SGNOFF": 1,
+    "REST": 46,
+    "LEAVE": 6,
+    "SIGNON": 10,
     "BOOKED": 1,
-    "LEAVE": 7,
     "NONRUN": 4,
-    "SGNOFF": 4,
-    "CALLED": 1,
-    "ABSEN": 1
+    "ABSEN": 3
    },
    "own_bookings": 120,
    "own_lpgs": 57,
@@ -742,14 +722,13 @@
      "dest_on_route": false,
      "can": 71,
      "can_by_status": {
-      "REST": 35,
-      "SIGNON": 18,
+      "SGNOFF": 1,
+      "REST": 46,
+      "LEAVE": 6,
+      "SIGNON": 10,
       "BOOKED": 1,
-      "LEAVE": 7,
       "NONRUN": 4,
-      "SGNOFF": 4,
-      "CALLED": 1,
-      "ABSEN": 1
+      "ABSEN": 3
      }
     },
     {
@@ -761,14 +740,13 @@
      "dest_on_route": true,
      "can": 71,
      "can_by_status": {
-      "REST": 35,
-      "SIGNON": 18,
+      "SGNOFF": 1,
+      "REST": 46,
+      "LEAVE": 6,
+      "SIGNON": 10,
       "BOOKED": 1,
-      "LEAVE": 7,
       "NONRUN": 4,
-      "SGNOFF": 4,
-      "CALLED": 1,
-      "ABSEN": 1
+      "ABSEN": 3
      }
     },
     {
@@ -780,14 +758,13 @@
      "dest_on_route": false,
      "can": 71,
      "can_by_status": {
-      "REST": 35,
-      "SIGNON": 18,
+      "SGNOFF": 1,
+      "REST": 46,
+      "LEAVE": 6,
+      "SIGNON": 10,
       "BOOKED": 1,
-      "LEAVE": 7,
       "NONRUN": 4,
-      "SGNOFF": 4,
-      "CALLED": 1,
-      "ABSEN": 1
+      "ABSEN": 3
      }
     },
     {
@@ -799,14 +776,13 @@
      "dest_on_route": false,
      "can": 71,
      "can_by_status": {
-      "REST": 35,
-      "SIGNON": 18,
+      "SGNOFF": 1,
+      "REST": 46,
+      "LEAVE": 6,
+      "SIGNON": 10,
       "BOOKED": 1,
-      "LEAVE": 7,
       "NONRUN": 4,
-      "SGNOFF": 4,
-      "CALLED": 1,
-      "ABSEN": 1
+      "ABSEN": 3
      }
     }
    ]
@@ -814,7 +790,7 @@
   {
    "route": "11242",
    "route_name": "PNP-BHUL-UP(11242)",
-   "printed": "29-12-2026 11:04",
+   "printed": "30-12-2026 11:15",
    "sections": [
     "PNP-BHUL"
    ],
@@ -830,14 +806,13 @@
    },
    "can_stretch": 75,
    "can_stretch_by_status": {
-    "REST": 37,
-    "SIGNON": 18,
-    "BOOKED": 1,
+    "SGNOFF": 2,
+    "REST": 46,
+    "SIGNON": 11,
     "LEAVE": 6,
+    "BOOKED": 1,
     "NONRUN": 5,
-    "SGNOFF": 5,
-    "CALLED": 1,
-    "ABSEN": 2
+    "ABSEN": 4
    },
    "own_bookings": 60,
    "own_lpgs": 42,
@@ -852,14 +827,13 @@
      "dest_on_route": true,
      "can": 75,
      "can_by_status": {
-      "REST": 37,
-      "SIGNON": 18,
-      "BOOKED": 1,
+      "SGNOFF": 2,
+      "REST": 46,
+      "SIGNON": 11,
       "LEAVE": 6,
+      "BOOKED": 1,
       "NONRUN": 5,
-      "SGNOFF": 5,
-      "CALLED": 1,
-      "ABSEN": 2
+      "ABSEN": 4
      }
     },
     {
@@ -871,14 +845,13 @@
      "dest_on_route": false,
      "can": 75,
      "can_by_status": {
-      "REST": 37,
-      "SIGNON": 18,
-      "BOOKED": 1,
+      "SGNOFF": 2,
+      "REST": 46,
+      "SIGNON": 11,
       "LEAVE": 6,
+      "BOOKED": 1,
       "NONRUN": 5,
-      "SGNOFF": 5,
-      "CALLED": 1,
-      "ABSEN": 2
+      "ABSEN": 4
      }
     }
    ]
@@ -886,7 +859,7 @@
   {
    "route": "12641",
    "route_name": "PNP-JIND-BHUL(12641)",
-   "printed": "29-12-2026 11:05",
+   "printed": "30-12-2026 11:15",
    "sections": [
     "PNP-JIND"
    ],
@@ -903,14 +876,13 @@
    },
    "can_stretch": 70,
    "can_stretch_by_status": {
-    "REST": 35,
-    "SIGNON": 18,
-    "BOOKED": 1,
+    "SGNOFF": 1,
+    "REST": 45,
     "LEAVE": 6,
+    "SIGNON": 10,
+    "BOOKED": 1,
     "NONRUN": 4,
-    "SGNOFF": 4,
-    "CALLED": 1,
-    "ABSEN": 1
+    "ABSEN": 3
    },
    "own_bookings": 52,
    "own_lpgs": 41,
@@ -925,14 +897,13 @@
      "dest_on_route": false,
      "can": 70,
      "can_by_status": {
-      "REST": 35,
-      "SIGNON": 18,
-      "BOOKED": 1,
+      "SGNOFF": 1,
+      "REST": 45,
       "LEAVE": 6,
+      "SIGNON": 10,
+      "BOOKED": 1,
       "NONRUN": 4,
-      "SGNOFF": 4,
-      "CALLED": 1,
-      "ABSEN": 1
+      "ABSEN": 3
      }
     },
     {
@@ -944,14 +915,13 @@
      "dest_on_route": false,
      "can": 70,
      "can_by_status": {
-      "REST": 35,
-      "SIGNON": 18,
-      "BOOKED": 1,
+      "SGNOFF": 1,
+      "REST": 45,
       "LEAVE": 6,
+      "SIGNON": 10,
+      "BOOKED": 1,
       "NONRUN": 4,
-      "SGNOFF": 4,
-      "CALLED": 1,
-      "ABSEN": 1
+      "ABSEN": 3
      }
     },
     {
@@ -963,14 +933,13 @@
      "dest_on_route": true,
      "can": 70,
      "can_by_status": {
-      "REST": 35,
-      "SIGNON": 18,
-      "BOOKED": 1,
+      "SGNOFF": 1,
+      "REST": 45,
       "LEAVE": 6,
+      "SIGNON": 10,
+      "BOOKED": 1,
       "NONRUN": 4,
-      "SGNOFF": 4,
-      "CALLED": 1,
-      "ABSEN": 1
+      "ABSEN": 3
      }
     },
     {
@@ -982,14 +951,13 @@
      "dest_on_route": false,
      "can": 70,
      "can_by_status": {
-      "REST": 35,
-      "SIGNON": 18,
-      "BOOKED": 1,
+      "SGNOFF": 1,
+      "REST": 45,
       "LEAVE": 6,
+      "SIGNON": 10,
+      "BOOKED": 1,
       "NONRUN": 4,
-      "SGNOFF": 4,
-      "CALLED": 1,
-      "ABSEN": 1
+      "ABSEN": 3
      }
     }
    ]
@@ -997,7 +965,7 @@
   {
    "route": "21013",
    "route_name": "PNP-JHL-KKDE(21013)",
-   "printed": "29-12-2026 11:05",
+   "printed": "30-12-2026 11:16",
    "sections": [
     "PNP-KKDE",
     "KKDE-JHL"
@@ -1009,19 +977,19 @@
     "PNP-KKDE"
    ],
    "codes": {
-    "Y": 75,
+    "Y": 74,
+    "Y#": 1,
     "Y*": 1
    },
    "can_stretch": 75,
    "can_stretch_by_status": {
-    "REST": 37,
-    "SIGNON": 18,
+    "SGNOFF": 2,
+    "REST": 47,
+    "SIGNON": 11,
+    "LEAVE": 6,
     "BOOKED": 1,
-    "LEAVE": 7,
     "NONRUN": 4,
-    "SGNOFF": 5,
-    "CALLED": 1,
-    "ABSEN": 2
+    "ABSEN": 4
    },
    "own_bookings": 17,
    "own_lpgs": 15,
@@ -1036,14 +1004,13 @@
      "dest_on_route": true,
      "can": 75,
      "can_by_status": {
-      "REST": 37,
-      "SIGNON": 18,
+      "SGNOFF": 2,
+      "REST": 47,
+      "SIGNON": 11,
+      "LEAVE": 6,
       "BOOKED": 1,
-      "LEAVE": 7,
       "NONRUN": 4,
-      "SGNOFF": 5,
-      "CALLED": 1,
-      "ABSEN": 2
+      "ABSEN": 4
      }
     },
     {
@@ -1055,14 +1022,13 @@
      "dest_on_route": false,
      "can": 75,
      "can_by_status": {
-      "REST": 37,
-      "SIGNON": 18,
+      "SGNOFF": 2,
+      "REST": 47,
+      "SIGNON": 11,
+      "LEAVE": 6,
       "BOOKED": 1,
-      "LEAVE": 7,
       "NONRUN": 4,
-      "SGNOFF": 5,
-      "CALLED": 1,
-      "ABSEN": 2
+      "ABSEN": 4
      }
     },
     {
@@ -1074,14 +1040,13 @@
      "dest_on_route": false,
      "can": 75,
      "can_by_status": {
-      "REST": 37,
-      "SIGNON": 18,
+      "SGNOFF": 2,
+      "REST": 47,
+      "SIGNON": 11,
+      "LEAVE": 6,
       "BOOKED": 1,
-      "LEAVE": 7,
       "NONRUN": 4,
-      "SGNOFF": 5,
-      "CALLED": 1,
-      "ABSEN": 2
+      "ABSEN": 4
      }
     },
     {
@@ -1093,14 +1058,13 @@
      "dest_on_route": false,
      "can": 75,
      "can_by_status": {
-      "REST": 37,
-      "SIGNON": 18,
+      "SGNOFF": 2,
+      "REST": 47,
+      "SIGNON": 11,
+      "LEAVE": 6,
       "BOOKED": 1,
-      "LEAVE": 7,
       "NONRUN": 4,
-      "SGNOFF": 5,
-      "CALLED": 1,
-      "ABSEN": 2
+      "ABSEN": 4
      }
     },
     {
@@ -1112,14 +1076,13 @@
      "dest_on_route": false,
      "can": 75,
      "can_by_status": {
-      "REST": 37,
-      "SIGNON": 18,
+      "SGNOFF": 2,
+      "REST": 47,
+      "SIGNON": 11,
+      "LEAVE": 6,
       "BOOKED": 1,
-      "LEAVE": 7,
       "NONRUN": 4,
-      "SGNOFF": 5,
-      "CALLED": 1,
-      "ABSEN": 2
+      "ABSEN": 4
      }
     }
    ]
@@ -1127,7 +1090,7 @@
   {
    "route": "15875",
    "route_name": "PNP-CYZ-NDLS-TKJ-(15875)",
-   "printed": "29-12-2026 11:06",
+   "printed": "30-12-2026 11:16",
    "sections": [
     "PNP-NDLS",
     "NDLS-GZB",
@@ -1140,13 +1103,13 @@
     "PNP-NDLS"
    ],
    "codes": {
-    "Y": 4,
+    "Y": 5,
     "Y$": 5,
-    "Y*": 67
+    "Y*": 66
    },
-   "can_stretch": 4,
+   "can_stretch": 5,
    "can_stretch_by_status": {
-    "REST": 4
+    "REST": 5
    },
    "own_bookings": 6,
    "own_lpgs": 6,
@@ -1159,9 +1122,9 @@
       "PNP-NDLS"
      ],
      "dest_on_route": true,
-     "can": 4,
+     "can": 5,
      "can_by_status": {
-      "REST": 4
+      "REST": 5
      }
     },
     {
@@ -1171,9 +1134,9 @@
       "PNP-NDLS"
      ],
      "dest_on_route": false,
-     "can": 4,
+     "can": 5,
      "can_by_status": {
-      "REST": 4
+      "REST": 5
      }
     },
     {
@@ -1183,9 +1146,9 @@
       "PNP-NDLS"
      ],
      "dest_on_route": false,
-     "can": 4,
+     "can": 5,
      "can_by_status": {
-      "REST": 4
+      "REST": 5
      }
     },
     {
@@ -1195,9 +1158,9 @@
       "PNP-NDLS"
      ],
      "dest_on_route": false,
-     "can": 4,
+     "can": 5,
      "can_by_status": {
-      "REST": 4
+      "REST": 5
      }
     }
    ]

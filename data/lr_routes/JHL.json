@@ -87,7 +87,7 @@
   {
    "route": "15187",
    "route_name": "JHL-DLI-JIND-ROK-(15187)",
-   "printed": "29-12-2026 10:50",
+   "printed": "30-12-2026 11:03",
    "sections": [
     "JHL-JIND",
     "JIND-ROK",
@@ -107,10 +107,7 @@
    },
    "can_stretch": 10,
    "can_stretch_by_status": {
-    "REST": 7,
-    "SIGNON": 1,
-    "LEAVE": 1,
-    "BOOKED": 1
+    "REST": 10
    },
    "own_bookings": 7,
    "own_lpgs": 4,
@@ -127,10 +124,7 @@
      "dest_on_route": true,
      "can": 10,
      "can_by_status": {
-      "REST": 7,
-      "SIGNON": 1,
-      "LEAVE": 1,
-      "BOOKED": 1
+      "REST": 10
      }
     },
     {
@@ -142,10 +136,7 @@
      "dest_on_route": true,
      "can": 10,
      "can_by_status": {
-      "REST": 7,
-      "SIGNON": 1,
-      "LEAVE": 1,
-      "BOOKED": 1
+      "REST": 10
      }
     },
     {
@@ -157,10 +148,7 @@
      "dest_on_route": false,
      "can": 10,
      "can_by_status": {
-      "REST": 7,
-      "SIGNON": 1,
-      "LEAVE": 1,
-      "BOOKED": 1
+      "REST": 10
      }
     }
    ]

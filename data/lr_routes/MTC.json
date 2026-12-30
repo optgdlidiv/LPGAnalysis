@@ -11,7 +11,7 @@
   {
    "route": "15210",
    "route_name": "MTC-UMB-SRE(15210)",
-   "printed": "29-12-2026 11:00",
+   "printed": "30-12-2026 11:11",
    "sections": [
     "MTC-SRE",
     "SRE-UMB"
@@ -29,11 +29,12 @@
    },
    "can_stretch": 34,
    "can_stretch_by_status": {
-    "SIGNON": 9,
-    "REST": 17,
+    "REST": 19,
+    "SIGNON": 4,
+    "SGNOFF": 4,
     "LEAVE": 5,
     "NONRUN": 1,
-    "SGNOFF": 2
+    "BOOKED": 1
    },
    "own_bookings": 198,
    "own_lpgs": 42,
@@ -48,11 +49,12 @@
      "dest_on_route": true,
      "can": 34,
      "can_by_status": {
-      "SIGNON": 9,
-      "REST": 17,
+      "REST": 19,
+      "SIGNON": 4,
+      "SGNOFF": 4,
       "LEAVE": 5,
       "NONRUN": 1,
-      "SGNOFF": 2
+      "BOOKED": 1
      }
     },
     {
@@ -64,11 +66,12 @@
      "dest_on_route": false,
      "can": 34,
      "can_by_status": {
-      "SIGNON": 9,
-      "REST": 17,
+      "REST": 19,
+      "SIGNON": 4,
+      "SGNOFF": 4,
       "LEAVE": 5,
       "NONRUN": 1,
-      "SGNOFF": 2
+      "BOOKED": 1
      }
     },
     {
@@ -80,11 +83,12 @@
      "dest_on_route": false,
      "can": 34,
      "can_by_status": {
-      "SIGNON": 9,
-      "REST": 17,
+      "REST": 19,
+      "SIGNON": 4,
+      "SGNOFF": 4,
       "LEAVE": 5,
       "NONRUN": 1,
-      "SGNOFF": 2
+      "BOOKED": 1
      }
     },
     {
@@ -96,11 +100,12 @@
      "dest_on_route": false,
      "can": 34,
      "can_by_status": {
-      "SIGNON": 9,
-      "REST": 17,
+      "REST": 19,
+      "SIGNON": 4,
+      "SGNOFF": 4,
       "LEAVE": 5,
       "NONRUN": 1,
-      "SGNOFF": 2
+      "BOOKED": 1
      }
     },
     {
@@ -112,11 +117,12 @@
      "dest_on_route": false,
      "can": 34,
      "can_by_status": {
-      "SIGNON": 9,
-      "REST": 17,
+      "REST": 19,
+      "SIGNON": 4,
+      "SGNOFF": 4,
       "LEAVE": 5,
       "NONRUN": 1,
-      "SGNOFF": 2
+      "BOOKED": 1
      }
     },
     {
@@ -128,11 +134,12 @@
      "dest_on_route": false,
      "can": 34,
      "can_by_status": {
-      "SIGNON": 9,
-      "REST": 17,
+      "REST": 19,
+      "SIGNON": 4,
+      "SGNOFF": 4,
       "LEAVE": 5,
       "NONRUN": 1,
-      "SGNOFF": 2
+      "BOOKED": 1
      }
     },
     {
@@ -144,11 +151,12 @@
      "dest_on_route": false,
      "can": 34,
      "can_by_status": {
-      "SIGNON": 9,
-      "REST": 17,
+      "REST": 19,
+      "SIGNON": 4,
+      "SGNOFF": 4,
       "LEAVE": 5,
       "NONRUN": 1,
-      "SGNOFF": 2
+      "BOOKED": 1
      }
     },
     {
@@ -160,11 +168,12 @@
      "dest_on_route": false,
      "can": 34,
      "can_by_status": {
-      "SIGNON": 9,
-      "REST": 17,
+      "REST": 19,
+      "SIGNON": 4,
+      "SGNOFF": 4,
       "LEAVE": 5,
       "NONRUN": 1,
-      "SGNOFF": 2
+      "BOOKED": 1
      }
     },
     {
@@ -176,11 +185,12 @@
      "dest_on_route": false,
      "can": 34,
      "can_by_status": {
-      "SIGNON": 9,
-      "REST": 17,
+      "REST": 19,
+      "SIGNON": 4,
+      "SGNOFF": 4,
       "LEAVE": 5,
       "NONRUN": 1,
-      "SGNOFF": 2
+      "BOOKED": 1
      }
     },
     {
@@ -192,11 +202,12 @@
      "dest_on_route": false,
      "can": 34,
      "can_by_status": {
-      "SIGNON": 9,
-      "REST": 17,
+      "REST": 19,
+      "SIGNON": 4,
+      "SGNOFF": 4,
       "LEAVE": 5,
       "NONRUN": 1,
-      "SGNOFF": 2
+      "BOOKED": 1
      }
     },
     {
@@ -208,11 +219,12 @@
      "dest_on_route": false,
      "can": 34,
      "can_by_status": {
-      "SIGNON": 9,
-      "REST": 17,
+      "REST": 19,
+      "SIGNON": 4,
+      "SGNOFF": 4,
       "LEAVE": 5,
       "NONRUN": 1,
-      "SGNOFF": 2
+      "BOOKED": 1
      }
     }
    ]
@@ -220,7 +232,7 @@
   {
    "route": "29517",
    "route_name": "MTC-KRJN-HPU-BSC-(29517)",
-   "printed": "29-12-2026 11:00",
+   "printed": "30-12-2026 11:11",
    "sections": [
     "MTC-HPU",
     "HPU-BSC",
@@ -241,11 +253,12 @@
    },
    "can_stretch": 38,
    "can_stretch_by_status": {
-    "REST": 19,
-    "SIGNON": 9,
-    "LEAVE": 5,
+    "REST": 21,
+    "SIGNON": 5,
+    "SGNOFF": 4,
+    "LEAVE": 4,
     "NONRUN": 3,
-    "SGNOFF": 2
+    "BOOKED": 1
    },
    "own_bookings": 88,
    "own_lpgs": 32,
@@ -262,11 +275,12 @@
      "dest_on_route": true,
      "can": 38,
      "can_by_status": {
-      "REST": 19,
-      "SIGNON": 9,
-      "LEAVE": 5,
+      "REST": 21,
+      "SIGNON": 5,
+      "SGNOFF": 4,
+      "LEAVE": 4,
       "NONRUN": 3,
-      "SGNOFF": 2
+      "BOOKED": 1
      }
     },
     {
@@ -279,11 +293,12 @@
      "dest_on_route": true,
      "can": 39,
      "can_by_status": {
-      "REST": 19,
-      "SIGNON": 9,
-      "LEAVE": 6,
+      "REST": 21,
+      "SIGNON": 5,
+      "SGNOFF": 4,
+      "LEAVE": 5,
       "NONRUN": 3,
-      "SGNOFF": 2
+      "BOOKED": 1
      }
     },
     {
@@ -295,11 +310,12 @@
      "dest_on_route": true,
      "can": 39,
      "can_by_status": {
-      "REST": 19,
-      "SIGNON": 9,
-      "LEAVE": 6,
+      "REST": 21,
+      "SIGNON": 5,
+      "SGNOFF": 4,
+      "LEAVE": 5,
       "NONRUN": 3,
-      "SGNOFF": 2
+      "BOOKED": 1
      }
     }
    ]
@@ -307,7 +323,7 @@
   {
    "route": "15208",
    "route_name": "MTC-AGC-GZB-NZM-(15208)",
-   "printed": "29-12-2026 11:01",
+   "printed": "30-12-2026 11:11",
    "sections": [
     "MTC-GZB",
     "GZB-NZM",
@@ -329,11 +345,11 @@
    },
    "can_stretch": 29,
    "can_stretch_by_status": {
-    "SIGNON": 4,
-    "LEAVE": 4,
-    "NONRUN": 3,
     "REST": 17,
-    "SGNOFF": 1
+    "LEAVE": 5,
+    "NONRUN": 3,
+    "SGNOFF": 2,
+    "SIGNON": 2
    },
    "own_bookings": 77,
    "own_lpgs": 27,
@@ -348,11 +364,11 @@
      "dest_on_route": false,
      "can": 29,
      "can_by_status": {
-      "SIGNON": 4,
-      "LEAVE": 4,
-      "NONRUN": 3,
       "REST": 17,
-      "SGNOFF": 1
+      "LEAVE": 5,
+      "NONRUN": 3,
+      "SGNOFF": 2,
+      "SIGNON": 2
      }
     },
     {
@@ -364,11 +380,11 @@
      "dest_on_route": true,
      "can": 29,
      "can_by_status": {
-      "SIGNON": 4,
-      "LEAVE": 4,
-      "NONRUN": 3,
       "REST": 17,
-      "SGNOFF": 1
+      "LEAVE": 5,
+      "NONRUN": 3,
+      "SGNOFF": 2,
+      "SIGNON": 2
      }
     },
     {
@@ -380,11 +396,11 @@
      "dest_on_route": false,
      "can": 29,
      "can_by_status": {
-      "SIGNON": 4,
-      "LEAVE": 4,
-      "NONRUN": 3,
       "REST": 17,
-      "SGNOFF": 1
+      "LEAVE": 5,
+      "NONRUN": 3,
+      "SGNOFF": 2,
+      "SIGNON": 2
      }
     },
     {
@@ -396,11 +412,11 @@
      "dest_on_route": false,
      "can": 29,
      "can_by_status": {
-      "SIGNON": 4,
-      "LEAVE": 4,
-      "NONRUN": 3,
       "REST": 17,
-      "SGNOFF": 1
+      "LEAVE": 5,
+      "NONRUN": 3,
+      "SGNOFF": 2,
+      "SIGNON": 2
      }
     },
     {
@@ -412,11 +428,11 @@
      "dest_on_route": false,
      "can": 29,
      "can_by_status": {
-      "SIGNON": 4,
-      "LEAVE": 4,
-      "NONRUN": 3,
       "REST": 17,
-      "SGNOFF": 1
+      "LEAVE": 5,
+      "NONRUN": 3,
+      "SGNOFF": 2,
+      "SIGNON": 2
      }
     },
     {
@@ -428,11 +444,11 @@
      "dest_on_route": false,
      "can": 29,
      "can_by_status": {
-      "SIGNON": 4,
-      "LEAVE": 4,
-      "NONRUN": 3,
       "REST": 17,
-      "SGNOFF": 1
+      "LEAVE": 5,
+      "NONRUN": 3,
+      "SGNOFF": 2,
+      "SIGNON": 2
      }
     }
    ]
@@ -440,7 +456,7 @@
   {
    "route": "34673",
    "route_name": "MTC-KRJ-HPU(34673)",
-   "printed": "29-12-2026 11:01",
+   "printed": "30-12-2026 11:12",
    "sections": [
     "MTC-HPU",
     "HPU-BSC",
@@ -460,11 +476,12 @@
    },
    "can_stretch": 38,
    "can_stretch_by_status": {
-    "REST": 19,
-    "SIGNON": 9,
-    "LEAVE": 5,
+    "REST": 21,
+    "SIGNON": 5,
+    "SGNOFF": 4,
+    "LEAVE": 4,
     "NONRUN": 3,
-    "SGNOFF": 2
+    "BOOKED": 1
    },
    "own_bookings": 20,
    "own_lpgs": 15,
@@ -481,11 +498,12 @@
      "dest_on_route": true,
      "can": 38,
      "can_by_status": {
-      "REST": 19,
-      "SIGNON": 9,
-      "LEAVE": 5,
+      "REST": 21,
+      "SIGNON": 5,
+      "SGNOFF": 4,
+      "LEAVE": 4,
       "NONRUN": 3,
-      "SGNOFF": 2
+      "BOOKED": 1
      }
     },
     {
@@ -497,11 +515,12 @@
      "dest_on_route": true,
      "can": 39,
      "can_by_status": {
-      "REST": 19,
-      "SIGNON": 9,
-      "LEAVE": 6,
+      "REST": 21,
+      "SIGNON": 5,
+      "SGNOFF": 4,
+      "LEAVE": 5,
       "NONRUN": 3,
-      "SGNOFF": 2
+      "BOOKED": 1
      }
     }
    ]
@@ -509,7 +528,7 @@
   {
    "route": "14946",
    "route_name": "MTC-DLI-GZB-SBB-TKJ-NDLS-(14946)",
-   "printed": "29-12-2026 11:01",
+   "printed": "30-12-2026 11:12",
    "sections": [
     "MTC-GZB",
     "GZB-NDLS",
@@ -559,11 +578,11 @@
      "dest_on_route": false,
      "can": 29,
      "can_by_status": {
-      "SIGNON": 4,
-      "LEAVE": 4,
-      "NONRUN": 3,
       "REST": 17,
-      "SGNOFF": 1
+      "LEAVE": 5,
+      "NONRUN": 3,
+      "SGNOFF": 2,
+      "SIGNON": 2
      }
     },
     {
@@ -575,11 +594,11 @@
      "dest_on_route": false,
      "can": 29,
      "can_by_status": {
-      "SIGNON": 4,
-      "LEAVE": 4,
-      "NONRUN": 3,
       "REST": 17,
-      "SGNOFF": 1
+      "LEAVE": 5,
+      "NONRUN": 3,
+      "SGNOFF": 2,
+      "SIGNON": 2
      }
     },
     {
@@ -591,11 +610,11 @@
      "dest_on_route": true,
      "can": 29,
      "can_by_status": {
-      "SIGNON": 4,
-      "LEAVE": 4,
-      "NONRUN": 3,
       "REST": 17,
-      "SGNOFF": 1
+      "LEAVE": 5,
+      "NONRUN": 3,
+      "SGNOFF": 2,
+      "SIGNON": 2
      }
     },
     {
@@ -607,11 +626,11 @@
      "dest_on_route": false,
      "can": 29,
      "can_by_status": {
-      "SIGNON": 4,
-      "LEAVE": 4,
-      "NONRUN": 3,
       "REST": 17,
-      "SGNOFF": 1
+      "LEAVE": 5,
+      "NONRUN": 3,
+      "SGNOFF": 2,
+      "SIGNON": 2
      }
     },
     {
@@ -623,11 +642,11 @@
      "dest_on_route": false,
      "can": 29,
      "can_by_status": {
-      "SIGNON": 4,
-      "LEAVE": 4,
-      "NONRUN": 3,
       "REST": 17,
-      "SGNOFF": 1
+      "LEAVE": 5,
+      "NONRUN": 3,
+      "SGNOFF": 2,
+      "SIGNON": 2
      }
     },
     {
@@ -639,11 +658,11 @@
      "dest_on_route": false,
      "can": 29,
      "can_by_status": {
-      "SIGNON": 4,
-      "LEAVE": 4,
-      "NONRUN": 3,
       "REST": 17,
-      "SGNOFF": 1
+      "LEAVE": 5,
+      "NONRUN": 3,
+      "SGNOFF": 2,
+      "SIGNON": 2
      }
     }
    ]
@@ -651,7 +670,7 @@
   {
    "route": "14391",
    "route_name": "MTC-RE-GZB-DLI-PTNR-DEC-(14391)",
-   "printed": "29-12-2026 11:02",
+   "printed": "30-12-2026 11:13",
    "sections": [
     "MTC-GZB",
     "GZB-DLI",
@@ -672,11 +691,11 @@
    },
    "can_stretch": 29,
    "can_stretch_by_status": {
-    "SIGNON": 4,
-    "LEAVE": 4,
-    "NONRUN": 3,
     "REST": 17,
-    "SGNOFF": 1
+    "LEAVE": 5,
+    "NONRUN": 3,
+    "SGNOFF": 2,
+    "SIGNON": 2
    },
    "own_bookings": 15,
    "own_lpgs": 11,
@@ -691,11 +710,11 @@
      "dest_on_route": false,
      "can": 29,
      "can_by_status": {
-      "SIGNON": 4,
-      "LEAVE": 4,
-      "NONRUN": 3,
       "REST": 17,
-      "SGNOFF": 1
+      "LEAVE": 5,
+      "NONRUN": 3,
+      "SGNOFF": 2,
+      "SIGNON": 2
      }
     },
     {
@@ -707,11 +726,11 @@
      "dest_on_route": false,
      "can": 29,
      "can_by_status": {
-      "SIGNON": 4,
-      "LEAVE": 4,
-      "NONRUN": 3,
       "REST": 17,
-      "SGNOFF": 1
+      "LEAVE": 5,
+      "NONRUN": 3,
+      "SGNOFF": 2,
+      "SIGNON": 2
      }
     },
     {
@@ -723,11 +742,11 @@
      "dest_on_route": true,
      "can": 29,
      "can_by_status": {
-      "SIGNON": 4,
-      "LEAVE": 4,
-      "NONRUN": 3,
       "REST": 17,
-      "SGNOFF": 1
+      "LEAVE": 5,
+      "NONRUN": 3,
+      "SGNOFF": 2,
+      "SIGNON": 2
      }
     },
     {
@@ -739,11 +758,11 @@
      "dest_on_route": false,
      "can": 29,
      "can_by_status": {
-      "SIGNON": 4,
-      "LEAVE": 4,
-      "NONRUN": 3,
       "REST": 17,
-      "SGNOFF": 1
+      "LEAVE": 5,
+      "NONRUN": 3,
+      "SGNOFF": 2,
+      "SIGNON": 2
      }
     }
    ]
@@ -751,7 +770,7 @@
   {
    "route": "15211",
    "route_name": "MTC-SRE-KJGY(15211)",
-   "printed": "29-12-2026 11:02",
+   "printed": "30-12-2026 11:13",
    "sections": [
     "MTC-SRE"
    ],
