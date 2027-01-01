@@ -64,27 +64,34 @@ function totalOf(rows) {
   return t;
 }
 
+// Use only the days that have a sheet for the current crew type (LPG and ALP can arrive separately).
+function syncDates() {
+  state.dates = state.allDates.filter((d) => rowsFor(d, state.crew).length);
+  if (!state.dates.includes(state.date)) state.date = state.dates[state.dates.length - 1];
+  $("date").innerHTML = state.dates.slice().reverse().map((d) => `<option ${d === state.date ? "selected" : ""}>${d}</option>`).join("");
+}
+
 async function load() {
   const idx = await (await fetch("data/index.json", { cache: "no-store" })).json();
-  state.dates = idx.dates.slice().sort();
-  await Promise.all(state.dates.map(async (d) => {
+  state.allDates = idx.dates.slice().sort();
+  await Promise.all(state.allDates.map(async (d) => {
     const res = await fetch(`data/daily/${d}.csv`, { cache: "no-store" });
     state.data[d] = res.ok ? parseCSV(await res.text()) : [];
   }));
-  state.date = state.dates[state.dates.length - 1];
   // Links can open a given view, e.g. ?crew=ALP&lobby=DLI
   const q = new URLSearchParams(location.search);
   if (q.get("crew")) state.crew = q.get("crew").toUpperCase();
   const ql = (q.get("lobby") || "").toUpperCase();
   if (ql) state.sel = state.trendLobby = ql === "DIVISION" ? "Division" : (LOBBY_NAMES[ql] || ql);
   if (q.get("reason")) state.reason = q.get("reason");
-  if (q.get("date") && state.dates.includes(q.get("date"))) state.date = q.get("date");
+  if (q.get("date")) state.date = q.get("date");
   document.querySelectorAll("#crew button").forEach((x) => x.classList.toggle("on", x.dataset.v === state.crew));
-  $("date").innerHTML = state.dates.slice().reverse().map((d) => `<option ${d === state.date ? "selected" : ""}>${d}</option>`).join("");
+  syncDates();
   $("date").onchange = (e) => { state.date = e.target.value; render(); };
   document.querySelectorAll("#crew button").forEach((b) => b.onclick = () => {
     state.crew = b.dataset.v;
     document.querySelectorAll("#crew button").forEach((x) => x.classList.toggle("on", x === b));
+    syncDates();
     render();
   });
   $("trendLobby").onchange = (e) => { state.trendLobby = e.target.value; renderTrend(); };
